@@ -92,7 +92,8 @@ def inline(text: str, depth: int) -> str:
 
     def url(m):
         u = m.group(0)
-        return f'<a href="{html.escape(internal_href(u, depth))}">{u}</a>'
+        # u is already HTML-escaped by inline(): unescape it first so the href is escaped exactly once.
+        return f'<a href="{html.escape(internal_href(html.unescape(u), depth))}">{u}</a>'
     out = URL_RE.sub(url, out)
     out = MAIL_RE.sub(lambda m: f'<a href="mailto:{m.group(0)}">{m.group(0)}</a>', out)
     return out
@@ -274,7 +275,26 @@ def page(rel: str, lang: str, crumb: tuple[str, str] | None, eyebrow: str, h1: s
     )
 
 
+# SHA-256 of each approved source (UTF-8, LF line endings), version 1.0 of 2 December 2026. A changed file fails the build:
+# a new version is approved first, then copied here and its hash updated in the same commit.
+APPROVED_SHA256 = {
+    "dpa.md": "900fa0ec2e9a56d4595a326842a5d5c8087c48ff7c78ac8a6882ffb5532004f9",
+    "dpa.nl.md": "ed39179dae38b20eb77e086e29d45afa796a5cbd5171871d813b4672dd2052b8",
+    "privacy-statement.md": "64ccb0f4388910a7cbe09fa7b3f42d7220d7dd57f65fdf12838d362bebb285be",
+    "privacy-statement.nl.md": "5aee7a3205e7cbfa38abb290889b6a312e22eccd10bd8488dfbbf2a24f44cf15",
+    "service-agreement.md": "5ff3503a22e8e2e942409bee597f26980120db6c5f4c0c0be1f0030e7676a3c4",
+    "service-agreement.nl.md": "15a71262ef2815344bdfca0249ab419220ac957b6ebfd07e573457fd2cacad5c",
+    "subprocessors.md": "1a4f7c5a7cd9acacc47a49128490c08f84736ffb17a097553b451b92796440a9",
+    "subprocessors.nl.md": "6ca435515076bffdbd39c73293f4a1d4e58e58959254aba9daf5b4cd225d82a4",
+}
+
+
 def check_sources() -> None:
+    import hashlib
+    for name, want in APPROVED_SHA256.items():
+        text = io.open(os.path.join(SRC, name), encoding="utf-8", newline="").read().replace("\r\n", "\n")
+        if hashlib.sha256(text.encode("utf-8")).hexdigest() != want:
+            raise SystemExit(f"build_legal_docs: tools/legal_src/{name} is not the approved version (hash differs)")
     approved = os.environ.get("SEQONTROL_LEGAL_SRC")
     if not approved:
         return

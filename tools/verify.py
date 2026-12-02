@@ -181,11 +181,15 @@ def check_mailto(page: str, src: str) -> None:
 # The site speaks as SeQontrol. JeffOps is the registered entity behind it and is named only where the
 # law needs a party: the terms (the other party) and the approved legal documents under legal/ (the
 # provider, controller and processor), which name it throughout.
-PARENT_NAME_ALLOWED = {"terms.html"}
+PARENT_NAME_ALLOWED = {"terms.html"} | {
+    f"legal/{lang}{name}.html"
+    for lang in ("", "nl/")
+    for name in ("index", "service-agreement", "dpa", "subprocessors", "privacy")
+}
 
 
 def check_parent_name(page: str, src: str) -> None:
-    if page not in PARENT_NAME_ALLOWED and not page.startswith("legal/") and re.search(r"jeffops", src, re.I):
+    if page not in PARENT_NAME_ALLOWED and re.search(r"jeffops", src, re.I):
         fail(page, "mentions JeffOps; only terms.html and the legal/ documents may name the entity")
 
 
