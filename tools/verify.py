@@ -179,13 +179,14 @@ def check_mailto(page: str, src: str) -> None:
 
 
 # The site speaks as SeQontrol. JeffOps is the registered entity behind it and is named only where the
-# law needs a party: the privacy notice (the controller) and the terms (the other party).
-PARENT_NAME_ALLOWED = {"privacy.html", "terms.html"}
+# law needs a party: the terms (the other party) and the approved legal documents under legal/ (the
+# provider, controller and processor), which name it throughout.
+PARENT_NAME_ALLOWED = {"terms.html"}
 
 
 def check_parent_name(page: str, src: str) -> None:
-    if page not in PARENT_NAME_ALLOWED and re.search(r"jeffops", src, re.I):
-        fail(page, "mentions JeffOps; only privacy.html and terms.html may name the entity")
+    if page not in PARENT_NAME_ALLOWED and not page.startswith("legal/") and re.search(r"jeffops", src, re.I):
+        fail(page, "mentions JeffOps; only terms.html and the legal/ documents may name the entity")
 
 
 def check_markup(page: str, src: str) -> None:
@@ -425,7 +426,10 @@ SEO_EXEMPT = {"404.html"}
 # its own page now, but that URL was in the sitemap and half the site linked to its anchors, so it
 # redirects rather than 404s. A meta refresh is the only option available: GitHub Pages serves no
 # custom headers, so there is no 301.
-REDIRECT_STUBS = {"products/coming.html"}
+#
+# privacy.html carried the site's own privacy notice until 2026-12-02. The lawyer-approved privacy
+# statement at legal/privacy.html replaced it; the old URL is linked from outside and redirects.
+REDIRECT_STUBS = {"products/coming.html", "privacy.html"}
 
 # 60 is the usual guidance, but the real constraint is pixel width (~600px), so
 # a character or two either side is noise. The cap exists to catch titles that
