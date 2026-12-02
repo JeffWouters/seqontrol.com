@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Generate the trust pages: privacy, terms and security.
+"""Generate the trust pages: terms and security (and the pricing and company pages below).
 
 Chrome (head, header, footer) is lifted from an existing page so these never
 drift from the rest of the site. Only the <main> differs.
 
 FACTS THIS SCRIPT DOES NOT KNOW — fill them in before relying on these pages:
   · the VAT number, if one is issued (the KvK number is recorded below)
-  · the hosting region is stated as "in the EU" by choice (2026-10-11); subprocessors are
-    Microsoft (Azure) and Stripe, listed on the privacy page
+  · the hosting region is stated as "in the EU" by choice (2026-10-11); the sub-processors are
+    listed in the approved sub-processor list, legal/subprocessors.html (build_legal_docs.py)
   · retention follows Dutch and European law by choice (2026-10-11); the one record that outlives
     a subscription is the billing record, kept seven years for Dutch tax law (AWR art. 52)
 Everything else here is either verifiable from the platform code or is a
@@ -18,7 +18,11 @@ that date, so a later edit to the wording below is unreviewed again until
 somebody says otherwise — which is worth knowing before treating a change here
 as cosmetic.
 
-AND THE WORDING LIVES HERE, NOT IN THE HTML. privacy.html, terms.html and
+The privacy statement, service agreement, DPA and sub-processor list are NOT here: they are the
+lawyer-approved documents under legal/, built by build_legal_docs.py from tools/legal_src/.
+privacy.html is a hand-written redirect stub to legal/privacy.html.
+
+AND THE WORDING LIVES HERE, NOT IN THE HTML. terms.html and
 security.html are OUTPUT: this script rewrites them whole on every run, so an
 edit made directly to a generated page survives until the next build and then
 vanishes without a trace. Any correction — a lawyer's, anyone's — has to land in
@@ -1119,7 +1123,7 @@ PAGES = {
 
 <div class="note honest">
         <h2>What our own assurance rests on today</h2>
-        <p class="mb0">Product data lives in <a href="privacy.html">Microsoft Azure, in the EU</a>; the
+        <p class="mb0">Product data lives in <a href="legal/subprocessors.html#clause-1-1">Microsoft Azure, in the EU</a>; the
           subprocessors, and how long data is kept &mdash; as Dutch and European law set it &mdash; are on
           the same page. <a href="security.html">The security page</a> says that we hold no
           certifications yet. If your procurement needs one before you can buy, ask early.</p>
@@ -1188,107 +1192,10 @@ PAGES = {
         <a href="mailto:{contact}">{contact}</a>. If SeQontrol is not a fit for you, we will say so.</p>
 """),
 
-    "privacy.html": dict(
-        eyebrow="Privacy",
-        h1="What we collect, and why",
-        lede="Short, because there is not much of it. This covers the website; the second half "
-             "covers what the product reads once a tenant is connected.",
-        body="""
-      <h2>Who is responsible</h2>
-      <p>SeQontrol is operated by <strong>{entity}</strong>, {address}, registered with the Dutch
-        Chamber of Commerce (KvK) under number <strong>{kvk}</strong>. For anything on this page,
-        including a request to see or delete what we hold, write to
-        <a href="mailto:{contact}">{contact}</a> and a person will answer.</p>
-      <p>Where this policy says "we", it means that entity and nobody else. No data described here
-        is sold, brokered, or handed to an advertising network.</p>
-
-      <h2>This website</h2>
-      <p>The site is static. It sets no cookies, runs no advertising or profiling scripts, and makes
-        no third-party requests — no fonts, no CDN, no embedded video. Nothing about you is collected
-        by visiting it.</p>
-      <p>If you send the contact form, we receive what you typed: your name, email address, and
-        whatever else you chose to add. We use it to reply to you and to keep track of the
-        conversation. We do not sell it, share it for marketing, or add you to a list you did not ask
-        for.</p>
-
-      <h2>What the product reads</h2>
-      <p>Once you connect a Microsoft 365 tenant, SeQontrol reads configuration and metadata, mostly
-        through app-only Microsoft Graph permissions, with some planes (Exchange administration, DNS)
-        connected separately, in order to produce findings. Concretely, that means
-        things like sharing links, permission assignments, group memberships, application consents,
-        Conditional Access policies and DNS records.</p>
-      <p><strong>It is metadata about access, not the contents of your files.</strong> SeQontrol
-        records that a document is shared with an external address; it does not read the document.</p>
-      <p>Content reaches SeQontrol only when you send it: DMARC reports delivered to the mailbox we
-        provide for them, the test messages a deliverability check sends and receives, and, in products
-        that accept them, documents you upload as evidence or a Git repository you connect. It is kept
-        and deleted with the rest of your findings and evidence.</p>
-      <p>Scanning is read-only. Anything that writes back to your tenant — revoking a permission,
-        publishing a DNS record, restoring an approved configuration — requires a separate, explicit
-        consent that is distinct from the read grant, and can be withdrawn without losing the
-        findings and evidence you already hold.</p>
-
-      <h2>Where it is kept</h2>
-      <p>Everything SeQontrol stores about your tenant — findings, evidence, scan history and the
-        audit trail — lives in <strong>Microsoft Azure, in the EU</strong>. It is not replicated to a
-        region outside the EU.</p>
-      <p>Two things that follow, and are worth being explicit about. Microsoft is therefore a
-        processor for the hosting itself. And the data in your own Microsoft 365 tenant never moves —
-        SeQontrol reads it where it already is; what lives in Azure is the findings and evidence
-        produced from that reading, not a copy of your estate.</p>
-
-      <h2>Who else handles it</h2>
-      <p>Two subprocessors, and only two:</p>
-      <ul>
-        <li><strong>Microsoft (Azure)</strong> &mdash; hosting, storage and the platform itself, in the
-          EU, as above.</li>
-        <li><strong>Stripe</strong> &mdash; payments. Card details go to Stripe and never reach us; we see
-          what Stripe reports back about a payment, not the card.</li>
-      </ul>
-      <p class="mb0">If that list changes, this page changes with it, and the change is visible in the
-        site&rsquo;s public history.</p>
-
-      <h2>How long it is kept</h2>
-      <p>Findings and evidence are retained for the period your licence sets, because the value of
-        compliance evidence is that it covers a period. While you hold a subscription, the audit trail is
-        hash-chained and append-only by design: entries are not edited or deleted, which is the property
-        that makes it worth having.</p>
-      <p>When a subscription ends, what SeQontrol holds for that tenant is deleted, the audit trail
-        included. Export what you want to keep before the end date.</p>
-      <p>Contact-form correspondence is kept for as long as the conversation is useful, and deleted
-        on request.</p>
-      <p>Underneath all of this is the law we operate under, which is Dutch and European: personal data
-        is kept no longer than the purpose it was collected for needs, as the GDPR requires, and no
-        shorter than Dutch law requires. That adds one record which outlives a subscription: invoices
-        and payment records, which Dutch tax law requires us to keep for seven years. They say who paid
-        what, and when; nothing from your tenant is in them.</p>
-
-      <h2>Your SeQontrol account</h2>
-      <p>To run an account we keep the names and email addresses of its users and of people you invite,
-        such as auditors, a record of sign-ins, support correspondence, and invoices and payment records.
-        We use it to give you access, to support you and to bill you: for you, because our agreement
-        requires it; for the people you invite, because we have a legitimate interest in giving them the
-        access you asked for; and for invoices, also because Dutch tax law requires it. For this data we
-        are the controller.</p>
-      <p>It is kept while the account exists and deleted when the account is closed, except invoices
-        and payment records, which are kept for seven years.</p>
-
-      <h2>Your rights</h2>
-      <p>You can ask what we hold about you, ask for it to be corrected, ask for it to be deleted, or
-        object to it being processed. Email <a href="mailto:{contact}">{contact}</a> and you will get
-        a reply from a person.</p>
-      <p>Where SeQontrol processes data from your tenant, you are the controller and we act as
-        processor on your instructions. A data processing agreement is available on request.</p>
-
-      <h2>Changes</h2>
-      <p>If this notice changes materially, the change is visible in the site's public commit
-        history — the whole site is a public repository, which is a stronger guarantee than a
-        "last updated" date we control.</p>
-
-      <h2>What each product reads</h2>
-      <p>The grant each product asks for, and what it can and cannot see, is set out product by product
-        in <a href="platform.html#connections">the connection table on the platform page</a>.</p>
-"""),
+    # "privacy.html" was generated here until 2026-12-02. It is now a hand-written redirect stub to
+    # legal/privacy.html, the lawyer-approved privacy statement built by build_legal_docs.py: the old
+    # page's claims (two subprocessors only, nothing collected by visiting, a DPA on request, deletion
+    # when a subscription ends) contradicted the approved documents.
 
     "terms.html": dict(
         eyebrow="Terms",
@@ -1296,6 +1203,9 @@ PAGES = {
         lede="These cover the website. The service has its own agreement, which you accept when you "
              "sign up; ask and we will send it before you commit to anything.",
         body="""
+      <p>Use of the SeQontrol service is governed by the <a href="legal/service-agreement.html">SeQontrol
+        Service Agreement</a>; these terms cover the website only.</p>
+
       <h2>The website</h2>
       <p>You may read, quote and link to anything here. The words, the brand and the artwork belong
         to {operator}. The site's source is public and its licence sits in the repository.</p>

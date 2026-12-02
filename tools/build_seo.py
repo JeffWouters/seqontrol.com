@@ -110,11 +110,58 @@ META = {
         "Who builds SeQontrol, why a Microsoft 365 security and compliance platform was worth "
         "building, and what we will and will not claim about it.",
         "About"),
-    "privacy.html": (
-        "SeQontrol privacy: what we collect and why",
-        "What SeQontrol collects from this website and from a connected tenant, why, how long it "
-        "is kept, and who to contact about it.",
-        "Privacy"),
+    # privacy.html is a redirect stub to legal/privacy.html since 2026-12-02 (see the stub), so it
+    # is not in META: no sitemap entry, CSP only.
+    "legal/index.html": (
+        "Legal documents: agreement, DPA, privacy | SeQontrol",
+        "The SeQontrol service agreement, data processing agreement, sub-processor list and privacy "
+        "statement, in English and in Dutch.",
+        "Legal"),
+    "legal/service-agreement.html": (
+        "SeQontrol Service Agreement",
+        "The agreement for using the SeQontrol service: scope, partners, APIState restores, trial, fees, "
+        "data, export and deletion, liability and termination.",
+        "Service Agreement"),
+    "legal/dpa.html": (
+        "SeQontrol Data Processing Agreement (DPA)",
+        "The GDPR article 28 data processing agreement for SeQontrol, with its annexes on personal data, "
+        "retention and technical and organisational measures.",
+        "Data Processing Agreement"),
+    "legal/subprocessors.html": (
+        "SeQontrol sub-processors",
+        "The sub-processors JeffOps uses to provide SeQontrol, what each one processes, where the data is "
+        "kept, and how changes to the list are announced.",
+        "Sub-processors"),
+    "legal/privacy.html": (
+        "SeQontrol privacy statement",
+        "Which personal data JeffOps handles for its own purposes around SeQontrol: the website, contact, "
+        "sign-in, billing, logs and partner applications.",
+        "Privacy statement"),
+    "legal/nl/index.html": (
+        "Juridische documenten | SeQontrol",
+        "De dienstverleningsovereenkomst, verwerkersovereenkomst, lijst van subverwerkers en "
+        "privacyverklaring van SeQontrol, in het Nederlands en het Engels.",
+        "Juridisch"),
+    "legal/nl/service-agreement.html": (
+        "SeQontrol Dienstverleningsovereenkomst",
+        "De overeenkomst voor het gebruik van de dienst SeQontrol: reikwijdte, partners, APIState-herstel, "
+        "proefperiode, prijzen, gegevens en aansprakelijkheid.",
+        "Dienstverleningsovereenkomst"),
+    "legal/nl/dpa.html": (
+        "SeQontrol Verwerkersovereenkomst",
+        "De verwerkersovereenkomst (artikel 28 AVG) voor SeQontrol, met bijlagen over persoonsgegevens, "
+        "bewaartermijnen en technische en organisatorische maatregelen.",
+        "Verwerkersovereenkomst"),
+    "legal/nl/subprocessors.html": (
+        "SeQontrol subverwerkers",
+        "De subverwerkers die JeffOps inschakelt voor SeQontrol, wat elk van hen verwerkt, waar de "
+        "gegevens staan en hoe wijzigingen worden aangekondigd.",
+        "Subverwerkers"),
+    "legal/nl/privacy.html": (
+        "SeQontrol privacyverklaring",
+        "Welke persoonsgegevens JeffOps voor eigen doeleinden rond SeQontrol verwerkt: de website, contact, "
+        "inloggen, facturering, logboeken en partneraanmeldingen.",
+        "Privacyverklaring"),
     "terms.html": (
         "SeQontrol terms: the plain version",
         "The terms covering use of the SeQontrol website and, in outline, the service — written to "
@@ -197,8 +244,9 @@ META = {
 # script under js/ instead. The CSP below also has to allow the host, or the
 # browser refuses the script whatever its hash.
 #
-# If you add a script here, update privacy.html — it currently states that no
-# third-party analytics run.
+# If you add a script here, the privacy statement (legal/privacy.html, built from
+# tools/legal_src/) has to change first: it states what the website processes, and that is
+# lawyer-approved wording, so it is a new version of that document, not an edit here.
 ANALYTICS = ""
 
 PRODUCT_CATEGORY = "SecurityApplication"
@@ -247,8 +295,20 @@ def software_ld(name: str, desc: str, url: str) -> str:
 }}"""
 
 
-def breadcrumb_ld(label: str, url: str, in_products: bool, in_guides: bool = False) -> str:
+def legal_parent(rel: str) -> tuple[str, str] | None:
+    """The /legal/ pages sit under their language's legal index, as their visible breadcrumb does."""
+    if not rel.startswith("legal/") or rel.endswith("/index.html"):
+        return None
+    if rel.startswith("legal/nl/"):
+        return (META["legal/nl/index.html"][2], f"{SITE}/legal/nl/")
+    return (META["legal/index.html"][2], f"{SITE}/legal/")
+
+
+def breadcrumb_ld(label: str, url: str, in_products: bool, in_guides: bool = False,
+                  parent: tuple[str, str] | None = None) -> str:
     items = [('Home', SITE + '/')]
+    if parent:
+        items.append(parent)
     if in_products and label != "Products":
         items.append(("Products", f"{SITE}/products/"))
     # A guide's visible breadcrumb reads Guides, so its structured one has to pass through Guides too;
@@ -317,7 +377,7 @@ CSP = ('<meta http-equiv="Content-Security-Policy" content="'
 # short hash of the file's content, so a changed file is a new URL and a cached copy is never paired
 # with a page it was not built for. Content-derived, not time-derived, so CI's reproducibility diff
 # still holds.
-ASSET_RE = re.compile(r'((?:href|src)="(?:\.\./|/)?)(css/styles\.css|js/site\.js)(?:\?v=[0-9a-f]+)?"')
+ASSET_RE = re.compile(r'((?:href|src)="(?:(?:\.\./)+|/)?)(css/styles\.css|js/site\.js)(?:\?v=[0-9a-f]+)?"')
 
 
 def _asset_hash(name: str) -> str:
@@ -345,7 +405,7 @@ def apply(rel: str) -> None:
     title, desc, crumb = META[rel]
     url = canonical_for(rel)
     in_products = rel.startswith("products/")
-    prefix = "../" if "/" in rel else ""
+    prefix = "../" * rel.count("/")
 
     src = unversion_assets(strip_existing(src))
     src = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", src, count=1, flags=re.S)
@@ -357,7 +417,7 @@ def apply(rel: str) -> None:
         f'<link rel="canonical" href="{url}">',
         f'<meta property="og:type" content="{"website" if rel == "index.html" else "article"}">',
         f'<meta property="og:site_name" content="SeQontrol">',
-        f'<meta property="og:locale" content="en">',
+        f'<meta property="og:locale" content="{"nl" if rel.startswith("legal/nl/") else "en"}">',
         f'<meta property="og:title" content="{title}">',
         f'<meta property="og:description" content="{desc}">',
         f'<meta property="og:url" content="{url}">',
@@ -377,7 +437,7 @@ def apply(rel: str) -> None:
     if in_products and rel != "products/index.html":
         ld.append(software_ld(crumb, desc, url))
     if crumb:
-        ld.append(breadcrumb_ld(crumb, url, in_products, rel.startswith("guides/")))
+        ld.append(breadcrumb_ld(crumb, url, in_products, rel.startswith("guides/"), legal_parent(rel)))
     for block in ld:
         blocks.append('<script type="application/ld+json">\n' + block + "\n</script>")
 

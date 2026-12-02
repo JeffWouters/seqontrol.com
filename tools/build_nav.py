@@ -72,7 +72,10 @@ COMPARE = [
 TRUST = [
     ("limits.html",   "What we don't do"),
     ("security.html", "Security"),
-    ("privacy.html",  "Privacy"),
+    ("legal/index.html", "Legal"),
+    # Since 2026-12-02 privacy.html is a redirect stub to the approved privacy statement, so the footer
+    # links the statement itself rather than sending every visitor through the stub.
+    ("legal/privacy.html", "Privacy"),
     ("terms.html",    "Terms"),
 ]
 
@@ -358,15 +361,14 @@ def table_status(m: "re.Match") -> str:
 
 def prefix(rel: str) -> str:
     """How a page at `rel` reaches products/."""
-    d = os.path.dirname(rel)
-    if d == "products":
+    if os.path.dirname(rel) == "products":
         return ""
-    return "../products/" if d else "products/"
+    return root(rel) + "products/"
 
 
 def root(rel: str) -> str:
-    """How a page at `rel` reaches the site root."""
-    return "../" if os.path.dirname(rel) else ""
+    """How a page at `rel` reaches the site root. legal/nl/ is two levels down."""
+    return "../" * rel.count("/")
 
 
 def company(pad: str, up: str) -> str:

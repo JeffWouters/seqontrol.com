@@ -60,6 +60,7 @@ jobs:
         run: |
           python tools/build_legal.py
           python tools/build_guides.py
+          python tools/build_legal_docs.py
           python tools/build_licensing.py
           python tools/build_prices.py
           python tools/build_nav.py
