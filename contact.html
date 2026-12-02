@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact SeQontrol: talk to the people who built it</title>
-<meta name="description" content="Book a walkthrough, request a scoped assessment, or get a quote against your actual estate. You get a reply from the people who built it.">
+<title>Contact SeQontrol: ask a question, get a person</title>
+<meta name="description" content="Ask about WebScan, MailTrust or APIState, about becoming a partner, or about the agreement. A person replies by e-mail, in English or Dutch.">
 <meta name="theme-color" content="#151c4f">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SeQontrol">
 <meta property="og:locale" content="en">
-<meta property="og:title" content="Contact SeQontrol: talk to the people who built it">
-<meta property="og:description" content="Book a walkthrough, request a scoped assessment, or get a quote against your actual estate. You get a reply from the people who built it.">
+<meta property="og:title" content="Contact SeQontrol: ask a question, get a person">
+<meta property="og:description" content="Ask about WebScan, MailTrust or APIState, about becoming a partner, or about the agreement. A person replies by e-mail, in English or Dutch.">
 <meta property="og:url" content="https://seqontrol.com/contact.html">
 <meta property="og:image" content="https://seqontrol.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -34,7 +34,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="css/styles.css?v=48bde023d7">
+<link rel="stylesheet" href="css/styles.css?v=3dd6d2acb8">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -52,18 +52,13 @@
       <li><a href="platform.html">Platform</a></li>
       <li class="has-sub"><a href="products/index.html">Products</a>
         <ul class="subnav">
-          <li><a href="products/sharecare.html"><span class="dot tone-sharecare"></span>ShareCare</a></li>
-          <li><a href="products/securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
-          <li><a href="products/conditionalaccessportal.html"><span class="dot tone-condaccess"></span>ConditionalAccessPortal<span class="soon-tag">Soon</span></a></li>
           <li><a href="products/webscan.html"><span class="dot tone-webscan"></span>WebScan</a></li>
-          <li><a href="products/complianceportal.html"><span class="dot tone-compliance"></span>CompliancePortal<span class="soon-tag">Soon</span></a></li>
-          <li><a href="products/postureportal.html"><span class="dot tone-posture"></span>PosturePortal<span class="soon-tag">In dev</span></a></li>
           <li><a href="products/mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
-          <li><a href="products/dredd.html"><span class="dot tone-dredd"></span>Dredd<span class="soon-tag">In dev</span></a></li>
+          <li><a href="products/apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
         </ul>
       </li>
       <li><a href="pricing.html">Pricing</a></li>
-      <li><a href="for-msps.html">For MSPs</a></li>
+      <li><a href="for-msps.html">Partners</a></li>
       <li><a href="guides/index.html">Guides</a></li>
       <li><a href="contact.html">Contact</a></li>
       <li class="nav-cta"><a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a></li>
@@ -89,8 +84,8 @@
     <div class="wrap split">
       <div>
         <h2>Send a message</h2>
-        <p class="muted">Straight to a person. We reply to everything, usually the same working day, and we
-          will tell you if this is not a fit for you.</p>
+        <p class="muted">Straight to a person. We reply to everything on Dutch business days, as soon as we
+          can, and we will tell you if this is not a fit for you.</p>
 
         <!-- The form composes an email: site.js builds it from the fields, and without
              JavaScript the mailto action that build_nav.py stamps does the same. -->
@@ -111,24 +106,19 @@
           <div class="field">
             <label for="cf-topic">What is this about?</label>
             <select id="cf-topic" name="topic">
-              <option data-topic="walkthrough">A walkthrough of the platform</option>
-              <option data-topic="sharecare">A scoped assessment (Copilot oversharing)</option>
-              <option data-topic="mailtrust">A scoped assessment (email spoofing / DMARC)</option>
-              <option data-topic="securityportal">A security posture assessment</option>
-              <option data-topic="readiness">A compliance readiness snapshot</option>
-              <option data-topic="msp">Partner / MSP model</option>
-              <option data-topic="quote">A quote for my environment</option>
-              <option data-topic="conditionalaccessportal">Tell me when ConditionalAccessPortal ships</option>
-              <option data-topic="complianceportal">Tell me when CompliancePortal ships</option>
-              <option data-topic="postureportal">Tell me when PosturePortal ships</option>
-              <option data-topic="dredd">Tell me when Dredd ships</option>
+              <option data-topic="question">A question about the products</option>
+              <option data-topic="webscan">WebScan</option>
+              <option data-topic="mailtrust">MailTrust</option>
+              <option data-topic="apistate">Tell me when APIState launches</option>
+              <option data-topic="msp">Becoming a partner</option>
+              <option data-topic="agreement">The service agreement or the DPA</option>
               <option data-topic="other">Something else</option>
             </select>
           </div>
           <div class="field">
-            <label for="cf-estate">Environment size</label>
-            <input id="cf-estate" name="estate" type="text" placeholder="e.g. 150 users, 2 domains — or for providers: 40 tenants, ~900 users">
-            <p class="hint">Rough numbers are fine. Users and domains set the price; a rough sense of how large the SharePoint and OneDrive environment is sets the band, so this is what turns a range into a real quote.</p>
+            <label for="cf-estate">What you want checked</label>
+            <input id="cf-estate" name="estate" type="text" placeholder="e.g. 3 websites, 5 domains">
+            <p class="hint">Optional. Rough numbers are fine.</p>
           </div>
           <div class="field">
             <label for="cf-message">Message</label>
@@ -152,9 +142,9 @@
 
         <div class="note plain" id="cf-thanks" hidden>
           <h3>Message sent</h3>
-          <p class="mb0">Message sent. You will get a reply from a person, usually the same working day. If you do
-            not hear back within two, mail <a href="mailto:support@seqontrol.com">support@seqontrol.com</a> — something
-            went wrong at our end and we would want to know.</p>
+          <p class="mb0">Message sent. You will get a reply from a person. If you do not hear back, mail
+            <a href="mailto:support@seqontrol.com">support@seqontrol.com</a> — something went wrong at our end
+            and we would want to know.</p>
         </div>
       </div>
 
@@ -166,20 +156,20 @@
         <h3>What to expect</h3>
         <ul>
           <li>A reply from a person, not a sequence</li>
-          <li>A walkthrough against real data where possible</li>
+          <li>An answer in English or Dutch</li>
           <li>An answer on whether this fits you</li>
         </ul>
         <h3>Good fits</h3>
         <ul>
-          <li>Providers managing many Microsoft 365 tenants</li>
-          <li>Organisations rolling out Copilot</li>
-          <li>Teams facing an audit or a new regime</li>
-          <li>Identity teams that cannot answer "who approved this?"</li>
+          <li>Businesses that want their websites and domains checked on a schedule</li>
+          <li>Teams that want to move a domain to DMARC enforcement safely</li>
+          <li>Partners managing SeQontrol for their customers</li>
         </ul>
         <h3>Poor fits</h3>
         <ul>
-          <li>Buyers who need an on-premises-only tool</li>
-          <li>Anyone needing a signed audit opinion from the vendor</li>
+          <li>Consumers: SeQontrol is for businesses only</li>
+          <li>Anyone needing an on-premises tool</li>
+          <li>Anyone needing a signed audit opinion or a certification</li>
         </ul>
         <p class="small muted mb0">The rest is on <a href="limits.html">what we don&rsquo;t do</a>, written
           down before you have to ask.</p>
@@ -189,10 +179,11 @@
 
   <section class="cta">
     <div class="wrap">
-      <h2>Or just start with the assessment</h2>
-      <p>Scoped, real data, and useful on its own whether or not it turns into anything.</p>
+      <h2>Or just try it</h2>
+      <p>Sign up and add a website or a domain. The first 30 days are free, and you do not need to give
+        payment details.</p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="mailto:support@seqontrol.com?subject=SeQontrol%20assessment%20request">Request an assessment</a>
+        <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
         <a class="btn btn-ghost" href="products/index.html">See the products</a>
       </div>
     </div>
@@ -212,43 +203,29 @@
     </a>
         <img class="footer-tagline" src="assets/seqontrol-tagline-on-dark-320.png"
              alt="Secure. Compliant. Confident." width="260" height="12" decoding="async" loading="lazy">
-        <p class="blurb">Security, compliance and configuration governance for Microsoft 365.</p>
+        <p class="blurb">Security checks for your websites, e-mail domains and system configuration.</p>
       </div>
       <div>
         <h2>Products</h2>
         <ul>
-          <li><a href="products/sharecare.html">ShareCare</a></li>
-          <li><a href="products/securityportal.html">SecurityPortal</a></li>
-          <li><a href="products/conditionalaccessportal.html">ConditionalAccessPortal</a></li>
           <li><a href="products/webscan.html">WebScan</a></li>
-          <li><a href="products/complianceportal.html">CompliancePortal</a></li>
-          <li><a href="products/postureportal.html">PosturePortal</a></li>
           <li><a href="products/mailtrust.html">MailTrust</a></li>
-          <li><a href="products/dredd.html">Dredd</a></li>
+          <li><a href="products/apistate.html">APIState</a></li>
         </ul>
       </div>
       <div>
         <h2>Company</h2>
         <ul>
-          <li><a href="exposure-report.html">Free exposure report</a></li>
-          <li><a href="spoofing-report.html">Free spoofing check</a></li>
-          <li><a href="surface-report.html">Free surface scan</a></li>
           <li><a href="guides/index.html">Guides</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="platform.html">Platform</a></li>
-          <li><a href="for-msps.html">For MSPs</a></li>
+          <li><a href="for-msps.html">Partners</a></li>
           <li><a href="pricing.html">Pricing</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h2>Compare</h2>
-        <ul>
-          <li><a href="vs-cipp.html">vs CIPP</a></li>
-          <li><a href="vs-grc-platforms.html">vs GRC platforms</a></li>
-          <li><a href="vs-m365-governance.html">vs M365 governance</a></li>
-          <li><a href="vs-secure-score.html">vs Secure Score</a></li>
-        </ul>
+
         <h2>Trust</h2>
         <ul>
           <li><a href="limits.html">What we don't do</a></li>
@@ -265,6 +242,6 @@
   </div>
 </footer>
 
-<script src="js/site.js?v=8210387a0b"></script>
+<script src="js/site.js?v=1026b9a017"></script>
 </body>
 </html>

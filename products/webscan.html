@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WebScan: free website security grading, from TLS to DNS</title>
-<meta name="description" content="Grade the public face of every domain you own — TLS, headers, cookies, DNS, content and infrastructure — against the standards that define it. Free to run.">
+<title>WebScan: security checks of your public websites</title>
+<meta name="description" content="WebScan checks your public websites from outside: TLS and certificates, security headers, cookies, DNS and more, with history, schedules and waivers.">
 <meta name="theme-color" content="#151c4f">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SeQontrol">
 <meta property="og:locale" content="en">
-<meta property="og:title" content="WebScan: free website security grading, from TLS to DNS">
-<meta property="og:description" content="Grade the public face of every domain you own — TLS, headers, cookies, DNS, content and infrastructure — against the standards that define it. Free to run.">
+<meta property="og:title" content="WebScan: security checks of your public websites">
+<meta property="og:description" content="WebScan checks your public websites from outside: TLS and certificates, security headers, cookies, DNS and more, with history, schedules and waivers.">
 <meta property="og:url" content="https://seqontrol.com/products/webscan.html">
 <meta property="og:image" content="https://seqontrol.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -31,9 +31,9 @@
   "name": "WebScan",
   "url": "https://seqontrol.com/products/webscan.html",
   "applicationCategory": "SecurityApplication",
-  "applicationSubCategory": "Microsoft 365 security and compliance",
+  "applicationSubCategory": "Security monitoring",
   "operatingSystem": "Web-based",
-  "description": "Grade the public face of every domain you own — TLS, headers, cookies, DNS, content and infrastructure — against the standards that define it. Free to run.",
+  "description": "WebScan checks your public websites from outside: TLS and certificates, security headers, cookies, DNS and more, with history, schedules and waivers.",
   "isPartOf": { "@type": "SoftwareApplication", "name": "SeQontrol", "url": "https://seqontrol.com/" },
   "publisher": { "@id": "https://seqontrol.com/#organization" }
 }
@@ -49,7 +49,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="../css/styles.css?v=48bde023d7">
+<link rel="stylesheet" href="../css/styles.css?v=3dd6d2acb8">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -67,18 +67,13 @@
       <li><a href="../platform.html">Platform</a></li>
       <li class="has-sub"><a href="../products/index.html">Products</a>
         <ul class="subnav">
-          <li><a href="sharecare.html"><span class="dot tone-sharecare"></span>ShareCare</a></li>
-          <li><a href="securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
-          <li><a href="conditionalaccessportal.html"><span class="dot tone-condaccess"></span>ConditionalAccessPortal<span class="soon-tag">Soon</span></a></li>
           <li><a href="webscan.html"><span class="dot tone-webscan"></span>WebScan</a></li>
-          <li><a href="complianceportal.html"><span class="dot tone-compliance"></span>CompliancePortal<span class="soon-tag">Soon</span></a></li>
-          <li><a href="postureportal.html"><span class="dot tone-posture"></span>PosturePortal<span class="soon-tag">In dev</span></a></li>
           <li><a href="mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
-          <li><a href="dredd.html"><span class="dot tone-dredd"></span>Dredd<span class="soon-tag">In dev</span></a></li>
+          <li><a href="apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
         </ul>
       </li>
       <li><a href="../pricing.html">Pricing</a></li>
-      <li><a href="../for-msps.html">For MSPs</a></li>
+      <li><a href="../for-msps.html">Partners</a></li>
       <li><a href="../guides/index.html">Guides</a></li>
       <li><a href="../contact.html">Contact</a></li>
       <li class="nav-cta"><a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a></li>
@@ -91,18 +86,17 @@
   <section class="phero tone-webscan">
     <div class="wrap">
       <p class="breadcrumb"><a href="index.html">Products</a><span>/</span>WebScan</p>
-      <span class="eyebrow">Public-facing systems</span>
-      <h1>What your attacker sees first</h1>
+      <span class="eyebrow">Public websites</span>
+      <h1>What your visitors, and attackers, see first</h1>
       <p class="lede">
-        WebScan finds the public face of your organisation — including the hosts nobody wrote down — and
-        grades it against the published standards that define it. TLS, HTTP headers, cookies, DNS, exposed
-        services, content and infrastructure. <strong>No Microsoft 365 connection, no consent, no agent</strong>:
-        it sees what an anonymous visitor sees, and a free account runs the complete check set on demand.
+        WebScan checks your public websites from outside, against the published standards that define each
+        setting: TLS and certificates, security headers, cookies, DNS, content and infrastructure.
+        <strong>It needs no access to your systems</strong> and writes nothing anywhere. It keeps the results,
+        so you can see what changed.
       </p>
-      
       <div class="btn-row">
-        <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up and scan your site</a>
-        <a class="btn btn-ghost" href="../surface-report.html">Or send us a URL</a>
+        <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up and add a website</a>
+        <a class="btn btn-ghost" href="../pricing.html">Pricing</a>
       </div>
     </div>
   </section>
@@ -110,15 +104,13 @@
   <section>
     <div class="wrap">
       <div class="measure">
-
         <h2>Why it matters</h2>
-        <p>The outside is the only half of your posture an attacker can assess without credentials — and the
-            only half a prospective customer can check before they sign anything. It is also the half that
-            usually gets looked at once a year, by a different tool, and filed as a PDF that is wrong within
-            the month.</p>
-          <p>Nothing here is exotic. Weak TLS, a missing CAA record, a cookie without <code>Secure</code> — every
-            one is a known standard, publicly specified, and trivially checkable from outside. Which is exactly
-            why being wrong about them is hard to explain afterwards.</p>
+        <p>The outside of your website is the part anyone can check without credentials, including a customer
+          before they sign anything. It is also the part that usually gets looked at once a year, and is wrong
+          within the month.</p>
+        <p>Nothing here is exotic. Weak TLS, a missing CAA record, a cookie without <code>Secure</code>: every
+          one is a published standard and can be checked from outside. Which is exactly why being wrong about
+          them is hard to explain afterwards.</p>
       </div>
     </div>
   </section>
@@ -126,84 +118,63 @@
   <section>
     <div class="wrap split">
       <div>
-        <h2>What it does</h2>
+        <h2>What it checks</h2>
         <ul class="checklist tone-webscan">
-          <li><strong>Finds what you did not list</strong> — subdomain and asset discovery turns up the
-            hosts nobody remembered. Two sources, and they are not equally prompt: the names on the
-            certificate your site already served are read on the first scan, while certificate transparency
-            builds up as certificates are logged. The natural partner to the CAA check — CAA says who
-            <em>may</em> issue, transparency logs say who <em>did</em> — with the coverage caveat on the
-            <a href="../limits.html">limits page</a>, which you should read before relying on it.</li>
-          <li><strong>Transport and certificates</strong> — TLS versions and cipher suites, the certificate
-            chain and its expiry, HSTS, and a client handshake simulation that answers the question a version
-            list cannot: which browsers and clients can actually connect.</li>
-          <li><strong>HTTP configuration</strong> — security headers, cookie flags, the redirect chain. Small
-            configuration facts that are individually dull and collectively the difference between a
-            contained mistake and a session hijack.</li>
-          <li><strong>DNS hygiene</strong> — CAA, DNSSEC, nameserver and record hygiene. Who is allowed to
-            issue a certificate for your name, and can anyone tell if the answer changed.</li>
-          <li><strong>Content and infrastructure</strong> — exposed paths and files, a published
-            <code>security.txt</code>, open ports and services reachable from outside, and what your server
-            volunteers about itself.</li>
-          <li><strong>Modern protocol readiness</strong> — IPv6 and the current transport stack, because
-            reachability is part of posture and the answer is rarely what people assume.</li>
-          <li><strong>Every check cites its standard</strong> — the RFC or specification is printed next to
-            the finding, which is what turns "the scanner says so" into a change request someone approves.</li>
-          <li><strong>Free with every SeQontrol account</strong> — one URL at a time, fire and forget. Every check, at no
-            cost and with no expiry date. You pay when you want the answer kept.</li>
+          <li><strong>TLS and certificates</strong>: HTTPS and the redirect to it, certificate validity, expiry,
+            chain and key strength, TLS 1.0 and 1.1 switched off, strong ciphers, OCSP and certificate
+            transparency.</li>
+          <li><strong>Security headers</strong>: HSTS, Content Security Policy, framing, MIME sniffing,
+            Referrer-Policy, Permissions-Policy, the cross-origin headers, and whether the server gives away
+            its version.</li>
+          <li><strong>Cookies</strong>: <code>Secure</code>, <code>HttpOnly</code>, <code>SameSite</code> and
+            the <code>__Host-</code> and <code>__Secure-</code> prefixes.</li>
+          <li><strong>DNS</strong>: DNSSEC, CAA, dangling CNAME records that allow a subdomain takeover, and
+            whether zone transfers are refused.</li>
+          <li><strong>Content and infrastructure</strong>: mixed content, a published
+            <code>security.txt</code>, IPv6 records, and which firewall or CDN sits in front.</li>
+          <li><strong>Modern protocols</strong>: TLS 1.3, HTTP/2, HTTP/3 and HTTPS over IPv6.</li>
+          <li><strong>Exposure and client compatibility</strong>: sensitive ports open to the internet, the
+            attack surface, and which modern and legacy clients can connect.</li>
+          <li><strong>Most checks cite their standard</strong>: the RFC or specification is shown next to the
+            finding, with why it matters and how to fix it.</li>
         </ul>
-        <div class="note honest">
-          <h3>How it runs, and why free is free</h3>
-          <p class="mb0">Each scan is a short-lived Azure Function. Nothing is installed, nothing runs inside
-            your tenant, and on the free tier nothing is written down when the scan finishes — which is
-            precisely what makes it free to give away. It is also why free scans are on demand only: nothing
-            schedules itself, so a free scan costs what it costs and then stops.</p>
-          <p class="mb0">The free tier runs one URL at a time and keeps nothing, which is what lets it stay
-            free indefinitely rather than becoming a trial. It is also authenticated — an anonymous scanner
-            aimed at domains the caller does not own is reconnaissance run from our addresses, and that ends
-            with our egress ranges on a blocklist and somebody else's abuse report.</p>
-        </div>
 
         <div class="note plain">
-          <h3>What it is not, today</h3>
-          <p>Not a penetration test. WebScan grades configuration against published standards; as it stands it
-            does not attempt exploitation and cannot see anything behind a login. Active testing and
-            authenticated scanning are <a href="#roadmap">on the roadmap</a> — until they ship, this paragraph
-            is the accurate description.</p>
-          <p class="mb0">What will not change: it never writes — not to your DNS, not to your web server. DNS
-            write-back belongs to <a href="mailtrust.html">MailTrust</a>, which also owns SPF, DKIM and DMARC.
-            Those are mail authentication rather than web configuration, and they will not be duplicated here.</p>
+          <h3>What it is not</h3>
+          <p>Not a penetration test. WebScan checks configuration against published standards. It does not try
+            to break in, and it cannot see anything behind a login. A good result says the outside is
+            configured well. It does not say the application is safe.</p>
+          <p class="mb0">It does not check your e-mail records either. SPF, DKIM and DMARC are
+            <a href="mailtrust.html">MailTrust</a>, on the same domains.</p>
         </div>
       </div>
 
       <aside class="aside">
         <h3>Status</h3>
         <ul><li><span class="status built">Available</span> Running today</li></ul>
-        <h3>Metered on</h3>
-        <ul><li>Free with every SeQontrol account. Pro counted per monitored site.</li></ul>
-        <h3>Writes to your tenant?</h3>
-        <ul><li>No. It never writes anywhere.</li></ul>
-        <h3>Needs a connection?</h3>
-        <ul><li>No. It scans public endpoints, so it works on a domain you do not own yet.</li></ul>
-        <h3>Covers</h3>
+        <h3>Price</h3>
+        <div class="price-cell">
+          <!--PRICE:webscan-->
+          <span class="unit">per monitored website / month</span>
+          <dl>
+            <dt>List price</dt><dd>€20</dd>
+          </dl>
+          <span class="note-line">Excluding VAT. 30-day trial, without payment details.</span>
+          <!--/PRICE-->
+        </div>
+        <h3>Writes to your systems?</h3>
+        <ul><li>No. It writes nothing anywhere.</li></ul>
+        <h3>Needs access?</h3>
+        <ul><li>No. It checks public websites from outside, as any visitor can.</li></ul>
+        <h3>Keeps</h3>
         <ul>
-          <li>Subdomain and asset discovery <span class="dim">(Pro)</span></li>
-          <li>Certificate transparency monitoring <span class="dim">(Pro)</span></li>
-          <li>TLS configuration, certificates and client handshake</li>
-          <li>HTTP security headers</li>
-          <li>Cookie flags</li>
-          <li>CAA, DNSSEC and DNS hygiene</li>
-          <li>Open ports and exposed services</li>
-          <li>IPv6 and protocol readiness</li>
-          <li>Content and infrastructure exposure</li>
+          <li>Results and history for 365 days</li>
+          <li>Up to ten schedules per website</li>
+          <li>Waivers for findings you accept</li>
         </ul>
-        <h3>Not yet</h3>
-        <ul><li><a href="#roadmap">CVE correlation, active testing and more</a> — named, not shipped</li></ul>
         <h3>Pairs with</h3>
         <ul>
-          <li><a href="complianceportal.html">CompliancePortal</a> — findings become evidence (coming soon)</li>
-          <li><a href="mailtrust.html">MailTrust</a> — the mail half of the same domains</li>
-          <li><a href="securityportal.html">SecurityPortal</a> — the inside-the-tenant half</li>
+          <li><a href="mailtrust.html">MailTrust</a>: the e-mail side of the same domains</li>
         </ul>
       </aside>
     </div>
@@ -217,9 +188,10 @@
         <p>The screen you will actually work in.</p>
       </div>
 
-      <h3>A grade you can take apart</h3>
-      <p class="lede" style="max-width:730px">Not a letter and a list of red crosses. Every failure carries the standard it breaks, why that
-          matters, the fix, and — if you are not going to fix it — somewhere to say so.</p>
+      <h3>A score you can take apart</h3>
+      <p class="lede" style="max-width:730px">Not a letter and a list of red crosses. Every failure carries the
+        standard it breaks, why that matters, the fix and, if you are not going to fix it, somewhere to say
+        so.</p>
 
       <div class="shot-feature">
         <figure class="shot">
@@ -240,16 +212,16 @@
         <div>
           <h4>Four result states, kept apart</h4>
           <p>Passed, failed, not assessed and not applicable are kept apart. A check that could not run is
-            never folded into either column — a grade that hides its own gaps is worse than no grade.</p>
+            never counted as a pass.</p>
           <ol class="notes">
-            <li><b>A grade, and what it is made of.</b> The four counts sit next to the score, so a low
-              number can be read rather than argued with.</li>
-            <li><b>Every failure cites the RFC.</b> The standard is the reason. That is what turns a
-              scanner result into a change someone will actually approve.</li>
-            <li><b>Why it matters, then the fix, then a waiver.</b> If you are not going to fix it, say so
-              on the record — the check stays on screen either way, and the waiver expires.</li>
+            <li><b>A score, and what it is made of.</b> The four counts sit next to the score, so a low number
+              can be read rather than argued with.</li>
+            <li><b>Most checks cite the RFC or specification.</b> That is what turns a scanner result into a change
+              someone will approve.</li>
+            <li><b>Why it matters, then the fix, then a waiver.</b> If you are not going to fix it, say so on
+              the record.</li>
           </ol>
-          <p class="cta-under"><a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up and scan your site</a></p>
+          <p class="cta-under"><a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up and add a website</a></p>
           <p class="small dim" style="margin:.7rem 0 0">Domain replaced in the screenshot. The findings are
             the real ones.</p>
         </div>
@@ -259,18 +231,16 @@
 
   <section>
     <div class="wrap">
-      <h2>Capability and what you get from it</h2>
-      <div class="table-wrap table-scroll" tabindex="0" role="group" aria-label="Capability and what you get from it">
+      <h2>How you work with it</h2>
+      <div class="table-wrap table-scroll" tabindex="0" role="group" aria-label="How you work with it">
         <table>
-          <thead><tr><th scope="col">Capability</th><th scope="col">What it means for you</th></tr></thead>
+          <thead><tr><th scope="col">What</th><th scope="col">How it works</th></tr></thead>
           <tbody>
-            <tr><td>Unauthenticated, from outside</td><td>No consent to arrange; a licensed site can be one you do not own yet</td></tr>
-            <tr><td>Standard references on every check</td><td>The finding is a specification, not an opinion</td></tr>
-            <tr><td>Four result states, kept apart</td><td>An unreadable check never becomes a quiet pass</td></tr>
-            <tr><td>Scheduled scans and retained history</td><td>Proof the configuration held between audits</td></tr>
-            <tr><td>Waivers with mandatory expiry</td><td>Accepting a risk is recorded and re-surfaces, not buried</td></tr>
-            <tr><td>Control tags on every finding</td><td>Public-facing systems are recorded against the controls they prove, ready for CompliancePortal when it ships</td></tr>
-            <tr><td>Fleet view across domains and tenants</td><td>Rank a client book by public exposure in one screen</td></tr>
+            <tr><td>Monitored websites</td><td>Add the websites you want checked. Each one is a monitored website, and that is what you pay for.</td></tr>
+            <tr><td>Schedules</td><td>Set up to ten schedules per website, at least an hour apart. You can also scan on demand.</td></tr>
+            <tr><td>History</td><td>Results are kept for 365 days, and the latest result of each website is always kept.</td></tr>
+            <tr><td>Waivers</td><td>Accept a finding you are not going to fix with a waiver. The decision is recorded in the audit log.</td></tr>
+            <tr><td>Removing a website</td><td>A removed website can be restored for 30 days.</td></tr>
           </tbody>
         </table>
       </div>
@@ -283,138 +253,27 @@
       <div class="grid grid-2">
         <article class="card">
           <h3>"Free tools already grade my TLS."</h3>
-          <p>They do, well. Then they forget, and the result lives in a browser tab. WebScan's difference is
-            not the check — it is that the result is kept, tagged to a control, and sits next to the rest of
-            your posture instead of in someone's bookmarks.</p>
+          <p>They do, well. Then they forget, and the result lives in a browser tab. WebScan keeps the result,
+            runs on your schedule and keeps the history, including when each finding was first seen and when it
+            was resolved.</p>
         </article>
         <article class="card">
           <h3>"We had a penetration test in March."</h3>
-          <p>A penetration test is a date. Certificates expire, headers get dropped in a deploy, a new
-            subdomain appears. This is the part of that report that should have been a schedule.</p>
-        </article>
-        <article class="card">
-          <h3>"Is the free tier crippled?"</h3>
-          <p>Not in what it checks — the check set is identical and so is the result. It is capped in reach:
-            one URL at a time, and it forgets. Nothing is held back to make the paid version look cleverer;
-            what you buy is the memory.</p>
+          <p>A penetration test is a date. Certificates expire, headers get dropped in a deploy, a CNAME is
+            left pointing at something you no longer own. This is the part of that report that should have
+            been a schedule.</p>
         </article>
         <article class="card">
           <h3>"Can it break my site?"</h3>
-          <p>It requests pages and reads DNS the way any visitor does. No exploitation, no fuzzing, no load.
-            If a scan could take your site down, an ordinary crawler already would have. Should active
-            testing ever ship — it is <a href="#roadmap">on the roadmap</a> — it will be a separate,
-            explicitly consented mode, never something the default scan starts doing.</p>
+          <p>It requests pages and reads DNS the way a visitor does. No exploitation, no fuzzing, no load
+            testing.</p>
         </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="licensing">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Free and Pro</span>
-        <h2>What Free does and what Pro adds</h2>
-        <p>The free tier is a complete scanner, not a teaser — every check, every result, on one site three
-          times a day. What it does not do is remember, and remembering is the whole of the paid product.
-          Two licences: scan it, or keep it.</p>
-      </div>
-
-      <div class="grid grid-2">
-        <article class="card tone-webscan">
-          <h3>Free</h3>
-          <p class="small dim mb0" style="margin-top:-.4rem">With every SeQontrol account, automatically</p>
-          <p>Every check, every result — one URL at a time, fire and forget. Nothing is withheld from the
-            check set; what it does not do is remember. When you close the page it is gone: no history, no
-            evidence, nothing watching between scans.</p>
-          <p class="mb0"><strong>Discovery is not part of free</strong>, and not as a lever: it is an
-            inventory of what appeared and when, so it needs a saved site to attach to and a yesterday to
-            compare against. Free has neither.</p>
-          <p class="mb0"><strong>Good for:</strong> checking a site whenever you want to know. Proving a fix
-            landed. Deciding whether Pro is worth it on evidence rather than on a demo.</p>
+        <article class="card">
+          <h3>"Does it alert me when something fails?"</h3>
+          <p>Not yet. You see new results in WebScan. Today WebScan notifies your admins only of admin
+            actions, such as a website being removed. <a href="../limits.html">The limits page</a> lists what
+            else it does not do.</p>
         </article>
-
-        <article class="card tone-webscan">
-          <h3>Pro</h3>
-          <p class="small dim mb0" style="margin-top:-.4rem">Per monitored site</p>
-          <p>The site becomes something we remember, and something that re-scans itself on a cadence you set.
-            Runs are retained, history plots, findings and waivers exist, the audit trail records who decided
-            what, and findings carry control tags, ready for <a href="complianceportal.html">CompliancePortal</a>
-            when it ships.</p>
-          <p>It also starts the daily watches: a certificate expiring in thirty days is a fact that
-            arrives on a clock, not on a scan. Those read stored data and send nothing to your site — which is
-            why they need a saved site to exist at all, and why free cannot have them.</p>
-          <p class="mb0"><strong>Discovery is included and never billed.</strong> Hostnames found under a site
-            you already pay for cost nothing and are listed, not scanned — the name, whether it still
-            resolves, and where it pointed. Turning one into a monitored site is your decision and a button;
-            only then is it scanned, and only then does it count.</p>
-        </article>
-      </div>
-
-      <div class="note plain">
-        <h3>One paid licence, not a ladder</h3>
-        <p class="mb0">Keeping a scan and scheduling it used to be separate tiers. That sold a distinction
-          nobody actually makes: a saved site nobody re-scans is a stale record, and a schedule that keeps
-          nothing is a cron job with no output. Pro grants both, and there is nothing between them worth
-          charging for.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="roadmap">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow" style="color: var(--t-webscan)">Named, not shipped</span>
-        <h2>What WebScan does not check yet</h2>
-        <p>Everything below is something a competing tool does today and WebScan does not. It is written
-          here rather than discovered during an evaluation. None of it is built, none of it is dated, and
-          none of it is included in a licence you buy today.</p>
-      </div>
-
-      <div class="grid grid-3">
-        <article class="card tone-webscan">
-          <h3>Correlating what it already finds</h3>
-          <p>WebScan reports the software a server discloses and the endpoints it can see. It does not yet
-            join those facts to anything.</p>
-          <ul class="checklist tone-webscan">
-            <li><strong>Known-CVE correlation</strong> against disclosed software versions</li>
-            <li><strong>API endpoint discovery</strong></li>
-          </ul>
-          <p class="mb0">Both extend a check that already runs. CVE correlation also brings a vulnerability
-            database to keep current, which is a maintenance commitment rather than a feature.</p>
-        </article>
-
-        <article class="card tone-webscan">
-          <h3>Actively testing, not just grading</h3>
-          <p>A change in kind, not degree, and the one to be most careful about — it brings false positives,
-            scan windows and permission-to-test paperwork with it.</p>
-          <ul class="checklist tone-webscan">
-            <li><strong>Active vulnerability testing</strong> — injection, cross-site scripting and the rest</li>
-            <li><strong>Authenticated scanning</strong>, behind a login</li>
-          </ul>
-          <p class="mb0">If these arrive they will be an explicit, separately consented mode. The free tier
-            stays what it is now: unauthenticated, non-intrusive, and safe to point at anything.</p>
-        </article>
-
-        <article class="card tone-webscan">
-          <h3>Signals from beyond the site itself</h3>
-          <p>Things that say something about exposure without being a property of your web configuration.</p>
-          <ul class="checklist tone-webscan">
-            <li><strong>Leaked credential and breach exposure</strong></li>
-            <li><strong>Lookalike and typosquatted domains</strong></li>
-            <li><strong>IP and domain reputation, blocklist presence</strong></li>
-            <li><strong>Malware and defacement detection</strong> on served content</li>
-            <li><strong>Third-party portfolio scoring</strong> — rating the vendors you depend on</li>
-          </ul>
-          <p class="mb0">The last would take WebScan into third-party risk management, a different buyer and
-            a different product. It is listed so you know it is being considered, not because it is settled.</p>
-        </article>
-      </div>
-
-      <div class="note plain">
-        <h3>One thing that is not a gap</h3>
-        <p class="mb0">Comparison tables will show WebScan missing SPF, DKIM and DMARC. That is deliberate
-          and permanent: mail authentication is <a href="mailtrust.html">MailTrust</a>, on the same domains,
-          feeding the same findings store. It is not absent from the platform — only from this product.</p>
       </div>
     </div>
   </section>
@@ -422,20 +281,21 @@
   <section class="tight">
     <div class="wrap">
       <div class="provider-strip">
-        <p><strong>Scanning sites for clients?</strong> One fleet view of every client&rsquo;s public-facing systems, sites pooled across your book and partner margin &mdash; and a free surface scan to take into a prospect meeting.</p>
-        <a class="btn btn-ghost" href="../for-msps.html">See the provider model</a>
+        <p><strong>Checking websites for your customers?</strong> Partners manage their customers&rsquo;
+          organisations, with the customer&rsquo;s approval.</p>
+        <a class="btn btn-ghost" href="../for-msps.html">How partners work</a>
       </div>
     </div>
   </section>
 
   <section class="cta">
     <div class="wrap">
-      <h2>Pick a domain and find out</h2>
-      <p>Your own, free, three times a day. You will see exactly what the licensed version would have
-        recorded — the difference is what happens to it afterwards.</p>
+      <h2>Pick a website and find out</h2>
+      <p>Sign up and add your own. The first 30 days are free, and you do not need to give payment
+        details.</p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up and scan your site</a>
-        <a class="btn btn-ghost" href="#licensing">What free covers, and what it does not</a>
+        <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up and add a website</a>
+        <a class="btn btn-ghost" href="../limits.html">What it does not do</a>
       </div>
     </div>
   </section>
@@ -454,43 +314,29 @@
     </a>
         <img class="footer-tagline" src="../assets/seqontrol-tagline-on-dark-320.png"
              alt="Secure. Compliant. Confident." width="260" height="12" decoding="async" loading="lazy">
-        <p class="blurb">Security, compliance and configuration governance for Microsoft 365.</p>
+        <p class="blurb">Security checks for your websites, e-mail domains and system configuration.</p>
       </div>
       <div>
         <h2>Products</h2>
         <ul>
-          <li><a href="sharecare.html">ShareCare</a></li>
-          <li><a href="securityportal.html">SecurityPortal</a></li>
-          <li><a href="conditionalaccessportal.html">ConditionalAccessPortal</a></li>
           <li><a href="webscan.html">WebScan</a></li>
-          <li><a href="complianceportal.html">CompliancePortal</a></li>
-          <li><a href="postureportal.html">PosturePortal</a></li>
           <li><a href="mailtrust.html">MailTrust</a></li>
-          <li><a href="dredd.html">Dredd</a></li>
+          <li><a href="apistate.html">APIState</a></li>
         </ul>
       </div>
       <div>
         <h2>Company</h2>
         <ul>
-          <li><a href="../exposure-report.html">Free exposure report</a></li>
-          <li><a href="../spoofing-report.html">Free spoofing check</a></li>
-          <li><a href="../surface-report.html">Free surface scan</a></li>
           <li><a href="../guides/index.html">Guides</a></li>
           <li><a href="../about.html">About</a></li>
           <li><a href="../platform.html">Platform</a></li>
-          <li><a href="../for-msps.html">For MSPs</a></li>
+          <li><a href="../for-msps.html">Partners</a></li>
           <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h2>Compare</h2>
-        <ul>
-          <li><a href="../vs-cipp.html">vs CIPP</a></li>
-          <li><a href="../vs-grc-platforms.html">vs GRC platforms</a></li>
-          <li><a href="../vs-m365-governance.html">vs M365 governance</a></li>
-          <li><a href="../vs-secure-score.html">vs Secure Score</a></li>
-        </ul>
+
         <h2>Trust</h2>
         <ul>
           <li><a href="../limits.html">What we don't do</a></li>
@@ -507,6 +353,6 @@
   </div>
 </footer>
 
-<script src="../js/site.js?v=8210387a0b"></script>
+<script src="../js/site.js?v=1026b9a017"></script>
 </body>
 </html>

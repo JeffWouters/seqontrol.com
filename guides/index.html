@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Microsoft 365 security guides: Copilot, DMARC, audit evidence</title>
-<meta name="description" content="Practical guides on Copilot exposure, DMARC enforcement and compliance evidence — written to be useful whether or not you ever buy anything.">
+<title>Guides on e-mail security and DMARC | SeQontrol</title>
+<meta name="description" content="Practical guides on e-mail security and DMARC enforcement, written to be useful whether or not you ever buy anything from SeQontrol.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; object-src 'none'">
 <link rel="canonical" href="https://seqontrol.com/guides/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SeQontrol">
 <meta property="og:locale" content="en">
-<meta property="og:title" content="Microsoft 365 security guides: Copilot, DMARC, audit evidence">
-<meta property="og:description" content="Practical guides on Copilot exposure, DMARC enforcement and compliance evidence — written to be useful whether or not you ever buy anything.">
+<meta property="og:title" content="Guides on e-mail security and DMARC | SeQontrol">
+<meta property="og:description" content="Practical guides on e-mail security and DMARC enforcement, written to be useful whether or not you ever buy anything from SeQontrol.">
 <meta property="og:url" content="https://seqontrol.com/guides/">
 <meta property="og:image" content="https://seqontrol.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="../css/styles.css?v=48bde023d7">
+<link rel="stylesheet" href="../css/styles.css?v=3dd6d2acb8">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -46,18 +46,13 @@
       <li><a href="../platform.html">Platform</a></li>
       <li class="has-sub"><a href="../products/index.html">Products</a>
         <ul class="subnav">
-          <li><a href="../products/sharecare.html"><span class="dot tone-sharecare"></span>ShareCare</a></li>
-          <li><a href="../products/securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
-          <li><a href="../products/conditionalaccessportal.html"><span class="dot tone-condaccess"></span>ConditionalAccessPortal<span class="soon-tag">Soon</span></a></li>
           <li><a href="../products/webscan.html"><span class="dot tone-webscan"></span>WebScan</a></li>
-          <li><a href="../products/complianceportal.html"><span class="dot tone-compliance"></span>CompliancePortal<span class="soon-tag">Soon</span></a></li>
-          <li><a href="../products/postureportal.html"><span class="dot tone-posture"></span>PosturePortal<span class="soon-tag">In dev</span></a></li>
           <li><a href="../products/mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
-          <li><a href="../products/dredd.html"><span class="dot tone-dredd"></span>Dredd<span class="soon-tag">In dev</span></a></li>
+          <li><a href="../products/apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
         </ul>
       </li>
       <li><a href="../pricing.html">Pricing</a></li>
-      <li><a href="../for-msps.html">For MSPs</a></li>
+      <li><a href="../for-msps.html">Partners</a></li>
       <li><a href="../guides/index.html">Guides</a></li>
       <li><a href="../contact.html">Contact</a></li>
       <li class="nav-cta"><a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a></li>
@@ -70,8 +65,8 @@
   <section class="hero">
     <div class="wrap wrap-narrow">
       <span class="eyebrow">Guides</span>
-      <h1>Microsoft 365 security guides</h1>
-      <p class="lede">What we have learned building this, written to be useful on its own &mdash; for admins, and for providers running the same checks across many tenants. No gates, no forms in the middle, no email required to read the good part.</p>
+      <h1>Guides</h1>
+      <p class="lede">What we have learned building this, written to be useful on its own. No gates, no forms in the middle, no e-mail address required to read the good part.</p>
     </div>
   </section>
 
@@ -79,16 +74,8 @@
     <div class="wrap wrap-narrow">
       <div class="grid grid-2">
         <article class="card">
-          <h2><a href="what-copilot-can-reach.html">What Copilot can actually reach in Microsoft 365</a></h2>
-          <p>Copilot does not break permissions. It obeys them — which is exactly the problem, because most tenants have no idea what their permissions currently allow.</p>
-        </article>
-        <article class="card">
           <h2><a href="dmarc-without-breaking-mail.html">Getting to DMARC enforcement without breaking your mail</a></h2>
           <p>Many domains that publish DMARC never get past p=none, which monitors and blocks nothing. The reason is not ignorance — it is that enforcing without an inventory is genuinely dangerous.</p>
-        </article>
-        <article class="card">
-          <h2><a href="evidence-auditors-accept.html">Evidence auditors accept, and evidence they merely tolerate</a></h2>
-          <p>A screenshot proves a setting was correct on the day somebody remembered to take it. Most compliance evidence is exactly that, and everyone involved knows it.</p>
         </article>
       </div>
     </div>
@@ -96,11 +83,11 @@
 
   <section class="cta">
     <div class="wrap">
-      <h2>Try any of it on your own environment</h2>
-      <p>Sign up and connect a tenant when you are ready, or start with the free domain check, which reads only what your DNS already publishes.</p>
+      <h2>Try it on your own websites and domains</h2>
+      <p>Sign up and try every available product free for 30 days. You do not need to give payment details.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
-        <a class="btn btn-ghost" href="../spoofing-report.html">Scan a domain first</a>
+        <a class="btn btn-ghost" href="../products/index.html">See the products</a>
       </div>
     </div>
   </section>
@@ -119,43 +106,29 @@
     </a>
         <img class="footer-tagline" src="../assets/seqontrol-tagline-on-dark-320.png"
              alt="Secure. Compliant. Confident." width="260" height="12" decoding="async" loading="lazy">
-        <p class="blurb">Security, compliance and configuration governance for Microsoft 365.</p>
+        <p class="blurb">Security checks for your websites, e-mail domains and system configuration.</p>
       </div>
       <div>
         <h2>Products</h2>
         <ul>
-          <li><a href="../products/sharecare.html">ShareCare</a></li>
-          <li><a href="../products/securityportal.html">SecurityPortal</a></li>
-          <li><a href="../products/conditionalaccessportal.html">ConditionalAccessPortal</a></li>
           <li><a href="../products/webscan.html">WebScan</a></li>
-          <li><a href="../products/complianceportal.html">CompliancePortal</a></li>
-          <li><a href="../products/postureportal.html">PosturePortal</a></li>
           <li><a href="../products/mailtrust.html">MailTrust</a></li>
-          <li><a href="../products/dredd.html">Dredd</a></li>
+          <li><a href="../products/apistate.html">APIState</a></li>
         </ul>
       </div>
       <div>
         <h2>Company</h2>
         <ul>
-          <li><a href="../exposure-report.html">Free exposure report</a></li>
-          <li><a href="../spoofing-report.html">Free spoofing check</a></li>
-          <li><a href="../surface-report.html">Free surface scan</a></li>
           <li><a href="../guides/index.html">Guides</a></li>
           <li><a href="../about.html">About</a></li>
           <li><a href="../platform.html">Platform</a></li>
-          <li><a href="../for-msps.html">For MSPs</a></li>
+          <li><a href="../for-msps.html">Partners</a></li>
           <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h2>Compare</h2>
-        <ul>
-          <li><a href="../vs-cipp.html">vs CIPP</a></li>
-          <li><a href="../vs-grc-platforms.html">vs GRC platforms</a></li>
-          <li><a href="../vs-m365-governance.html">vs M365 governance</a></li>
-          <li><a href="../vs-secure-score.html">vs Secure Score</a></li>
-        </ul>
+
         <h2>Trust</h2>
         <ul>
           <li><a href="../limits.html">What we don't do</a></li>
@@ -172,6 +145,6 @@
   </div>
 </footer>
 
-<script src="../js/site.js?v=8210387a0b"></script>
+<script src="../js/site.js?v=1026b9a017"></script>
 </body>
 </html>

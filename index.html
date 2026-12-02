@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Microsoft 365 exposure, posture and DMARC for MSPs | SeQontrol</title>
-<meta name="description" content="See what your Microsoft 365 tenants over-share, how their posture scores and who can spoof their domains, for one environment or a whole client book.">
+<title>SeQontrol: website, e-mail and API configuration checks</title>
+<meta name="description" content="SeQontrol checks your public websites, the e-mail security of your domains and, soon, the configuration of your systems. For businesses.">
 <meta name="theme-color" content="#151c4f">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SeQontrol">
 <meta property="og:locale" content="en">
-<meta property="og:title" content="Microsoft 365 exposure, posture and DMARC for MSPs | SeQontrol">
-<meta property="og:description" content="See what your Microsoft 365 tenants over-share, how their posture scores and who can spoof their domains, for one environment or a whole client book.">
+<meta property="og:title" content="SeQontrol: website, e-mail and API configuration checks">
+<meta property="og:description" content="SeQontrol checks your public websites, the e-mail security of your domains and, soon, the configuration of your systems. For businesses.">
 <meta property="og:url" content="https://seqontrol.com/">
 <meta property="og:image" content="https://seqontrol.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -32,7 +32,7 @@
   "name": "SeQontrol",
   "url": "https://seqontrol.com/",
   "logo": "https://seqontrol.com/assets/seqontrol-symbol.png",
-  "description": "A multi-tenant platform for Microsoft 365 security, compliance and configuration governance."
+  "description": "Security checks for public websites, e-mail domains and system configuration."
 }
 </script>
 <script type="application/ld+json">
@@ -46,7 +46,7 @@
   "publisher": { "@id": "https://seqontrol.com/#organization" }
 }
 </script>
-<link rel="stylesheet" href="css/styles.css?v=48bde023d7">
+<link rel="stylesheet" href="css/styles.css?v=3dd6d2acb8">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,18 +64,13 @@
       <li><a href="platform.html">Platform</a></li>
       <li class="has-sub"><a href="products/index.html">Products</a>
         <ul class="subnav">
-          <li><a href="products/sharecare.html"><span class="dot tone-sharecare"></span>ShareCare</a></li>
-          <li><a href="products/securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
-          <li><a href="products/conditionalaccessportal.html"><span class="dot tone-condaccess"></span>ConditionalAccessPortal<span class="soon-tag">Soon</span></a></li>
           <li><a href="products/webscan.html"><span class="dot tone-webscan"></span>WebScan</a></li>
-          <li><a href="products/complianceportal.html"><span class="dot tone-compliance"></span>CompliancePortal<span class="soon-tag">Soon</span></a></li>
-          <li><a href="products/postureportal.html"><span class="dot tone-posture"></span>PosturePortal<span class="soon-tag">In dev</span></a></li>
           <li><a href="products/mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
-          <li><a href="products/dredd.html"><span class="dot tone-dredd"></span>Dredd<span class="soon-tag">In dev</span></a></li>
+          <li><a href="products/apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
         </ul>
       </li>
       <li><a href="pricing.html">Pricing</a></li>
-      <li><a href="for-msps.html">For MSPs</a></li>
+      <li><a href="for-msps.html">Partners</a></li>
       <li><a href="guides/index.html">Guides</a></li>
       <li><a href="contact.html">Contact</a></li>
       <li class="nav-cta"><a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a></li>
@@ -85,272 +80,29 @@
 
 <main id="main">
 
-  <!-- ---------------------------------------------------------- hero + doors -->
+  <!-- ---------------------------------------------------------- hero -->
   <section class="hero">
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <span class="pill">Microsoft 365 exposure, posture and DMARC &middot; for MSPs and their clients</span>
-          <h1>See what your Microsoft 365 tenants over-share, how their posture scores and what they expose.</h1>
+          <span class="pill">Website, e-mail and configuration checks &middot; for businesses</span>
+          <h1>See when your security settings change, before someone else finds out.</h1>
           <p class="lede">
-            SeQontrol watches everything your Microsoft 365 environment exposes &mdash; sharing and permissions,
-            security posture, email authentication and your public-facing systems &mdash; with <strong>every
-            finding linked to the security or compliance control it validates</strong>.
+            SeQontrol checks your public websites, the e-mail security of your domains and, soon, the
+            configuration of your systems. <strong>It keeps the history</strong>, so you can see what changed and
+            when.
           </p>
           <div class="btn-row">
             <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
-            <a class="btn btn-ghost" href="exposure-report.html">Get my free exposure report</a>
+            <a class="btn btn-ghost" href="products/index.html">See the products</a>
           </div>
         </div>
         <ul class="facts" aria-label="SeQontrol in four facts">
-          <li><b>Built by</b>People, with AI assistance</li>
-          <li><b>Your data</b>Stays in Azure (Europe)</li>
-          <li><b>Access</b>We require minimal read access. Based on what you enable we'll require separate
-            and explicit consent, which you can remove at any time.</li>
-          <li><b>Pricing</b><a href="pricing.html">Every price is on this page</a></li>
+          <li><b>Trial</b>30 days of every available product, without payment details</li>
+          <li><b>Your data</b>Stored in Microsoft Azure, in the EU</li>
+          <li><b>Pricing</b>Per website, per domain or per connection. <a href="pricing.html">Every price is published</a></li>
+          <li><b>Contract</b><a href="legal/service-agreement.html">The service agreement</a> is published in full</li>
         </ul>
-      </div>
-
-      <p class="doors-label" id="doors-label">Who&rsquo;s looking after this environment?</p>
-      <div class="doors" role="group" aria-labelledby="doors-label" data-doors>
-        <a class="door" href="#estate" data-door="estate">
-          <span class="door-n">Customer</span>
-          <span class="door-t">I manage one Microsoft 365 environment</span>
-          <span class="door-d">Admins, security leads and identity owners heading into a Copilot rollout
-            or an audit.</span>
-        </a>
-        <a class="door" href="#fleet" data-door="fleet">
-          <span class="door-n">MSP</span>
-          <span class="door-t">I manage multiple environments</span>
-          <span class="door-d">MSPs, MSSPs and vCISO practices who need one view across every client.</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ---------------------------------------------------------- door 1 -->
-  <section id="estate" data-door-panel="estate">
-    <div class="wrap door-panel">
-      <div>
-        <span class="eyebrow">Customer &middot; One environment</span>
-        <h2>What changed for Microsoft 365 admins</h2>
-        <ol class="pressures">
-          <li>
-            <span class="n" aria-hidden="true">01</span>
-            <div>
-              <h3>Copilot reads what people can reach.</h3>
-              <p>Copilot surfaces anything a user can technically reach. Sharing links and group memberships nobody reviewed for years can now show up in Copilot answers &mdash; and the rollout stalls until somebody
-                can understand how widely sensitive data is exposed.</p>
-            </div>
-          </li>
-          <li>
-            <span class="n" aria-hidden="true">02</span>
-            <div>
-              <h3>Auditors ask for evidence over a period.</h3>
-              <p>Auditors increasingly expect evidence that controls operate continuously, not a screenshot
-                taken once a year. Every finding here is already linked to the security or compliance control it validates.</p>
-            </div>
-          </li>
-        </ol>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="exposure-report.html">Scan my tenant, free</a>
-          <a class="btn btn-ghost" href="products/sharecare.html">How ShareCare works</a>
-        </div>
-      </div>
-
-      <!-- Product carousel. Progressive: without JavaScript all four slides show, stacked; site.js adds
-           [data-carousel-ready], which reveals the controls and shows one slide at a time. -->
-      <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-label="Product screenshots">
-        <div class="carousel-tabs" role="tablist" aria-label="Choose a product">
-          <button type="button" role="tab" id="ctab-sharecare" aria-controls="cslide-sharecare">ShareCare</button>
-          <button type="button" role="tab" id="ctab-securityportal" aria-controls="cslide-securityportal">SecurityPortal</button>
-          <button type="button" role="tab" id="ctab-webscan" aria-controls="cslide-webscan">WebScan</button>
-          <button type="button" role="tab" id="ctab-mailtrust" aria-controls="cslide-mailtrust">MailTrust</button>
-        </div>
-        <div class="carousel-slides">
-
-          <figure class="shot carousel-slide" id="cslide-sharecare" role="tabpanel" aria-labelledby="ctab-sharecare">
-            <div class="shot-pan" tabindex="0">
-            <div class="shot-frame" style="--w:529px">
-              <picture><source srcset="assets/Screenshots/ShareCare/hero-attention.webp" type="image/webp"><img src="assets/Screenshots/ShareCare/hero-attention.png"
-                   alt="ShareCare overview: a needs-attention bar showing three anonymous links and 35
-                        privileged grants, above an exposure score of 39 out of 100."
-                   width="529" height="501" loading="eager" decoding="async"></picture>
-              <b class="pin" style="--x:66%; --y:22%" aria-hidden="true">1</b>
-              <b class="pin" style="--x:70%; --y:60%" aria-hidden="true">2</b>
-            </div>
-            </div>
-            <figcaption>
-              <b>ShareCare, on a real tenant.</b> The first screen answers the question you were asked,
-              before you have chosen a menu.
-              <ol class="notes">
-                <li><b>See the issues that need attention immediately</b>, with direct links to the affected
-                  items.</li>
-                <li><b>A clear exposure score</b>, with the ability to drill down to the affected users, files
-                  and permissions.</li>
-              </ol>
-              <a class="arrow-link carousel-more" href="products/sharecare.html">How ShareCare works</a>
-            </figcaption>
-          </figure>
-
-          <figure class="shot carousel-slide" id="cslide-securityportal" role="tabpanel" aria-labelledby="ctab-securityportal">
-            <div class="shot-pan" tabindex="0">
-            <div class="shot-frame" style="--w:1196px">
-              <picture><source srcset="assets/Screenshots/SecurityPortal/category-rows.webp" type="image/webp"><img src="assets/Screenshots/SecurityPortal/category-rows.png"
-                   alt="Category rows for authentication and identity, devices, data protection, apps and
-                        collaboration, and email and messaging — each with a pass, warning and fail split
-                        and a separate count of critical or high failures and unassessed checks."
-                   width="1196" height="514" loading="lazy" decoding="async"></picture>
-              <b class="pin" style="--x:58%; --y:10%" aria-hidden="true">1</b>
-              <b class="pin" style="--x:58%; --y:91%" aria-hidden="true">2</b>
-            </div>
-            </div>
-            <figcaption>
-              <b>SecurityPortal.</b> Grouped the way you would fix it — by area, worst first, with the
-              unassessed count kept next to the failures rather than buried under them.
-              <ol class="notes">
-                <li><b>Two numbers, not one.</b> What is failing at Critical or High, and what was never
-                  assessed. A row can be quiet because it is clean or because nobody could look.</li>
-                <li><b>A row that is entirely unassessed says so.</b> Nothing failing, nothing passing,
-                  ten checks unread — which is a licensing conversation, not a security win.</li>
-              </ol>
-              <a class="arrow-link carousel-more" href="products/securityportal.html">How SecurityPortal works</a>
-            </figcaption>
-          </figure>
-
-          <figure class="shot carousel-slide" id="cslide-webscan" role="tabpanel" aria-labelledby="ctab-webscan">
-            <div class="shot-pan" tabindex="0">
-            <div class="shot-frame" style="--w:722px">
-              <picture><source srcset="assets/Screenshots/WebScan/result-top.webp" type="image/webp"><img src="assets/Screenshots/WebScan/result-top.png"
-                   alt="A WebScan result: a score of 54 rated D, with 12 passed, 10 failed, 5 not assessed
-                        and 4 not applicable, and a failing check for a missing security.txt with why it
-                        matters, the fix, and a waiver request."
-                   width="722" height="686" loading="lazy" decoding="async"></picture>
-              <b class="pin" style="--x:90%; --y:19.7%" aria-hidden="true">1</b>
-              <b class="pin" style="--x:80%; --y:60.2%" aria-hidden="true">2</b>
-              <b class="pin" style="--x:41%; --y:85.7%" aria-hidden="true">3</b>
-            </div>
-            </div>
-            <figcaption>
-              <b>WebScan.</b> Passed, failed, not assessed and not applicable are kept apart. Domain
-              replaced in the screenshot; the findings are the real ones.
-              <ol class="notes">
-                <li><b>A grade, and what it is made of.</b> The four counts sit next to the score, so a low
-                  number can be read rather than argued with.</li>
-                <li><b>Every failure cites the RFC.</b> The standard is the reason.</li>
-                <li><b>Why it matters, then the fix, then a waiver.</b> The check stays on screen either
-                  way, and the waiver expires.</li>
-              </ol>
-              <a class="arrow-link carousel-more" href="products/webscan.html">How WebScan works</a>
-            </figcaption>
-          </figure>
-
-          <figure class="shot carousel-slide" id="cslide-mailtrust" role="tabpanel" aria-labelledby="ctab-mailtrust">
-            <div class="shot-placeholder" role="img" aria-label="MailTrust screenshot to follow">
-              <span>MailTrust screenshot to follow</span>
-            </div>
-            <figcaption>
-              <b>MailTrust.</b> Takes every domain from DMARC monitoring to safe enforcement, writing the DNS
-              records in-product for supported providers.
-              <a class="arrow-link carousel-more" href="products/mailtrust.html">How MailTrust works</a>
-            </figcaption>
-          </figure>
-
-        </div>
-        <div class="carousel-progress" aria-hidden="true"><span></span></div>
-        <div class="carousel-nav">
-          <button type="button" class="carousel-step" data-carousel-step="-1" aria-label="Previous product">&larr;</button>
-          <span class="carousel-count" aria-hidden="true">1 / 4</span>
-          <button type="button" class="carousel-step" data-carousel-step="1" aria-label="Next product">&rarr;</button>
-          <button type="button" class="carousel-step carousel-play" data-carousel-play aria-label="Pause automatic rotation">
-            <svg class="icon-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
-            <svg class="icon-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M4 2.2v11.6c0 .6.7 1 1.2.7l9-5.8c.5-.3.5-1.1 0-1.4l-9-5.8C4.7 1.2 4 1.6 4 2.2z"/></svg>
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ---------------------------------------------------------- door 2 -->
-  <section id="fleet" data-door-panel="fleet">
-    <div class="wrap door-panel">
-      <div>
-        <span class="eyebrow">MSP &middot; A book of tenants</span>
-        <h2>All tenants. One console.</h2>
-        <p class="lede">You run an MSP, an MSSP or a vCISO practice. Clients are asking whether Copilot is
-          safe, and you need an answer that scales past doing it by hand, sixty times.</p>
-        <ul class="chips">
-          <li>Fleet console</li>
-          <li>Delegated onboarding with approval gates</li>
-          <li>Pooled capacity</li>
-          <li>Partner margin</li>
-          <li>Fleet benchmarking</li>
-          <li>Quarterly client reviews</li>
-        </ul>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up as a provider</a>
-          <a class="btn btn-ghost" href="for-msps.html">See the provider model</a>
-        </div>
-      </div>
-      <div class="panel-card">
-        <h3>What changes at sixty tenants</h3>
-        <ul class="checklist">
-          <li><strong>One console across every client</strong>, from day one &mdash; not sixty browser tabs.</li>
-          <li><strong>Priced on what each product counts</strong>, pooled across the book, with a per-tenant
-            floor as greater-of and a partner margin.</li>
-          <li><strong>A benchmark that ranks your book</strong>, so the conversation with each client is specific rather than general.</li>
-          <li><strong>Audited impersonation</strong>, and an approval gate before you act on a client&rsquo;s
-            tenant.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- ---------------------------------------------------------- how it works -->
-  <section id="how">
-    <div class="wrap">
-      <div class="navy-panel">
-        <span class="eyebrow">How it works</span>
-        <h2>What happens after you connect a tenant</h2>
-        <ol class="river">
-          <li>
-            <span class="n" aria-hidden="true">1</span>
-            <span class="stage">Intake</span>
-            <h3>Connect</h3>
-            <p>An app-only Entra app per product, each asking only for what that product needs. Same
-              onboarding flow every time.</p>
-          </li>
-          <li>
-            <span class="n" aria-hidden="true">2</span>
-            <span class="stage">Gauge</span>
-            <h3>See</h3>
-            <p>Each scanning product reads through its own connection and writes into one shared findings
-              store.</p>
-          </li>
-          <li>
-            <span class="n" aria-hidden="true">3</span>
-            <span class="stage">Record</span>
-            <h3>Prove</h3>
-            <p>Findings carry control tags, so a security finding becomes compliance evidence without a
-              second integration.</p>
-          </li>
-          <li>
-            <span class="n" aria-hidden="true">4</span>
-            <span class="stage">Sluice</span>
-            <h3>Fix</h3>
-            <p>Remediation is simulate-then-execute, with grace windows, approvals and undo where the platform
-              allows it.</p>
-          </li>
-          <li>
-            <span class="n" aria-hidden="true">5</span>
-            <span class="stage">Keep</span>
-            <h3>Govern</h3>
-            <p>Waivers expire, approvals are recorded, and the audit trail is hash-chained.</p>
-          </li>
-        </ol>
-        <div class="btn-row">
-          <a class="btn btn-ghost" href="platform.html">What every product inherits</a>
-        </div>
       </div>
     </div>
   </section>
@@ -360,80 +112,39 @@
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Products</span>
-        <h2>Each product can be purchased separately, but they share the same platform and findings database.</h2>
-        <p>One console, one findings store and one audit trail underneath; a separate, scoped consent for
-          each product on top. <strong>Four are running today. Two more are built but not released, and two
-          are still in development.</strong></p>
+        <h2>Three products on one platform.</h2>
+        <p>Each product is bought on its own and counted in its own unit. They share your organisation, your
+          sign-in and one audit log. <strong>Two are available today. APIState is built and not released
+          yet.</strong></p>
       </div>
 
       <div class="suite">
         <h3 class="avail-head">Available today</h3>
         <div class="bento lead">
-          <article class="pcard tone-sharecare">
-            <span class="kicker">Data access governance</span>
-            <h3><a href="products/sharecare.html">ShareCare</a> <span class="status built">Available</span></h3>
-            <p>Crawls sharing and permissions across the whole of Microsoft 365 app-only, scores exposure by
-               sensitivity and impact, and remediates &mdash; with a grace window and undo. The
-               Copilot-readiness answer, across every tenant.</p>
-            <a class="arrow-link" href="products/sharecare.html">ShareCare</a>
-          </article>
-          <article class="pcard tone-security">
-            <span class="kicker">Posture scanning</span>
-            <h3><a href="products/securityportal.html">SecurityPortal</a> <span class="status built">Available</span></h3>
-            <p>Conditional Access coverage, MFA gaps, over-privileged apps and risky sign-in patterns, with a
-               tier you can only climb with evidence.</p>
-            <a class="arrow-link" href="products/securityportal.html">SecurityPortal</a>
-          </article>
           <article class="pcard tone-webscan">
-            <span class="kicker">Public-facing systems</span>
+            <span class="kicker">Public websites</span>
             <h3><a href="products/webscan.html">WebScan</a> <span class="status built">Available</span></h3>
-            <p>Finds the public face of your organisation &mdash; including the hosts nobody wrote down &mdash;
-               and grades it. No tenant, no consent, and the scan is free.</p>
+            <p>Checks your websites from outside: TLS and certificates, security headers, cookies, DNS and
+               more. Each failure explains why it matters and how to fix it.</p>
             <a class="arrow-link" href="products/webscan.html">WebScan</a>
           </article>
           <article class="pcard tone-mailtrust">
-            <span class="kicker">Email authentication</span>
+            <span class="kicker">E-mail security</span>
             <h3><a href="products/mailtrust.html">MailTrust</a> <span class="status built">Available</span></h3>
-            <p>Takes every domain from DMARC monitoring to safe enforcement, writing the DNS records
-               in-product for supported providers.</p>
+            <p>Checks SPF, DKIM, DMARC, MTA-STS and the other e-mail records of your domains, and reads the
+               DMARC and TLS reports mail providers send, so you see who sends mail as you.</p>
             <a class="arrow-link" href="products/mailtrust.html">MailTrust</a>
           </article>
         </div>
 
         <h3 class="avail-head">Built, and not released yet</h3>
         <div class="bento">
-          <article class="pcard tone-condaccess">
-            <span class="kicker">Policy governance</span>
-            <h3><a href="products/conditionalaccessportal.html">ConditionalAccessPortal</a> <span class="status early">Coming soon</span></h3>
-            <p>Conditional Access policy inventory, baseline coverage gaps and approval-gated policy
-               write-back for the Entra environment.</p>
-            <a class="arrow-link" href="products/conditionalaccessportal.html">ConditionalAccessPortal</a>
-          </article>
-          <article class="pcard tone-compliance">
-            <span class="kicker">Control evidence</span>
-            <h3><a href="products/complianceportal.html">CompliancePortal</a> <span class="status early">Coming soon</span></h3>
-            <p>Turns the scans you already run into framework-mapped, audit-ready evidence. It proves the
-               <em>technical</em> controls on the platforms SeQontrol supports &mdash; it is not a whole-company
-               compliance programme.</p>
-            <a class="arrow-link" href="products/complianceportal.html">CompliancePortal</a>
-          </article>
-        </div>
-
-        <h3 class="avail-head">Still in development</h3>
-        <div class="bento">
-          <article class="pcard tone-dredd">
-            <span class="kicker">Drift governance</span>
-            <h3><a href="products/dredd.html">Dredd</a> <span class="status soon">Under development</span></h3>
-            <p>Holds your approved configuration as a versioned baseline and forces the decision on every
-               deviation: revert it or ratify it.</p>
-            <a class="arrow-link" href="products/dredd.html">Dredd</a>
-          </article>
-          <article class="pcard tone-posture">
-            <span class="kicker">Consolidated view</span>
-            <h3><a href="products/postureportal.html">PosturePortal</a> <span class="status soon">Under development</span></h3>
-            <p>The read-only board that aggregates findings, risk and coverage from every product, per tenant
-               and fleet-wide.</p>
-            <a class="arrow-link" href="products/postureportal.html">PosturePortal</a>
+          <article class="pcard tone-apistate">
+            <span class="kicker">Configuration drift</span>
+            <h3><a href="products/apistate.html">APIState</a> <span class="status early">Coming soon</span></h3>
+            <p>Reads the configuration of your systems through their APIs, compares it with a baseline you
+               confirmed, alerts on changes and, if you choose, puts the baseline back.</p>
+            <a class="arrow-link" href="products/apistate.html">APIState</a>
           </article>
         </div>
       </div>
@@ -444,38 +155,42 @@
     </div>
   </section>
 
-  <!-- ---------------------------------------------------------- licensing ladder -->
-  <section id="tiers" class="tight">
+  <!-- ---------------------------------------------------------- how it works -->
+  <section id="how">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Licensing</span>
-        <h2>Three licence tiers on most products.</h2>
-        <p>Most products are sold on the same three steps. You buy the depth you actually want, and the
-          step that writes to your tenant is always a deliberate, separate decision.</p>
+      <div class="navy-panel">
+        <span class="eyebrow">How it works</span>
+        <h2>From sign-up to a first result</h2>
+        <ol class="river">
+          <li>
+            <span class="n" aria-hidden="true">1</span>
+            <h3>Sign up</h3>
+            <p>Sign in with your Microsoft Entra ID account. Your organisation is created and the 30-day
+              trial starts.</p>
+          </li>
+          <li>
+            <span class="n" aria-hidden="true">2</span>
+            <h3>Add</h3>
+            <p>Add a website or a domain. When APIState is available, add a connection to one of your
+              systems.</p>
+          </li>
+          <li>
+            <span class="n" aria-hidden="true">3</span>
+            <h3>Check</h3>
+            <p>Checks run on the schedule you set, and whenever you ask. Results are kept, so you can see
+              what changed.</p>
+          </li>
+          <li>
+            <span class="n" aria-hidden="true">4</span>
+            <h3>Decide</h3>
+            <p>Fix what needs fixing, or record why you accept it. You decide; SeQontrol keeps the
+              record.</p>
+          </li>
+        </ol>
+        <div class="btn-row">
+          <a class="btn btn-ghost" href="platform.html">What the products share</a>
+        </div>
       </div>
-      <ol class="ladder">
-        <li class="step">
-          <span class="n">Step 1 &middot; See it</span>
-          <h3>Visibility</h3>
-          <p>Inventory, scoring and findings history. Nothing in your tenant changes.</p>
-        </li>
-        <li class="step">
-          <span class="n">Step 2 &middot; Govern it</span>
-          <h3>Governance</h3>
-          <p>Policies, access reviews, approvals, waivers that expire, and evidence packs.</p>
-        </li>
-        <li class="step on-navy">
-          <span class="n">Step 3 &middot; Act on it</span>
-          <h3>Automation</h3>
-          <p>Write-back with undo, behind its own consent &mdash; and every change approved on its own.</p>
-        </li>
-      </ol>
-      <div class="note plain">
-        <p class="mb0"><strong>Scanning is never metered.</strong> No per-scan pricing, no charging per finding,
-          no hard cap that stops a scan for a commercial reason. You are billed on the size of the environment &mdash;
-          a number you already know before you buy.</p>
-      </div>
-      <div class="btn-row"><a class="btn btn-primary" href="pricing.html">What each tier includes, per product</a></div>
     </div>
   </section>
 
@@ -485,83 +200,27 @@
       <div class="principle">
         <div>
           <span class="eyebrow">The principle</span>
-          <h2 class="statement">Security stands above <em>compliance.</em></h2>
+          <h2 class="statement">A report is only as good as what it <em>admits.</em></h2>
         </div>
         <ul>
-          <li><span><strong>Waived findings stay visible</strong>, and stay in the score. A waiver changes the
-            report, not the environment.</span></li>
-          <li><span><strong>Exceptions expire.</strong> Mandatory expiry, and automatic invalidation when the
-            finding changes shape.</span></li>
-          <li><span><strong>Never a fabricated pass.</strong> A control that cannot be assessed reports
-            &ldquo;not assessed&rdquo;, never green.</span></li>
-          <li><span><strong>Findings are not metered.</strong> Discovering more never costs more, so nothing
-            rewards looking away.</span></li>
+          <li><span><strong>Not assessed is not passed.</strong> A check that could not run is counted on its
+            own, never as a pass.</span></li>
+          <li><span><strong>Readiness, not an audit opinion.</strong> SeQontrol helps you see and keep your
+            settings in order. It does not certify them.</span></li>
+          <li><span><strong>Never priced on activity.</strong> You pay per website, per domain or per
+            connection, never per scan or per finding, so nothing rewards looking less.</span></li>
         </ul>
-        <details>
-          <summary>Why security comes first</summary>
-          <div>
-            <p>Not because compliance does not matter &mdash; it is a whole product here &mdash; but because
-              <strong>a compliance control can be waived, and an attacker does not abide by your waivers.</strong></p>
-            <p>Every framework has an exception process. A control gets accepted as a risk, signed off, and the
-              report goes green. Nothing about the environment changed. Do that a few times across a few frameworks
-              and you have built something worse than a gap: a documented, audited, board-reported sense of
-              safety that does not correspond to anything real.</p>
-            <p>So the order is deliberate. The security finding is the fact. Compliance is an interpretation
-              laid over that fact, and a waiver changes the interpretation only. You can accept a risk. You
-              cannot make it disappear from the screen.</p>
-            
-            <figure class="shot">
-              <picture><source srcset="assets/Screenshots/SecurityPortal/posture-tier-detail.webp" type="image/webp"><img src="assets/Screenshots/SecurityPortal/posture-tier-detail.png"
-                   alt="A posture panel in SecurityPortal, reading: tiers read scan evidence only — resolving,
-                        accepting or waiving a finding moves nothing here. Clean is not the same as complete."
-                   width="1165" height="200" loading="lazy" decoding="async"></picture>
-              <figcaption><b>The principle, enforced in the product.</b> A tier is earned by evidence from a
-                scan. Waiving a finding does not move it.</figcaption>
-            </figure>
-          </div>
-        </details>
       </div>
     </div>
   </section>
 
-  <!-- ---------------------------------------------------------- free tools -->
-  <section id="free">
+  <!-- ---------------------------------------------------------- partners -->
+  <section id="partners" class="tight">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Three ways in</span>
-        <h2>Three free assessments.</h2>
-        <p>Each is an assessment with a report at the end, whether or not you buy anything
-          afterwards. <strong>Two of them need nothing from you but a domain name.</strong></p>
-      </div>
-      <div class="free">
-        <article class="lead-tool">
-          <span class="need">Needs a read-only connection</span>
-          <h3>What Copilot can reach</h3>
-          <p>A scoped crawl of your tenant, or your worst few client tenants: anonymous links, external guests, company-wide shares and
-            the app consents nobody remembers granting &mdash; scored, with the list of what to revoke. You can
-            revoke the consent the moment the report lands.</p>
-          <a class="btn btn-primary" href="exposure-report.html">Get my exposure report</a>
-        </article>
-        <article class="tool">
-          <span class="need">Domain only</span>
-          <h3>Who is sending as you</h3>
-          <p>SPF, DKIM, DMARC, BIMI and MTA-STS across your sending and parked domains, and what an attacker
-            could send from the ones you forgot you owned.</p>
-          <a class="btn btn-ghost" href="spoofing-report.html">Check my domain</a>
-        </article>
-        <article class="tool">
-          <span class="need">Domain only</span>
-          <h3>What your attacker sees first</h3>
-          <p>TLS, certificates, security headers, cookies, DNS hygiene and exposed content on your
-            public-facing systems &mdash; graded against the standards that define each one.</p>
-          <a class="btn btn-ghost" href="surface-report.html">Scan my site</a>
-        </article>
-      </div>
-      <div class="oneline tone-webscan">
-        <strong>One product needs nothing from you at all, and it does not stop being free.</strong>
-        <a href="products/webscan.html">WebScan</a>&rsquo;s complete scanner is included with every SeQontrol
-        account &mdash; one URL at a time, for as long as you keep the account. The licence buys what happens after
-        the scan: history, schedules, alerts, evidence.
+      <div class="provider-strip">
+        <p><strong>Managing SeQontrol for your customers?</strong> Partners manage their customers&rsquo;
+          organisations, with the customer&rsquo;s approval and within limits the customer sets.</p>
+        <a class="btn btn-ghost" href="for-msps.html">How partners work</a>
       </div>
     </div>
   </section>
@@ -572,73 +231,44 @@
       <div class="faq">
         <div>
           <span class="eyebrow">Before you ask</span>
-          <h2>Common objections.</h2>
-          <p class="muted">The three reasons people do not buy this. All three are reasonable, and two of them are sometimes right.</p>
+          <h2>Common questions.</h2>
+          <p class="muted">Three questions people ask before they sign up.</p>
         </div>
         <div>
           <details open>
-            <summary>&ldquo;Microsoft already gives me this.&rdquo;</summary>
-            <p>For one tenant, one administrator and no reporting obligation &mdash; largely true. Secure Score,
-              Purview and SharePoint Advanced Management ship with your licence and you should start there. A
-              tool you already own and will actually check beats one you buy and ignore.</p>
-            <p>It stops being true when you need evidence that a control held over a period, or when you manage
-              sixty tenants and nothing native spans them. <a href="vs-secure-score.html">The four specific gaps</a>.</p>
+            <summary>&ldquo;Free tools already check my website.&rdquo;</summary>
+            <p>They do, and some do it well. Then the result lives in a browser tab. WebScan runs on a schedule
+              and keeps the history, including when each finding was first seen and when it was resolved.</p>
           </details>
           <details>
-            <summary>&ldquo;We already run CIPP.&rdquo;</summary>
-            <p>Good, and keep running it. CIPP administers tenants and it is free; nothing here replaces that,
-              and running both is a normal setup rather than an awkward one.</p>
-            <p>What it was not built to do is retain a control-tagged record that something held over time. That
-              does not matter until an insurer, an auditor or a client&rsquo;s customer asks &mdash; and then it is
-              the only thing that does. <a href="vs-cipp.html">How the two compare</a>.</p>
+            <summary>&ldquo;Will it change anything in my systems?&rdquo;</summary>
+            <p>WebScan and MailTrust never do. They read what is public, and the reports mail providers send
+              to SeQontrol.</p>
+            <p>APIState writes only to restore a baseline you confirmed, only on connections with the Restore
+              licence, and automatic restore is off until you switch it on.
+              <a href="security.html">What we do with the access you give us</a>.</p>
           </details>
           <details>
-            <summary>&ldquo;I am not letting a vendor write to my tenant.&rdquo;</summary>
-            <p>Correct instinct, and you do not have to. Scanning is read-only. The permission that writes is a
-              separate consent you may never grant, and every read-only product keeps working without it.</p>
-            <p>If you do grant it, each change is approved on its own, and a refusal from your directory is
-              recorded as a refusal rather than retried quietly. <a href="security.html">What we do with the access</a>.</p>
+            <summary>&ldquo;What does it cost after the trial?&rdquo;</summary>
+            <p>One price per website, per domain or per connection, per month. No tiers, no discounts and no
+              minimum term. <a href="pricing.html">The prices</a>.</p>
           </details>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ---------------------------------------------------------- compare -->
-  <section id="compare" class="tight">
-    <div class="wrap">
-      <h2>Compared with tools you may already use.</h2>
-      <ul class="compare-links">
-        <li><a href="vs-cipp.html">vs CIPP</a></li>
-        <li><a href="vs-secure-score.html">vs Secure Score</a></li>
-        <li><a href="vs-grc-platforms.html">vs GRC platforms</a></li>
-        <li><a href="vs-m365-governance.html">vs M365 governance</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ---------------------------------------------------------- closing CTA, one per door -->
+  <!-- ---------------------------------------------------------- closing CTA -->
   <section class="cta" id="cta">
     <div class="wrap">
-      <div data-door-panel="estate">
-        <h2>Start with what anyone can already see.</h2>
-        <p>The spoofing check and the surface scan need only a domain &mdash; no tenant and no consent. The
-          Copilot reach report needs a read-only connection and nothing more.</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
-          <a class="btn btn-ghost" href="spoofing-report.html">Check my domain</a>
-        </div>
+      <h2>Start with one website or one domain.</h2>
+      <p>Sign up, add what you want checked and see the first results. The first 30 days are free, and you do
+        not need to give payment details.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
+        <a class="btn btn-ghost" href="pricing.html">See the prices</a>
       </div>
-      <div data-door-panel="fleet">
-        <h2>Start with a handful of tenants.</h2>
-        <p>Sign up as a provider &mdash; the provider agreement is accepted online &mdash; and run it on your own
-          tenant first, then on your worst few clients. Or have us scope that first assessment with you.</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up as a provider</a>
-          <a class="btn btn-ghost" href="contact.html?topic=msp">Scope an assessment</a>
-        </div>
-      </div>
-      <p class="fine">Built in Nieuwegein, the Netherlands &middot; Data in Azure (Europe)</p>
+      <p class="fine">Built in Nieuwegein, the Netherlands &middot; Data in Microsoft Azure, in the EU</p>
     </div>
   </section>
 
@@ -656,43 +286,29 @@
     </a>
         <img class="footer-tagline" src="assets/seqontrol-tagline-on-dark-320.png"
              alt="Secure. Compliant. Confident." width="260" height="12" decoding="async" loading="lazy" decoding="async">
-        <p class="blurb">Security, compliance and configuration governance for Microsoft 365.</p>
+        <p class="blurb">Security checks for your websites, e-mail domains and system configuration.</p>
       </div>
       <div>
         <h2>Products</h2>
         <ul>
-          <li><a href="products/sharecare.html">ShareCare</a></li>
-          <li><a href="products/securityportal.html">SecurityPortal</a></li>
-          <li><a href="products/conditionalaccessportal.html">ConditionalAccessPortal</a></li>
           <li><a href="products/webscan.html">WebScan</a></li>
-          <li><a href="products/complianceportal.html">CompliancePortal</a></li>
-          <li><a href="products/postureportal.html">PosturePortal</a></li>
           <li><a href="products/mailtrust.html">MailTrust</a></li>
-          <li><a href="products/dredd.html">Dredd</a></li>
+          <li><a href="products/apistate.html">APIState</a></li>
         </ul>
       </div>
       <div>
         <h2>Company</h2>
         <ul>
-          <li><a href="exposure-report.html">Free exposure report</a></li>
-          <li><a href="spoofing-report.html">Free spoofing check</a></li>
-          <li><a href="surface-report.html">Free surface scan</a></li>
           <li><a href="guides/index.html">Guides</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="platform.html">Platform</a></li>
-          <li><a href="for-msps.html">For MSPs</a></li>
+          <li><a href="for-msps.html">Partners</a></li>
           <li><a href="pricing.html">Pricing</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h2>Compare</h2>
-        <ul>
-          <li><a href="vs-cipp.html">vs CIPP</a></li>
-          <li><a href="vs-grc-platforms.html">vs GRC platforms</a></li>
-          <li><a href="vs-m365-governance.html">vs M365 governance</a></li>
-          <li><a href="vs-secure-score.html">vs Secure Score</a></li>
-        </ul>
+
         <h2>Trust</h2>
         <ul>
           <li><a href="limits.html">What we don't do</a></li>
@@ -709,6 +325,6 @@
   </div>
 </footer>
 
-<script src="js/site.js?v=8210387a0b"></script>
+<script src="js/site.js?v=1026b9a017"></script>
 </body>
 </html>

@@ -27,27 +27,23 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # PosturePortal and CompliancePortal were equally far away, which is not true in either
 # direction. None means it is running today.
 PRODUCTS = [
-    ("sharecare.html",         "ShareCare",         "--t-sharecare",  None),
-    ("securityportal.html",    "SecurityPortal",    "--t-security",   None),
-    ("conditionalaccessportal.html", "ConditionalAccessPortal", "--t-condaccess", "Soon"),
     ("webscan.html",           "WebScan",           "--t-webscan",    None),
-    ("complianceportal.html",  "CompliancePortal",  "--t-compliance", "Soon"),
-    ("postureportal.html",     "PosturePortal",     "--t-posture",    "In dev"),
     ("mailtrust.html",         "MailTrust",         "--t-mailtrust",  None),
-    ("dredd.html",             "Dredd",             "--t-dredd",      "In dev"),
+    ("apistate.html",          "APIState",          "--t-apistate",   "Soon"),
 ]
+# Since 2026-12-02 the site carries only the three products in the service agreement (clause 1.3):
+# WebScan, MailTrust and APIState. The pages of the products that left the scope (ShareCare,
+# SecurityPortal, ConditionalAccessPortal, CompliancePortal, PosturePortal, Dredd) are redirect stubs to
+# products/index.html, so old links do not 404.
 
 # The footer's Company column carries the three free assessments — one per
 # product a prospect can start with before talking to anyone. It was duplicated
 # in the same 28 files as the product list, so it is owned here too.
 COMPANY = [
-    ("exposure-report.html", "Free exposure report"),
-    ("spoofing-report.html", "Free spoofing check"),
-    ("surface-report.html",  "Free surface scan"),
     ("guides/index.html",    "Guides"),
     ("about.html",           "About"),
     ("platform.html",        "Platform"),
-    ("for-msps.html",        "For MSPs"),
+    ("for-msps.html",        "Partners"),
     ("pricing.html",         "Pricing"),
     ("contact.html",         "Contact"),
 ]
@@ -55,12 +51,9 @@ COMPANY = [
 # The footer's Compare column, owned here for the same reason as the two above: it was three
 # list items copied into 30 files at two depths, and a third comparison page meant writing it
 # 30 times or not at all.
-COMPARE = [
-    ("vs-cipp.html",            "vs CIPP"),
-    ("vs-grc-platforms.html",   "vs GRC platforms"),
-    ("vs-m365-governance.html", "vs M365 governance"),
-    ("vs-secure-score.html",    "vs Secure Score"),
-]
+COMPARE: list[tuple[str, str]] = []
+# Empty since 2026-12-02: the four comparison pages compared products that are no longer offered, and
+# are redirect stubs now. An empty list removes the Compare column from every footer (see compare()).
 
 # Trust and Elsewhere were the last two footer columns still copied by hand into 28 files, and they
 # had already drifted: the homepage - the most-read page on the site - was missing "What we don't
@@ -89,7 +82,7 @@ NAV = [
     ("platform.html",      "Platform", None),
     ("products/index.html", "Products", "products"),
     ("pricing.html",       "Pricing",  None),
-    ("for-msps.html",      "For MSPs", None),
+    ("for-msps.html",      "Partners", None),
     ("guides/index.html",  "Guides",   None),
     ("contact.html",       "Contact",  None),
 ]
@@ -115,7 +108,7 @@ PRICING_SUB = []
 # are also built. verify.AVAIL_HEADINGS carries the same word and has to change with it.
 STATUS = {
     None:       ("built", "Available",         "Running today"),
-    "Soon":     ("early", "Coming soon",       "Built and running &mdash; not released yet"),
+    "Soon":     ("early", "Coming soon",       "Built &mdash; not released yet"),
     "In dev":   ("soon",  "Under development", "Not yet available"),
 }
 
@@ -176,9 +169,8 @@ def card_badge(m: "re.Match") -> str:
 STATE_NOTE = {
     "Soon": (
         "Built, but you cannot buy it yet",
-        "This one is built and running, and it is close. You still cannot buy it, and nothing on "
-        "this page is an invitation to try. Its price is published so the number is settled before "
-        "it ships rather than negotiated after."),
+        "This one is built, and it is close. You cannot buy it or start a trial of it yet. Its price is "
+        "already in the service agreement, so the number is settled before it launches."),
     "In dev": (
         "Still being written",
         "Real work is still happening on this one. It is not available, it carries no list price, "
@@ -380,6 +372,9 @@ def company(pad: str, up: str) -> str:
 
 
 def compare(pad: str, up: str) -> str:
+    if not COMPARE:
+        # No comparison pages: drop the column (heading and list) rather than print an empty one.
+        return ""
     out = [f'{pad}<h2>Compare</h2>', f'{pad}<ul>']
     for href, name in COMPARE:
         out.append(f'{pad}  <li><a href="{up}{href}">{name}</a></li>')

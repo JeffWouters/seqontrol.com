@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Products and prices: Microsoft 365 security | SeQontrol</title>
-<meta name="description" content="Four Microsoft 365 security products you can run today and four on the way: what each answers, whether it writes to your tenant, and what it costs.">
+<title>SeQontrol products and prices: WebScan, MailTrust, APIState</title>
+<meta name="description" content="Three products: WebScan for your public websites, MailTrust for the e-mail security of your domains, and APIState, coming soon, for configuration drift.">
 <meta name="theme-color" content="#151c4f">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SeQontrol">
 <meta property="og:locale" content="en">
-<meta property="og:title" content="Products and prices: Microsoft 365 security | SeQontrol">
-<meta property="og:description" content="Four Microsoft 365 security products you can run today and four on the way: what each answers, whether it writes to your tenant, and what it costs.">
+<meta property="og:title" content="SeQontrol products and prices: WebScan, MailTrust, APIState">
+<meta property="og:description" content="Three products: WebScan for your public websites, MailTrust for the e-mail security of your domains, and APIState, coming soon, for configuration drift.">
 <meta property="og:url" content="https://seqontrol.com/products/">
 <meta property="og:image" content="https://seqontrol.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -34,7 +34,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="../css/styles.css?v=48bde023d7">
+<link rel="stylesheet" href="../css/styles.css?v=3dd6d2acb8">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -52,18 +52,13 @@
       <li><a href="../platform.html">Platform</a></li>
       <li class="has-sub"><a href="../products/index.html">Products</a>
         <ul class="subnav">
-          <li><a href="sharecare.html"><span class="dot tone-sharecare"></span>ShareCare</a></li>
-          <li><a href="securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
-          <li><a href="conditionalaccessportal.html"><span class="dot tone-condaccess"></span>ConditionalAccessPortal<span class="soon-tag">Soon</span></a></li>
           <li><a href="webscan.html"><span class="dot tone-webscan"></span>WebScan</a></li>
-          <li><a href="complianceportal.html"><span class="dot tone-compliance"></span>CompliancePortal<span class="soon-tag">Soon</span></a></li>
-          <li><a href="postureportal.html"><span class="dot tone-posture"></span>PosturePortal<span class="soon-tag">In dev</span></a></li>
           <li><a href="mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
-          <li><a href="dredd.html"><span class="dot tone-dredd"></span>Dredd<span class="soon-tag">In dev</span></a></li>
+          <li><a href="apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
         </ul>
       </li>
       <li><a href="../pricing.html">Pricing</a></li>
-      <li><a href="../for-msps.html">For MSPs</a></li>
+      <li><a href="../for-msps.html">Partners</a></li>
       <li><a href="../guides/index.html">Guides</a></li>
       <li><a href="../contact.html">Contact</a></li>
       <li class="nav-cta"><a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a></li>
@@ -78,13 +73,12 @@
       <span class="pill">Products &amp; pricing</span>
       <h1>What each product does, and what it costs</h1>
       <p class="lede">
-        Four products you can run today and four on the way: what each one answers, whether it ever writes
-        to your tenant, and what it costs. One console, one findings store and one audit trail underneath
-        all of them.
+        Two products you can use today and one that is close: what each one checks, whether it ever writes to
+        your systems, and what it costs. They share your organisation, your sign-in and one audit log.
       </p>
       <div class="btn-row">
         <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
-        <a class="btn btn-ghost" href="../pricing.html">How licensing works</a>
+        <a class="btn btn-ghost" href="../pricing.html">How pricing works</a>
       </div>
     </div>
   </section>
@@ -93,300 +87,142 @@
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">At a glance</span>
-        <h2>Which product answers which question</h2>
-        <p>What each one is for, whether it ever writes to your tenant, and what it costs. Scans, findings,
-          remediation and evidence exports are never metered.</p>
+        <h2>Which product checks what</h2>
+        <p>What each one checks, whether it ever writes to your systems, and what it costs. Scans and findings
+          are never counted.</p>
       </div>
-      <div class="table-wrap table-scroll" tabindex="0" role="group" aria-label="Which product answers which question">
+      <div class="table-wrap table-scroll" tabindex="0" role="group" aria-label="Which product checks what">
         <table>
           <thead>
-            <tr><th scope="col">Product</th><th scope="col">The question it answers</th><th scope="col">Writes to your tenant?</th><th scope="col">Price</th></tr>
+            <tr><th scope="col">Product</th><th scope="col">What it checks</th><th scope="col">Writes to your systems?</th><th scope="col">Price</th></tr>
           </thead>
           <tbody>
             <tr>
-              <td><a href="sharecare.html">ShareCare</a></td>
-              <td>What is over-shared, and what can Copilot reach?</td>
-              <td>Yes — on the Automation tier, where the platform allows it</td>
-              <td class="price-cell">
-                <!--PRICE:sharecare-->
-                <span class="unit">per Microsoft 365 user / month</span>
-                <dl>
-                  <dt>Visibility</dt><dd>€2</dd>
-                  <dt>Governance</dt><dd>€4</dd>
-                  <dt>Automation</dt><dd>€6.50</dd>
-                </dl>
-                <span class="note-line">No seat minimum, no platform floor. Volume bands from 100 users.</span>
-                <!--/PRICE-->
-              </td>
-            </tr>
-            <tr>
-              <td><a href="securityportal.html">SecurityPortal</a></td>
-              <td>Is the tenant configured safely?</td>
-              <td>No — assessment and evidence only</td>
-              <td class="price-cell">
-                <!--PRICE:security-->
-                <span class="unit">per user / month &middot; one tier</span>
-                <dl>
-                  <dt>With any ShareCare tier</dt><dd>€1.50</dd>
-                  <dt>Standalone</dt><dd>€3.50</dd>
-                </dl>
-                <span class="note-line">€50 monthly minimum per tenant, greater-of.</span>
-                <!--/PRICE-->
-              </td>
-            </tr>
-            <tr>
               <td><a href="webscan.html">WebScan</a></td>
-              <td>What do our public-facing systems look like to an attacker?</td>
-              <td>No — it never writes anywhere</td>
+              <td>Your public websites, from outside</td>
+              <td>No. It writes nothing anywhere.</td>
               <td class="price-cell">
                 <!--PRICE:webscan-->
-                <span class="unit">per monitored site / month</span>
+                <span class="unit">per monitored website / month</span>
                 <dl>
-                  <dt>Free, with every account</dt><dd>€0</dd>
-                  <dt>Pro</dt><dd>€20</dd>
+                  <dt>List price</dt><dd>€20</dd>
                 </dl>
-                <span class="note-line">Pro keeps results and history, schedules scans and alerts.</span>
-                <!--/PRICE-->
-              </td>
-            </tr>
-            <tr>
-              <td><a href="complianceportal.html">CompliancePortal</a> <span class="status early">Coming soon</span></td>
-              <td>Can we prove the technical controls held, continuously?</td>
-              <td>No — it maps, scores, evidences and attests</td>
-              <td class="price-cell">
-                <!--PRICE:compliance-->
-                <span class="unit">per tenant / month &middot; on release</span>
-                <dl>
-                  <dt>1 framework</dt><dd>€300</dd>
-                  <dt>3 frameworks</dt><dd>€600</dd>
-                  <dt>Unlimited</dt><dd>€900</dd>
-                </dl>
-                <span class="note-line">Evidence band. Attested, with sign-off, from €450.</span>
-                <!--/PRICE-->
-              </td>
-            </tr>
-            <tr>
-              <td><a href="postureportal.html">PosturePortal</a> <span class="status soon">Under development</span></td>
-              <td>What do I show the client or the board?</td>
-              <td>No — read-only by design</td>
-              <td class="price-cell">
-                <!--PRICE:posture-->
-                <span class="unit">in development</span>
-                <span class="note-line">Not priced while it is still being built.</span>
+                <span class="note-line">Excluding VAT. 30-day trial, without payment details.</span>
                 <!--/PRICE-->
               </td>
             </tr>
             <tr>
               <td><a href="mailtrust.html">MailTrust</a></td>
-              <td>Can someone spoof us, and how do we stop it safely?</td>
-              <td>Yes — DNS write-back on the Automation tier</td>
+              <td>The e-mail security records of your domains, and the DMARC and TLS reports about them</td>
+              <td>No. You publish the records yourself.</td>
               <td class="price-cell">
                 <!--PRICE:mailtrust-->
-                <span class="unit">per sending domain / month</span>
+                <span class="unit">per monitored domain / month</span>
                 <dl>
-                  <dt>Visibility</dt><dd>€15</dd>
-                  <dt>Governance</dt><dd>€30</dd>
-                  <dt>Automation</dt><dd>€40</dd>
+                  <dt>List price</dt><dd>€30</dd>
                 </dl>
-                <span class="note-line">Five parked domains included per sending domain; more at €3.</span>
+                <span class="note-line">Excluding VAT. 30-day trial, without payment details.</span>
                 <!--/PRICE-->
               </td>
             </tr>
             <tr>
-              <td><a href="dredd.html">Dredd</a> <span class="status soon">Under development</span></td>
-              <td>What changed since we approved this, and who ratified it?</td>
-              <td>Yes — approval-gated restore of the approved state</td>
+              <td><a href="apistate.html">APIState</a> <span class="status early">Coming soon</span></td>
+              <td>The configuration of your systems, against a baseline you confirmed</td>
+              <td>Only to restore a baseline you confirmed, on connections with the Restore licence</td>
               <td class="price-cell">
-                <!--PRICE:dredd-->
-                <span class="unit">in development</span>
-                <span class="note-line">Quoted, not listed, once released.</span>
-                <!--/PRICE-->
-              </td>
-            </tr>
-            <tr>
-              <td><a href="conditionalaccessportal.html">ConditionalAccessPortal</a> <span class="status early">Coming soon</span></td>
-              <td>Do our Conditional Access policies actually cover what we think?</td>
-              <td>Yes — approval-gated policy write-back</td>
-              <td class="price-cell">
-                <!--PRICE:condaccess-->
-                <span class="unit">per user / month &middot; on release</span>
+                <!--PRICE:apistate-->
+                <span class="unit">per API connection / month &middot; on release</span>
                 <dl>
-                  <dt>Visibility</dt><dd>€0.60</dd>
-                  <dt>Governance</dt><dd>€1.00</dd>
-                  <dt>Automation</dt><dd>€1.50</dd>
+                  <dt>Watched</dt><dd>€25</dd>
+                  <dt>Restored</dt><dd>€50</dd>
                 </dl>
-                <span class="note-line">€50 monthly minimum per tenant.</span>
+                <span class="note-line">Excluding VAT. A connection counts as watched or restored, never both.</span>
                 <!--/PRICE-->
               </td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="small dim" style="margin-top:1rem">“Available” means it runs today and you can buy it, and four of the eight
-        are: ShareCare, SecurityPortal, WebScan and MailTrust. “Coming soon” means built and running
-        but not on sale. “Under development” means not yet available. Where a workload is detected but
-        not yet remediable, the product’s own page says so — and
-        <a href="../limits.html">the limits page</a> collects every one of these in one place.</p>
-
-      <div class="note plain">
-        <h3>Consent is the part that is not shared</h3>
-        <p class="mb0">Each product that reads your tenant has its own Entra application and asks for its own
-          grant, scoped to what that product needs. So adding a product is a second consent &mdash; but never a
-          second integration project, and no product carries permissions it has no use for. Two products need
-          no grant at all: WebScan works entirely from outside, and PosturePortal reads what the others already
-          wrote. <a href="../limits.html#consent">What each consent does and does not cover</a>.</p>
+      <p class="small dim" style="margin-top:1rem">&ldquo;Coming soon&rdquo; means built but not on sale yet.
+        Prices are per month, excluding VAT, and the same for everyone: no tiers, no discounts and no minimums.
+        <a href="../limits.html">The limits page</a> lists what each product does not do.</p>
+    </div>
+  </section>
+  <!-- the products, grouped by what you can have today -->
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">The products</span>
+        <h2>Two available today, one coming soon</h2>
+        <p>Each one is sold on its own and counted in its own unit. You can try the available ones for 30 days
+          without payment details.</p>
       </div>
-
-      <h3 style="margin-top:3rem">What actually gets crawled</h3>
-      <p class="muted" style="max-width:62ch">Every area below that sits inside a tenant or a cloud
-        account is read app-only, on a schedule, and scored into one findings store; the public web and
-        email-authentication areas are read from outside, with no grant at all. Dashed means detected but not yet remediable app-only — the
-        distinction is stated rather than glossed.</p>
-      <div class="coverage">
-        <div class="plane tone-sharecare"><b>SharePoint</b><span>Sites, links, permissions — site roles detect only</span></div>
-        <div class="plane tone-sharecare"><b>OneDrive</b><span>Shares, revoke app-only</span></div>
-        <div class="plane tone-sharecare"><b>Teams</b><span>Membership, guest access</span></div>
-        <div class="plane tone-sharecare"><b>Entra ID</b><span>App consents, grants</span></div>
-        <div class="plane off tone-sharecare"><b>Exchange</b><span>Forwarding — detect only</span></div>
-        <div class="plane off tone-sharecare"><b>Power Platform</b><span>Detect only</span></div>
-        <div class="plane tone-sharecare"><b>Power BI</b><span>Sharing</span></div>
-        <div class="plane tone-security"><b>Conditional Access</b><span>Coverage and gaps</span></div>
-        <div class="plane tone-security"><b>Log Analytics</b><span>Where logs are exported</span></div>
-        <div class="plane tone-webscan"><b>Public-facing systems</b><span>TLS, headers, DNS</span></div>
-        <div class="plane tone-mailtrust"><b>Email auth</b><span>SPF, DKIM, DMARC, BIMI</span></div>
-        <div class="plane tone-compliance"><b>Google Cloud &amp; AWS</b><span>Read-only connectors — not released yet</span></div>
-        <div class="plane tone-sharecare"><b>Box</b><span>Links, revoke app-only</span></div>
-        <div class="plane off tone-sharecare"><b>Slack Connect</b><span>Detect only</span></div>
+      <div class="suite">
+        <h3 class="avail-head">Available today</h3>
+        <div class="grid grid-2">
+          <article class="pcard tone-webscan">
+            <span class="kicker">Public websites</span>
+            <h3><a href="webscan.html">WebScan</a> <span class="status built">Available</span></h3>
+            <p>Checks your public websites from outside: TLS and certificates, security headers, cookies, DNS,
+              content and infrastructure. It needs no access to your systems. Results are kept, scans run on
+              your schedule, and each failure explains why it matters and how to fix it.</p>
+            <a class="arrow-link" href="webscan.html">WebScan</a>
+          </article>
+          <article class="pcard tone-mailtrust">
+            <span class="kicker">E-mail security</span>
+            <h3><a href="mailtrust.html">MailTrust</a> <span class="status built">Available</span></h3>
+            <p>Checks DNSSEC, SPF, DKIM, DMARC, BIMI, MTA-STS, TLS-RPT and DANE for your domains, reads the
+              DMARC and TLS reports mail providers send, and builds the list of services that send mail as
+              you. It guides you from monitoring to enforcement.</p>
+            <a class="arrow-link" href="mailtrust.html">MailTrust</a>
+          </article>
+        </div>
+        <h3 class="avail-head">Built, and not released yet</h3>
+        <div class="grid grid-2">
+          <article class="pcard tone-apistate">
+            <span class="kicker">Configuration drift</span>
+            <h3><a href="apistate.html">APIState</a> <span class="status early">Coming soon</span></h3>
+            <p>Reads the configuration of your systems through their APIs, starting with Microsoft 365 identity
+              policies, TOPdesk and REST APIs. It compares the configuration with a baseline you confirmed,
+              alerts on changes and, with the Restore licence, puts the baseline back.</p>
+            <a class="arrow-link" href="apistate.html">APIState</a>
+          </article>
+        </div>
       </div>
-      <p class="coverage-note">Google Workspace is next. What is not here is not scanned —
-        <a href="../limits.html">the full list of what we do not do</a>.</p>
+    </div>
+  </section>
 
+  <section>
+    <div class="wrap">
       <div class="grid grid-2 spaced">
         <article class="card on-navy">
-          <span class="eyebrow">MSP &middot; Providers</span>
-          <h3>Pricing for MSPs and MSSPs</h3>
-          <p>A partner tenant that runs every product on your own tenant, provider rates for MailTrust that
-            pool domains across the book, and pooled CompliancePortal licences that charge once per framework
-            rather than once per client. All of it is published.</p>
-          <p class="mb0"><a class="btn btn-primary" href="../pricing.html">Provider pricing</a></p>
+          <span class="eyebrow">Partners</span>
+          <h3>Managing customers&rsquo; organisations</h3>
+          <p>Partners manage SeQontrol for their customers, with the customer&rsquo;s approval. They pay the
+            same list prices as everyone else.</p>
+          <p class="mb0"><a class="btn btn-primary" href="../for-msps.html">How partners work</a></p>
         </article>
         <article class="card">
           <span class="eyebrow">How billing works</span>
-          <h3>No surprises, and no hard stops</h3>
+          <h3>One price per unit</h3>
           <ul class="checklist">
-            <li>Scans, findings, remediation and evidence exports are not metered.</li>
-            <li>Over your units: a warning, then a banner, trued up on the next invoice. A scan is never stopped
-              for a commercial reason.</li>
-            <li>ShareCare&rsquo;s volume bands apply to the whole bill, not just the users past a threshold.</li>
-            <li>No suite discount and no annual-billing discount: the price you see is the price.</li>
+            <li>Per website, per domain or per connection, per month, excluding VAT.</li>
+            <li>Scans and findings are never counted.</li>
+            <li>No discounts, no minimum number of units and no minimum term.</li>
+            <li>Units are counted live: adding or removing one is charged or credited pro rata.</li>
           </ul>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- the portfolio, grouped by what you can have today -->
-  <section class="band">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">The portfolio</span>
-        <h2>Four running today, four on the way</h2>
-        <p>Each one answers a question you are probably already being asked, is sold on its own, and the
-          scanning ones feed the same shared findings store. SecurityPortal finds the weaknesses,
-          CompliancePortal maps findings to control frameworks and stores the supporting evidence required
-          by auditors, and PosturePortal puts the picture on one board &mdash;
-          two of those three are not released yet, so that loop is not closed until they ship.</p>
-      </div>
-
-      <div class="suite">
-        <h3 class="avail-head">Available today</h3>
-        <div class="grid grid-2">
-          <article class="pcard tone-sharecare">
-            <span class="kicker">Data access governance</span>
-            <h3><a href="sharecare.html">ShareCare</a> <span class="status built">Available</span></h3>
-            <p>What is shared outside, what is over-shared inside so Copilot can reach it, and who can fix it.
-              Crawls seven Microsoft 365 workloads app-only, plus Box and Slack Connect, scores by sensitivity and reach, and remediates with a grace
-              window and undo.</p>
-            <a class="arrow-link" href="sharecare.html">ShareCare</a>
-          </article>
-
-          <article class="pcard tone-security">
-            <span class="kicker">Posture scanning</span>
-            <h3><a href="securityportal.html">SecurityPortal</a> <span class="status built">Available</span></h3>
-            <p>Microsoft 365 and Entra posture, scanned daily or on demand — Conditional Access coverage, MFA enforcement gaps,
-              over-permissioned apps, risky sign-in patterns. Findings carry control tags so they land in
-              CompliancePortal as evidence.</p>
-            <a class="arrow-link" href="securityportal.html">SecurityPortal</a>
-          </article>
-
-          <article class="pcard tone-webscan">
-            <span class="kicker">Public-facing systems</span>
-            <h3><a href="webscan.html">WebScan</a> <span class="status built">Available</span></h3>
-            <p>Finds and grades the public face of your organisation — subdomain discovery, certificate
-              transparency, TLS, headers, cookies, DNS, exposed services and infrastructure. Needs no tenant
-              and no consent, and the scan itself is free with every SeQontrol account; you pay to keep the results.</p>
-            <a class="arrow-link" href="webscan.html">WebScan</a>
-          </article>
-
-          <article class="pcard tone-mailtrust">
-            <span class="kicker">Email authentication</span>
-            <h3><a href="mailtrust.html">MailTrust</a> <span class="status built">Available</span></h3>
-            <p>SPF, DKIM, DMARC, BIMI and MTA-STS posture, real sender inventory from aggregate reports, a staged
-              path to enforcement, and DNS records written in-product for supported providers.</p>
-            <a class="arrow-link" href="mailtrust.html">MailTrust</a>
-          </article>
-        </div>
-        <h3 class="avail-head">Built, and not released yet</h3>
-        <div class="grid grid-2">
-          <article class="pcard tone-compliance">
-            <span class="kicker">Control evidence</span>
-            <h3><a href="complianceportal.html">CompliancePortal</a> <span class="status early">Coming soon</span></h3>
-            <p>Maps the findings you already produce onto the frameworks you care about, with attestation for the
-              controls that cannot be automated, an evidence repository and time-boxed auditor access.
-              Technical control evidence — not a whole-company compliance programme.</p>
-            <a class="arrow-link" href="complianceportal.html">CompliancePortal</a>
-          </article>
-
-          <article class="pcard tone-condaccess">
-            <span class="kicker">Policy governance</span>
-            <h3><a href="conditionalaccessportal.html">ConditionalAccessPortal</a> <span class="status early">Coming soon</span></h3>
-            <p>Conditional Access policy inventory and metering, baseline coverage gaps, and approval-gated policy
-              write-back — on the Visibility / Governance / Automation ladder. Its Entra app asks
-              for read scope only until write-back is consented separately. Not released yet.</p>
-            <a class="arrow-link" href="conditionalaccessportal.html">ConditionalAccessPortal</a>
-          </article>
-        </div>
-        <h3 class="avail-head">Still in development</h3>
-        <div class="grid grid-2">
-          <article class="pcard tone-posture">
-            <span class="kicker">Consolidated view</span>
-            <h3><a href="postureportal.html">PosturePortal</a> <span class="status soon">Under development</span></h3>
-            <p>Read-only by design. Aggregates findings, risk scores, trends, connector health and coverage from
-              every product into one per-tenant and fleet-wide board, with saved views and annotations for client
-              and board reporting.</p>
-            <a class="arrow-link" href="postureportal.html">PosturePortal</a>
-          </article>
-
-          <article class="pcard tone-dredd">
-            <span class="kicker">Drift governance</span>
-            <h3><a href="dredd.html">Dredd</a> <span class="status soon">Under development</span></h3>
-            <p>Your approved configuration as a versioned baseline. Every deviation becomes a finding with two
-              answers: revert it, or ratify it into the baseline. Both are recorded, attributed and versioned.</p>
-            <a class="arrow-link" href="dredd.html">Dredd</a>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="cta">
     <div class="wrap">
-      <h2>Start with the one that hurts most</h2>
-      <p>ShareCare if Copilot is the question, MailTrust if spoofing is. Each product you add asks for its own
-        consent, scoped to what it needs; the console, findings store and audit trail are already there.</p>
+      <h2>Try them on your own websites and domains</h2>
+      <p>Every available product, free for 30 days, without payment details.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
-        <a class="btn btn-ghost" href="../exposure-report.html">Free exposure report</a>
+        <a class="btn btn-ghost" href="../pricing.html">See the prices</a>
       </div>
     </div>
   </section>
@@ -405,43 +241,29 @@
     </a>
         <img class="footer-tagline" src="../assets/seqontrol-tagline-on-dark-320.png"
              alt="Secure. Compliant. Confident." width="260" height="12" decoding="async" loading="lazy">
-        <p class="blurb">Security, compliance and configuration governance for Microsoft 365.</p>
+        <p class="blurb">Security checks for your websites, e-mail domains and system configuration.</p>
       </div>
       <div>
         <h2>Products</h2>
         <ul>
-          <li><a href="sharecare.html">ShareCare</a></li>
-          <li><a href="securityportal.html">SecurityPortal</a></li>
-          <li><a href="conditionalaccessportal.html">ConditionalAccessPortal</a></li>
           <li><a href="webscan.html">WebScan</a></li>
-          <li><a href="complianceportal.html">CompliancePortal</a></li>
-          <li><a href="postureportal.html">PosturePortal</a></li>
           <li><a href="mailtrust.html">MailTrust</a></li>
-          <li><a href="dredd.html">Dredd</a></li>
+          <li><a href="apistate.html">APIState</a></li>
         </ul>
       </div>
       <div>
         <h2>Company</h2>
         <ul>
-          <li><a href="../exposure-report.html">Free exposure report</a></li>
-          <li><a href="../spoofing-report.html">Free spoofing check</a></li>
-          <li><a href="../surface-report.html">Free surface scan</a></li>
           <li><a href="../guides/index.html">Guides</a></li>
           <li><a href="../about.html">About</a></li>
           <li><a href="../platform.html">Platform</a></li>
-          <li><a href="../for-msps.html">For MSPs</a></li>
+          <li><a href="../for-msps.html">Partners</a></li>
           <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h2>Compare</h2>
-        <ul>
-          <li><a href="../vs-cipp.html">vs CIPP</a></li>
-          <li><a href="../vs-grc-platforms.html">vs GRC platforms</a></li>
-          <li><a href="../vs-m365-governance.html">vs M365 governance</a></li>
-          <li><a href="../vs-secure-score.html">vs Secure Score</a></li>
-        </ul>
+
         <h2>Trust</h2>
         <ul>
           <li><a href="../limits.html">What we don't do</a></li>
@@ -458,6 +280,6 @@
   </div>
 </footer>
 
-<script src="../js/site.js?v=8210387a0b"></script>
+<script src="../js/site.js?v=1026b9a017"></script>
 </body>
 </html>

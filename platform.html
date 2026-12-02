@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>One platform under every product | SeQontrol</title>
-<meta name="description" content="One tenancy model, one findings store and a hash-chained audit trail — with a separate, scoped Entra app and consent for each product.">
+<title>How SeQontrol works: one platform, three products | SeQontrol</title>
+<meta name="description" content="What WebScan, MailTrust and APIState share: your organisation, sign-in with Microsoft Entra ID, roles, an audit log, export and deletion.">
 <meta name="theme-color" content="#151c4f">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SeQontrol">
 <meta property="og:locale" content="en">
-<meta property="og:title" content="One platform under every product | SeQontrol">
-<meta property="og:description" content="One tenancy model, one findings store and a hash-chained audit trail — with a separate, scoped Entra app and consent for each product.">
+<meta property="og:title" content="How SeQontrol works: one platform, three products | SeQontrol">
+<meta property="og:description" content="What WebScan, MailTrust and APIState share: your organisation, sign-in with Microsoft Entra ID, roles, an audit log, export and deletion.">
 <meta property="og:url" content="https://seqontrol.com/platform.html">
 <meta property="og:image" content="https://seqontrol.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -34,7 +34,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="css/styles.css?v=48bde023d7">
+<link rel="stylesheet" href="css/styles.css?v=3dd6d2acb8">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -52,18 +52,13 @@
       <li><a href="platform.html">Platform</a></li>
       <li class="has-sub"><a href="products/index.html">Products</a>
         <ul class="subnav">
-          <li><a href="products/sharecare.html"><span class="dot tone-sharecare"></span>ShareCare</a></li>
-          <li><a href="products/securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
-          <li><a href="products/conditionalaccessportal.html"><span class="dot tone-condaccess"></span>ConditionalAccessPortal<span class="soon-tag">Soon</span></a></li>
           <li><a href="products/webscan.html"><span class="dot tone-webscan"></span>WebScan</a></li>
-          <li><a href="products/complianceportal.html"><span class="dot tone-compliance"></span>CompliancePortal<span class="soon-tag">Soon</span></a></li>
-          <li><a href="products/postureportal.html"><span class="dot tone-posture"></span>PosturePortal<span class="soon-tag">In dev</span></a></li>
           <li><a href="products/mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
-          <li><a href="products/dredd.html"><span class="dot tone-dredd"></span>Dredd<span class="soon-tag">In dev</span></a></li>
+          <li><a href="products/apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
         </ul>
       </li>
       <li><a href="pricing.html">Pricing</a></li>
-      <li><a href="for-msps.html">For MSPs</a></li>
+      <li><a href="for-msps.html">Partners</a></li>
       <li><a href="guides/index.html">Guides</a></li>
       <li><a href="contact.html">Contact</a></li>
       <li class="nav-cta"><a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a></li>
@@ -78,7 +73,8 @@
       <span class="eyebrow">The platform</span>
       <h1>One platform under every SeQontrol product</h1>
       <p class="lede">
-        Every SeQontrol product runs on the same base: <strong>one onboarding flow, one findings store, one audit trail and one licence model</strong>.
+        WebScan, MailTrust and APIState run on the same platform. Every product you use shares
+        <strong>your organisation, your people and their roles, and one audit log</strong>.
       </p>
     </div>
   </section>
@@ -87,247 +83,96 @@
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">What it gives you</span>
-        <h2>Six things every product inherits for free</h2>
+        <h2>Six things every product shares</h2>
       </div>
 
       <div class="grid grid-2">
         <article class="card">
-          <h3>Tenancy and provider hierarchy</h3>
-          <p>A provider organisation manages a fleet of client tenants with delegated onboarding, audited
-            impersonation for support, and an opt-in approval gate that must be satisfied before a provider acts
-            inside a managed tenant. Every product gets multi-client support without building it.</p>
+          <h3>Your organisation</h3>
+          <p>Your workspace in SeQontrol. Its data is kept apart from every other organisation by row-level
+            security in the database, on top of checks in the application.</p>
         </article>
         <article class="card">
-          <h3>One connector framework, one Entra app per product</h3>
-          <p>Every product registers its connector through the same framework, with the same onboarding flow, the
-            same secret handling and the same audit trail. What is <em>not</em> shared is the grant: each
-            product has its own Entra application and asks for its own consent, scoped to the permissions
-            that product actually needs.</p>
-          <p class="mb0">That is a deliberate trade. It means enabling a second product is a second consent
-            rather than a switch — but it also means no product inherits another's permissions, and revoking
-            one revokes exactly one. The adjacent services are separate again: Exchange admin, Power Platform,
-            Azure and DNS each need their own one-time setup, and write-back is its own opt-in on top of the
-            read grant.</p>
+          <h3>Sign-in with your own accounts</h3>
+          <p>People sign in through Microsoft Entra ID, with accounts in your own directory. Your admins decide
+            who has which role. Privileged and destructive actions need multi-factor authentication or a fresh
+            step-up.</p>
         </article>
         <article class="card">
-          <h3>A shared findings substrate</h3>
-          <p>The scanning products write findings into one store with severity, waivers and control-reference tags. This
-            is the reason a security finding can become compliance evidence with no second integration, and the
-            reason one board can show all of it.</p>
+          <h3>An audit log you can rely on</h3>
+          <p>Actions in your organisation are recorded in an append-only audit log. Its integrity is checked
+            against anchors kept in storage that does not allow them to be changed or deleted.</p>
         </article>
         <article class="card">
-          <h3>Tamper-evident audit</h3>
-          <p>A hash-chained audit trail across the platform. When a client or an auditor asks what was checked,
-            what changed, and who approved it, the answer is a record that can be shown to have not been edited
-            after the fact.</p>
-          <p class="mb0">Worth being exact about what that covers: the chain protects the <strong>audit trail</strong>
-            and the <strong>evidence snapshots</strong> taken from a point in time. Findings themselves are live
-            records — they open, change severity and close as the environment does. Chaining them would make them
-            immutable, which is the opposite of what a finding is for.</p>
+          <h3>Export, and leaving</h3>
+          <p>Your admins can download an exit package of your organisation&rsquo;s data, and each person can
+            export their own data. When you leave, billing stops at once and your organisation keeps working
+            until the end of the trial or, if you pay, the end of the calendar month. It is then pending
+            deletion for 30 days, and you can still export or change your mind. Then it is deleted, and you
+            receive a signed deletion certificate.</p>
         </article>
         <article class="card">
-          <h3>Entitlements and metered billing</h3>
-          <p>A catalog of features gated per plan and wired to metered billing. </p>
+          <h3>Support only when you allow it</h3>
+          <p>Our support staff look into your organisation only when one of your admins grants it, within the
+            limits of that grant. Every action is recorded in your audit log.</p>
         </article>
         <article class="card">
-          <h3>Scheduling, reporting, notifications</h3>
-          <p>Scheduled scans with live progress, a report engine that produces evidence packs, and a notification system.
-            Shared by every product rather than rebuilt in each one.</p>
+          <h3>A partner, if you want one</h3>
+          <p>A partner can manage your organisation after one of your admins approves it, within the roles you
+            set. You can withdraw that access at any time. <a href="for-msps.html">How partners work</a>.</p>
         </article>
       </div>
+    </div>
+  </section>
 
-      <h3 id="connections" style="margin-top:3rem">What connecting actually involves</h3>
-      <p class="muted">Onboarding is one flow you learn once, not one grant that covers everything.</p>
-      <div class="table-wrap table-scroll" tabindex="0" role="group" aria-label="What connecting actually involves">
+  <section class="band" id="connections">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Getting started</span>
+        <h2>What each product needs from you</h2>
+        <p>Each product asks only for what it needs. Two of them need no access to your systems at all.</p>
+      </div>
+      <div class="table-wrap table-scroll" tabindex="0" role="group" aria-label="What each product needs from you">
         <table>
-          <thead>
-            <tr><th scope="col">Step</th><th scope="col">What it needs</th><th scope="col">How often</th></tr>
-          </thead>
+          <thead><tr><th scope="col">Product</th><th scope="col">What it needs</th><th scope="col">Writes to your systems?</th></tr></thead>
           <tbody>
-            <tr>
-              <th scope="row">Microsoft 365 and Entra</th>
-              <td>An admin consent for the product's own Entra app, declaring only that product's Graph permissions</td>
-              <td>Once per product</td>
-            </tr>
-            <tr>
-              <th scope="row">Enabling another product</th>
-              <td>Its own Entra app and its own admin consent, through the same flow. Nothing inherits another product's permissions, and revoking one revokes exactly one</td>
-              <td>Once per product</td>
-            </tr>
-            <tr>
-              <th scope="row">Write-back and remediation</th>
-              <td>A separate, explicit opt-in on top of the read grant — which is what keeps read access from silently becoming write access</td>
-              <td>Once per product that writes</td>
-            </tr>
-            <tr>
-              <th scope="row">Exchange admin</th>
-              <td>A certificate: provision it, upload the public key to the Entra app, and grant the Exchange management role</td>
-              <td>One-time setup</td>
-            </tr>
-            <tr>
-              <th scope="row">Power Platform</th>
-              <td>A service principal registered by an administrator before Power Platform can be read</td>
-              <td>One-time setup</td>
-            </tr>
-            <tr>
-              <th scope="row">Azure and Log Analytics</th>
-              <td>A workspace and a reader role assignment on it. Without the export, the log-based checks report &ldquo;not assessed&rdquo; rather than a pass</td>
-              <td>One-time setup</td>
-            </tr>
-            <tr>
-              <th scope="row">DNS, for MailTrust</th>
-              <td>Its own OAuth2 authorisation per DNS provider — a wholly separate flow from Graph</td>
-              <td>One-time, per provider</td>
-            </tr>
+            <tr><td><a href="products/webscan.html">WebScan</a></td><td>Nothing. You add the websites you want checked.</td><td>No</td></tr>
+            <tr><td><a href="products/mailtrust.html">MailTrust</a></td><td>Nothing from your systems. You add your domains and publish the records it suggests, including a SeQontrol address for your DMARC and TLS reports.</td><td>No</td></tr>
+            <tr><td><a href="products/apistate.html">APIState</a> <span class="status early">Coming soon</span></td><td>For Microsoft 365, an admin consent to SeQontrol&rsquo;s read application. For other systems, an API credential you give it.</td><td>Only with the Restore licence, to restore a baseline you confirmed. For Microsoft 365 this needs a separate consent to SeQontrol&rsquo;s restore application.</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small muted" style="margin-top:1rem">ShareCare, SecurityPortal, CompliancePortal and Dredd read
-        through the shared Graph connector. MailTrust and PosturePortal do not: MailTrust authorises DNS
-        providers directly and ingests DMARC reports from a mailbox, and PosturePortal connects to nothing at
-        all — it reads the findings the others have already written.</p>
-
-      <h3 style="margin-top:3rem">Why running two products costs less than running two tools</h3>
-      <div class="grid grid-3">
-        <article class="card">
-          <h4>A finding becomes evidence</h4>
-          <p>ShareCare finds an external share. SecurityPortal finds a Conditional Access gap. Both land in
-             CompliancePortal already tagged to the controls they satisfy — so the thing you fixed is the
-             thing your auditor sees, with no export in between.</p>
-        </article>
-        <article class="card">
-          <h4>Each product asks for its own consent</h4>
-          <p>Every product has its own Entra app, scoped to what that product needs — so nothing inherits
-             permissions it has no use for, and revoking one product revokes exactly one. Adding a product is
-             a second consent, through the same onboarding you already know.</p>
-        </article>
-        <article class="card">
-          <h4>Every product answers to the same trail</h4>
-          <p>Whatever any product checked, changed or waived is in one hash-chained record you can show a
-             client or an auditor. Waivers expire on their own; nothing quietly stays green.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h3 style="margin-top:3rem">What happens to what it finds</h3>
-      <div class="flow" role="group" aria-labelledby="flow-heading" style="margin-bottom:1rem">
-        <h2 class="sr-only" id="flow-heading">How SeQontrol works</h2>
-        <div class="flow-step">
-          <span class="flow-num">1</span>
-          <div><h3>Connect</h3><p>An app-only Entra app per product, each asking only for what that product needs. Same onboarding flow every time.</p></div>
-        </div>
-        <div class="flow-step">
-          <span class="flow-num">2</span>
-          <div><h3>See</h3><p>Each scanning product reads through that connection and writes into one shared findings store.</p></div>
-        </div>
-        <div class="flow-step">
-          <span class="flow-num">3</span>
-          <div><h3>Prove</h3><p>Findings carry control tags, so a security finding becomes compliance evidence without a second integration.</p></div>
-        </div>
-        <div class="flow-step">
-          <span class="flow-num">4</span>
-          <div><h3>Fix</h3><p>Remediation is simulate-then-execute, with grace windows, approvals and undo where the platform allows it.</p></div>
-        </div>
-        <div class="flow-step">
-          <span class="flow-num">5</span>
-          <div><h3>Govern</h3><p>Waivers expire, approvals are recorded, and the audit trail is hash-chained. Findings are live records that change as the environment changes; what is chained is the trail of what was done and the evidence snapshots taken from it.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap split">
-      <div>
-        <span class="eyebrow">Why it matters commercially</span>
-        <h2>Why adding a second product is a small step</h2>
-        <p>Because the products share the platform, adding one to an environment you already run is a known, repeatable
-          step — its own consent, through the onboarding flow you have already done once — and it covers ground
-          the others could not reach. More coverage, the same console, the same bill.</p>
-        <p>That is what makes the expansion path real rather than aspirational: you buy one product because one
-          problem hurts, and the second one costs you an entitlement and a connector to switch on, instead of a
-          project. It is also what makes the provider model work at all — one provider tenant, one console, and
-          one onboarding flow that every product on a client's tenant goes through the same way.</p>
-        <ul class="checklist">
-          <li><strong>One onboarding flow</strong> — each product is its own consent, done the same way every time (<a href="limits.html#consent">what that means</a>)</li>
-          <li><strong>One findings model</strong> — evidence is reused, not re-collected</li>
-          <li><strong>One audit trail</strong> — the same proof serves support, clients and auditors</li>
-          <li><strong>One bill</strong> — with per-tenant metering a provider can resell cleanly</li>
-        </ul>
-      </div>
-      <aside class="aside">
-        <h3>Architecture</h3>
-        <ul>
-          <li>Multi-tenant .NET services</li>
-          <li>Micro-frontend shell with per-product portals</li>
-          <li>Shared design system across every portal</li>
-          
-        </ul>
-        <h3>Isolation</h3>
-        <ul>
-          <li>Each tenant owns its own data, connectors, findings and history</li>
-          <li>No shared tenant data</li>
-          <li>Templates may seed a tenant, but instantiated records are tenant-owned</li>
-        </ul>
-      </aside>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="section-head">
-        <span class="eyebrow">Trust</span>
-        <h2 id="trust">What we do with the access you give us</h2>
-        <p>A new vendor asking for read access to your entire Microsoft 365 environment should expect hard questions.
-          Here are the answers before you ask.</p>
+        <span class="eyebrow">Your data</span>
+        <h2>Where it is, and how long it stays</h2>
       </div>
-      <div class="grid grid-3">
-        <article class="card">
-          <h3>Least privilege, app-only</h3>
-          <p>Scanning is app-only, and a scan only reads. Scopes are documented, and the connector's remediation consent
-            is separate from the read consent — so read access never silently becomes write access.</p>
-        </article>
-        <article class="card">
-          <h3>Write paths are gated twice</h3>
-          <p>Nothing is written to your tenant unless both the license entitlement and the connector's own
-            remediation consent are present. Turning either off stops the write path.</p>
-        </article>
-        <article class="card">
-          <h3>An approval gate for providers</h3>
-          <p>Providers can be required to obtain approval before acting inside a managed tenant, and every
-            impersonated support session is audited.</p>
-        </article>
-        <article class="card">
-          <h3>Nothing is overwritten</h3>
-          <p>Controls, desired states, findings, remediations, approvals, waivers and scan sessions preserve their
-            history. Governance decisions overlay the facts; they never rewrite them.</p>
-        </article>
-        <article class="card">
-          <h3>Exceptions expire</h3>
-          <p>Waivers and risk acceptances carry a mandatory expiry and are invalidated automatically when the
-            underlying finding changes shape. A waived finding is still a finding — because
-            <a href="index.html#principle">security stands above compliance</a>, and an accepted risk that
-            vanishes from the screen is just a risk you stopped counting.</p>
-        </article>
-        <article class="card">
-          <h3>We never fake a pass</h3>
-          <p>Where a check cannot be assessed — no exported logs, an unsupported service, a missing permission —
-            the product reports "not assessed" with the reason. It does not quietly score it green.</p>
-        </article>
-      </div>
+      <ul class="checklist">
+        <li><strong>In the EU.</strong> Your data is stored in Microsoft Azure, in the Sweden Central region.
+          Backups stay in the same region.</li>
+        <li><strong>A 7-day restore window.</strong> Databases can be restored to any point in the last 7 days.
+          Deleted data is in no backup after at most 14 days.</li>
+        <li><strong>Kept as long as it is useful, then deleted.</strong> Each kind of data has its own retention
+          period, listed in annex 1 of the <a href="legal/dpa.html">Data Processing Agreement</a>. Deletion jobs
+          enforce them.</li>
+        <li><strong>Yours.</strong> Your data belongs to you. We use it only to provide, secure and support the
+          service, and as the law requires.</li>
+      </ul>
+      <p><a href="security.html">How it is protected</a> &middot; <a href="legal/subprocessors.html">Who processes it for us</a></p>
     </div>
   </section>
 
   <section class="cta">
     <div class="wrap">
-      <h2>See it against a real tenant</h2>
-      <p>The fastest way to judge a platform claim is to connect one tenant and look at what comes back.</p>
+      <h2>See it on your own websites and domains</h2>
+      <p>Sign up and try every available product for 30 days, without payment details.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
-        <a class="btn btn-ghost" href="exposure-report.html">Free exposure report</a>
+        <a class="btn btn-ghost" href="products/index.html">See the products</a>
       </div>
     </div>
   </section>
@@ -346,43 +191,29 @@
     </a>
         <img class="footer-tagline" src="assets/seqontrol-tagline-on-dark-320.png"
              alt="Secure. Compliant. Confident." width="260" height="12" decoding="async" loading="lazy">
-        <p class="blurb">Security, compliance and configuration governance for Microsoft 365.</p>
+        <p class="blurb">Security checks for your websites, e-mail domains and system configuration.</p>
       </div>
       <div>
         <h2>Products</h2>
         <ul>
-          <li><a href="products/sharecare.html">ShareCare</a></li>
-          <li><a href="products/securityportal.html">SecurityPortal</a></li>
-          <li><a href="products/conditionalaccessportal.html">ConditionalAccessPortal</a></li>
           <li><a href="products/webscan.html">WebScan</a></li>
-          <li><a href="products/complianceportal.html">CompliancePortal</a></li>
-          <li><a href="products/postureportal.html">PosturePortal</a></li>
           <li><a href="products/mailtrust.html">MailTrust</a></li>
-          <li><a href="products/dredd.html">Dredd</a></li>
+          <li><a href="products/apistate.html">APIState</a></li>
         </ul>
       </div>
       <div>
         <h2>Company</h2>
         <ul>
-          <li><a href="exposure-report.html">Free exposure report</a></li>
-          <li><a href="spoofing-report.html">Free spoofing check</a></li>
-          <li><a href="surface-report.html">Free surface scan</a></li>
           <li><a href="guides/index.html">Guides</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="platform.html">Platform</a></li>
-          <li><a href="for-msps.html">For MSPs</a></li>
+          <li><a href="for-msps.html">Partners</a></li>
           <li><a href="pricing.html">Pricing</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h2>Compare</h2>
-        <ul>
-          <li><a href="vs-cipp.html">vs CIPP</a></li>
-          <li><a href="vs-grc-platforms.html">vs GRC platforms</a></li>
-          <li><a href="vs-m365-governance.html">vs M365 governance</a></li>
-          <li><a href="vs-secure-score.html">vs Secure Score</a></li>
-        </ul>
+
         <h2>Trust</h2>
         <ul>
           <li><a href="limits.html">What we don't do</a></li>
@@ -399,6 +230,6 @@
   </div>
 </footer>
 
-<script src="js/site.js?v=8210387a0b"></script>
+<script src="js/site.js?v=1026b9a017"></script>
 </body>
 </html>

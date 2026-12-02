@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SeQontrol security: what we do with your tenant access</title>
-<meta name="description" content="The access SeQontrol asks for, what it does with it, how the audit trail works, and how to report a vulnerability.">
+<title>SeQontrol security: how your data and access are protected</title>
+<meta name="description" content="Where SeQontrol keeps your data, how it is encrypted and separated, how APIState protects credentials, backups, and how to report a vulnerability.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; object-src 'none'">
 <link rel="canonical" href="https://seqontrol.com/security.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SeQontrol">
 <meta property="og:locale" content="en">
-<meta property="og:title" content="SeQontrol security: what we do with your tenant access">
-<meta property="og:description" content="The access SeQontrol asks for, what it does with it, how the audit trail works, and how to report a vulnerability.">
+<meta property="og:title" content="SeQontrol security: how your data and access are protected">
+<meta property="og:description" content="Where SeQontrol keeps your data, how it is encrypted and separated, how APIState protects credentials, backups, and how to report a vulnerability.">
 <meta property="og:url" content="https://seqontrol.com/security.html">
 <meta property="og:image" content="https://seqontrol.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="css/styles.css?v=48bde023d7">
+<link rel="stylesheet" href="css/styles.css?v=3dd6d2acb8">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -46,18 +46,13 @@
       <li><a href="platform.html">Platform</a></li>
       <li class="has-sub"><a href="products/index.html">Products</a>
         <ul class="subnav">
-          <li><a href="products/sharecare.html"><span class="dot tone-sharecare"></span>ShareCare</a></li>
-          <li><a href="products/securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
-          <li><a href="products/conditionalaccessportal.html"><span class="dot tone-condaccess"></span>ConditionalAccessPortal<span class="soon-tag">Soon</span></a></li>
           <li><a href="products/webscan.html"><span class="dot tone-webscan"></span>WebScan</a></li>
-          <li><a href="products/complianceportal.html"><span class="dot tone-compliance"></span>CompliancePortal<span class="soon-tag">Soon</span></a></li>
-          <li><a href="products/postureportal.html"><span class="dot tone-posture"></span>PosturePortal<span class="soon-tag">In dev</span></a></li>
           <li><a href="products/mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
-          <li><a href="products/dredd.html"><span class="dot tone-dredd"></span>Dredd<span class="soon-tag">In dev</span></a></li>
+          <li><a href="products/apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
         </ul>
       </li>
       <li><a href="pricing.html">Pricing</a></li>
-      <li><a href="for-msps.html">For MSPs</a></li>
+      <li><a href="for-msps.html">Partners</a></li>
       <li><a href="guides/index.html">Guides</a></li>
       <li><a href="contact.html">Contact</a></li>
       <li class="nav-cta"><a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a></li>
@@ -71,52 +66,96 @@
     <div class="wrap wrap-narrow">
       <span class="eyebrow">Security</span>
       <h1>What we do with the access you give us</h1>
-      <p class="lede">A new vendor asking to read your entire identity estate should expect hard questions. These are the answers, before you ask.</p>
+      <p class="lede">A vendor that reads your mail reports or holds credentials to your systems should expect hard questions. These are the answers, before you ask.</p>
     </div>
   </section>
 
   <section>
     <div class="wrap wrap-narrow">
 
-      <h2>The access we ask for</h2>
+      <h2>What each product needs from you</h2>
       <ul>
-        <li><strong>App-only, and read-first.</strong> Scanning uses application permissions, not a
-          user's session. There is no agent to install and no user-facing disruption.</li>
-        <li><strong>Consent is per product, scoped and documented.</strong> Each product has its own
-          Entra application, declaring only the permissions that product needs. Enabling a further product
-          means a further admin consent — so nothing inherits permissions it has no use for, and revoking
-          one product revokes exactly one.</li>
-        <li><strong>Write access is separate.</strong> Remediation requires its own explicit consent
-          on top of the read grant. Withdrawing it stops all write paths and leaves your findings and
-          evidence intact.</li>
-        <li><strong>Metadata, not content.</strong> We read who can reach what, not what your
-          documents and mailboxes contain. Content reaches us only when you send it: DMARC reports
-          delivered to us, the test messages a deliverability check sends, and, in products that accept
-          them, evidence you upload or a Git repository you connect.</li>
+        <li><strong>WebScan needs nothing.</strong> It checks your public websites from outside, as any visitor
+          can, and writes nothing anywhere.</li>
+        <li><strong>MailTrust needs no access to your systems.</strong> You publish the records it suggests
+          yourself, and send your DMARC and TLS reports to a SeQontrol report address. It reads those reports,
+          not your mail.</li>
+        <li><strong>APIState (coming soon) reads the systems you connect.</strong> For Microsoft 365, an admin
+          of your Microsoft Entra ID consents to SeQontrol&rsquo;s read application. Restore needs a separate
+          consent to SeQontrol&rsquo;s restore application, which asks only for the permissions to change the
+          policies it restores. Your admin can withdraw either consent at any time in Microsoft Entra ID.</li>
+        <li><strong>For other systems, you give APIState a credential</strong>, such as an API key or an OAuth
+          client secret. Give it no more rights than it needs.</li>
+      </ul>
+
+      <h2>How APIState protects credentials</h2>
+      <ul>
+        <li><strong>A key per credential.</strong> Each credential is encrypted with its own key. That key is
+          protected by a key held in a hardware security module, in a key vault that only APIState&rsquo;s
+          isolated worker may use to unlock credentials.</li>
+        <li><strong>Stored, never read back.</strong> The part of APIState that faces the internet can store a
+          credential but cannot read one. Nobody at SeQontrol, support included, can read a credential
+          back.</li>
+        <li><strong>Never exported.</strong> Credentials are never shown, exported or included in your exit
+          package. When you remove a connection, its credential is destroyed at once.</li>
+        <li><strong>A fixed address.</strong> APIState calls your systems from a single fixed outbound IP
+          address, and refuses private and internal addresses.</li>
+        <li><strong>No AI on your content.</strong> APIState does not send the content of your systems to an
+          AI model.</li>
+      </ul>
+
+      <h2>When APIState writes</h2>
+      <ul>
+        <li>Only on a connection with the Restore licence, and only to return items to a baseline you
+          confirmed.</li>
+        <li>Automatic restore is off by default. Before a restore you start, you see what will be changed,
+          re-created and deleted, and nothing is written until you confirm.</li>
+        <li>Items added since the baseline are deleted only when a person confirms it, never
+          automatically.</li>
+        <li>Automatic restore pauses for an item that is restored three times within 24 hours, and you are
+          alerted. You can pause automatic restore per connection, and we can stop all writes for all
+          customers at once in an emergency; reading and alerting continue.</li>
       </ul>
 
       <h2>How the platform is built</h2>
       <ul>
-        <li><strong>Tenant isolation.</strong> Each tenant owns its own connectors, findings,
-          governance records and history. There is no shared tenant data. Templates may seed a
-          tenant, but instantiated records belong to that tenant.</li>
-        <li><strong>Encrypted in transit and at rest.</strong> Data is encrypted on its way to and from
-          the platform, and where it is stored.</li>
-        <li><strong>Multi-factor sign-in for staff.</strong> Everyone at SeQontrol signs in to the
-          platform and to Azure with multi-factor authentication.</li>
-        <li><strong>Daily backups.</strong> Stored data is backed up every day.</li>
-        <li><strong>Tamper-evident audit.</strong> The audit trail is hash-chained, so a record that
-          was altered after the fact can be shown to have been altered. Support access through
-          impersonation is recorded in it like anything else.</li>
-        <li><strong>An approval gate for providers.</strong> Where a managed service provider
-          operates inside your tenant, you can require that their actions are approved first.</li>
-        <li><strong>Nothing is overwritten.</strong> Controls, desired states, findings, remediations,
-          approvals and waivers preserve their history. Governance decisions overlay the facts; they
-          never rewrite them.</li>
-        <li><strong>No fabricated passes.</strong> A control that cannot be assessed — no exported
-          logs, an unsupported plane, a missing permission — is reported as "not assessed", with the
-          reason. It is never scored green by default.</li>
+        <li><strong>Data in the EU.</strong> Your data is stored in Microsoft Azure, in the Sweden Central
+          region. Backups stay in the same region.</li>
+        <li><strong>Encrypted in transit and at rest.</strong> All connections use TLS. Databases and storage
+          are encrypted at rest.</li>
+        <li><strong>Organisations kept apart.</strong> Each organisation&rsquo;s data is separated by row-level
+          security in the database, on every table that holds it, on top of checks in the application.</li>
+        <li><strong>Sign-in with your own accounts.</strong> People sign in through Microsoft Entra ID with
+          accounts in your own directory. Privileged and destructive actions need multi-factor authentication
+          or a fresh step-up.</li>
+        <li><strong>Least privilege.</strong> Each service has its own identity and its own database, and can
+          reach only what it needs.</li>
+        <li><strong>A private network.</strong> Databases, key vaults, storage and cache are reachable only
+          through private endpoints.</li>
+        <li><strong>A tamper-evident audit log.</strong> Actions in your organisation are recorded in an
+          append-only audit log, whose integrity is checked against anchors kept in storage that does not allow
+          them to be changed or deleted.</li>
+        <li><strong>Backups with a 7-day restore window.</strong> Databases can be restored to any point in
+          time within the last 7 days. Deleted data is in no backup after at most 14 days. Backups are used only
+          to recover the service after a failure.</li>
+        <li><strong>Support looks in only when you let it.</strong> Our support staff can look into your
+          organisation only when one of your admins grants it, read-only unless the grant allows more, and
+          every action is recorded in your audit log.</li>
       </ul>
+
+      <h2>Partners</h2>
+      <ul>
+        <li>A partner can act in your organisation only after one of your admins approves it, and only within
+          the roles you set. Writing into your systems is a separate decision.</li>
+        <li>You can withdraw a partner&rsquo;s access at any time. It takes effect within one minute.</li>
+        <li>Every change a partner makes in your systems needs multi-factor authentication, is recorded in your
+          audit log and is reported to your admins.</li>
+      </ul>
+
+      <h2>The details</h2>
+      <p>The technical and organisational measures are listed in full in annex 2 of the
+        <a href="legal/dpa.html">Data Processing Agreement</a>, and the retention periods in annex 1. Where
+        this page and the agreement differ, the agreement applies.</p>
 
       <h2>This website</h2>
       <p>Static files, served over HTTPS with HSTS via the host. No cookies, no third-party scripts,
@@ -133,15 +172,14 @@
 
       <h2>Certifications</h2>
       <p>None yet. SeQontrol does not hold ISO 27001, SOC 2 or any other certification today, and
-        nothing on this site should be read as implying one. What it can show instead is the access it
-        asks for, set out above and in <a href="platform.html#connections">the connection table</a>,
-        and <a href="limits.html">the limits</a>, written down before you have to ask.</p>
+        nothing on this site should be read as implying one. What it can show instead is how it handles your
+        data, set out above and in the <a href="legal/dpa.html">Data Processing Agreement</a>, and
+        <a href="limits.html">the limits</a>, written down before you have to ask.</p>
 
-      <h2>Check it against your own tenant</h2>
-      <p>Every product's grant is listed in <a href="platform.html#connections">the connection table on
-        the platform page</a>. When you want to see it for yourself, <a href="https://app.seqontrol.com/">sign up</a> and
-        connect one product; nothing beyond that product's own grant is asked for until you add another.</p>
-
+      <h2>Check it for yourself</h2>
+      <p>What each product needs is in <a href="platform.html#connections">the table on the platform page</a>.
+        When you want to see it for yourself, <a href="https://app.seqontrol.com/">sign up</a> and add a website or a domain;
+        neither needs any access to your systems.</p>
     </div>
   </section>
 
@@ -159,43 +197,29 @@
     </a>
         <img class="footer-tagline" src="assets/seqontrol-tagline-on-dark-320.png"
              alt="Secure. Compliant. Confident." width="260" height="12" decoding="async" loading="lazy">
-        <p class="blurb">Security, compliance and configuration governance for Microsoft 365.</p>
+        <p class="blurb">Security checks for your websites, e-mail domains and system configuration.</p>
       </div>
       <div>
         <h2>Products</h2>
         <ul>
-          <li><a href="products/sharecare.html">ShareCare</a></li>
-          <li><a href="products/securityportal.html">SecurityPortal</a></li>
-          <li><a href="products/conditionalaccessportal.html">ConditionalAccessPortal</a></li>
           <li><a href="products/webscan.html">WebScan</a></li>
-          <li><a href="products/complianceportal.html">CompliancePortal</a></li>
-          <li><a href="products/postureportal.html">PosturePortal</a></li>
           <li><a href="products/mailtrust.html">MailTrust</a></li>
-          <li><a href="products/dredd.html">Dredd</a></li>
+          <li><a href="products/apistate.html">APIState</a></li>
         </ul>
       </div>
       <div>
         <h2>Company</h2>
         <ul>
-          <li><a href="exposure-report.html">Free exposure report</a></li>
-          <li><a href="spoofing-report.html">Free spoofing check</a></li>
-          <li><a href="surface-report.html">Free surface scan</a></li>
           <li><a href="guides/index.html">Guides</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="platform.html">Platform</a></li>
-          <li><a href="for-msps.html">For MSPs</a></li>
+          <li><a href="for-msps.html">Partners</a></li>
           <li><a href="pricing.html">Pricing</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h2>Compare</h2>
-        <ul>
-          <li><a href="vs-cipp.html">vs CIPP</a></li>
-          <li><a href="vs-grc-platforms.html">vs GRC platforms</a></li>
-          <li><a href="vs-m365-governance.html">vs M365 governance</a></li>
-          <li><a href="vs-secure-score.html">vs Secure Score</a></li>
-        </ul>
+
         <h2>Trust</h2>
         <ul>
           <li><a href="limits.html">What we don't do</a></li>
@@ -212,6 +236,6 @@
   </div>
 </footer>
 
-<script src="js/site.js?v=8210387a0b"></script>
+<script src="js/site.js?v=1026b9a017"></script>
 </body>
 </html>

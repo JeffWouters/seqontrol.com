@@ -419,7 +419,12 @@ def main() -> None:
     before = s
     s, filled = re.subn(r'<!--CAPS:([a-z,]*)-->', fill, s)
     if filled == 0:
-        raise SystemExit("build_licensing: no CAPS markers in pricing.html — run build_legal.py first")
+        # Since 2026-12-02 pricing.html carries no capability matrices: the service agreement has one
+        # price per unit and no tiers, so build_legal.py emits no CAPS markers and there is nothing to
+        # fill. This used to be a hard failure, to catch build_legal.py being skipped; an unfilled marker
+        # is still caught by verify.py's check_markers.
+        print("build_licensing: no CAPS markers in pricing.html; nothing to fill")
+        return
     io.open(PAGE, "w", encoding="utf-8", newline="\n").write(s)
     print("capability blocks filled:", filled,
           "| matrices:", s.count('class="matrix"') - before.count('class="matrix"'))
