@@ -92,7 +92,7 @@
       <ul>
         <li><strong>A key per credential.</strong> Each credential is encrypted with its own key. That key is
           protected by a key held in a hardware security module, in a key vault that only APIState&rsquo;s
-          isolated worker may use.</li>
+          isolated worker may use to unlock credentials.</li>
         <li><strong>Stored, never read back.</strong> The part of APIState that faces the internet can store a
           credential but cannot read one. Nobody at SeQontrol, support included, can read a credential
           back.</li>

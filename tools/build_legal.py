@@ -244,7 +244,8 @@ PAGES = {
       <h2>If a payment fails</h2>
       <p>The payment is retried and your admins see a notice. The service keeps working for 7 days. After that
         your organisation becomes read-only: you can still see and export your data, but checks stop. Paying
-        restores it at once.</p>
+        restores it at once. If it stays read-only for unpaid fees for 90 days, it moves to pending deletion and
+        is deleted 30 days later; your admins are warned by e-mail before that.</p>
 
       <h2 id="partners">Partners</h2>
       <p>Partners pay the same list prices. A partner that resells pays us for its customers&rsquo; units at list
@@ -401,9 +402,9 @@ PAGES = {
         lede="These terms cover this website. Use of the SeQontrol service is covered by the SeQontrol "
              "Service Agreement, which is published in full.",
         body="""
-      <p>Use of the SeQontrol service is covered by the <a href="legal/service-agreement.html">SeQontrol
-        Service Agreement</a>, together with the <a href="legal/dpa.html">Data Processing Agreement</a> and the
-        <a href="legal/subprocessors.html">sub-processor list</a>. These terms cover the website only.</p>
+      <p>The <a href="legal/service-agreement.html">service agreement</a>, the
+        <a href="legal/dpa.html">Data Processing Agreement</a> and the
+        <a href="legal/subprocessors.html">sub-processor list</a> are published in full.</p>
 
       <h2>The website</h2>
       <p>You may read, quote and link to anything here. The words, the brand and the artwork belong
@@ -476,7 +477,7 @@ PAGES = {
       <ul>
         <li><strong>A key per credential.</strong> Each credential is encrypted with its own key. That key is
           protected by a key held in a hardware security module, in a key vault that only APIState&rsquo;s
-          isolated worker may use.</li>
+          isolated worker may use to unlock credentials.</li>
         <li><strong>Stored, never read back.</strong> The part of APIState that faces the internet can store a
           credential but cannot read one. Nobody at SeQontrol, support included, can read a credential
           back.</li>

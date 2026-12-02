@@ -38,12 +38,12 @@ SUMMARY = {
     "webscan": {
         "unit": "per monitored website / month",
         "rows": [("List price", "€20")],
-        "note": "Excluding VAT. 30-day trial, no card needed.",
+        "note": "Excluding VAT. 30-day trial, without payment details.",
     },
     "mailtrust": {
         "unit": "per monitored domain / month",
         "rows": [("List price", "€30")],
-        "note": "Excluding VAT. 30-day trial, no card needed.",
+        "note": "Excluding VAT. 30-day trial, without payment details.",
     },
     "apistate": {
         "unit": "per API connection / month &middot; on release",

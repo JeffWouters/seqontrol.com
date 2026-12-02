@@ -39,8 +39,6 @@ products/
 exposure-report.html  spoofing-report.html  surface-report.html
 vs-cipp.html  vs-grc-platforms.html  vs-m365-governance.html  vs-secure-score.html
                     Redirect stubs since 2026-12-02 (to products/, mailtrust.html and webscan.html).
-                    The free assessments promised a free public scan that does not exist as described,
-                    and the comparisons compared products that are no longer offered.
 guides/
   index.html  dmarc-without-breaking-mail.html
   what-copilot-can-reach.html  evidence-auditors-accept.html   redirect stubs since 2026-12-02
@@ -473,8 +471,7 @@ What that involved, and why, so it does not get undone:
   partners, price changes and late payment follow clauses 6 and 8 to 11; there are no tiers and no discounts
   of any kind (clause 9.3), including for partners. Where an older bullet below names a product that is no
   longer offered, it records why a `verify.py` rule exists, not what the site sells.
-- **No "free" product claims.** There is a 30-day trial of every product without payment details (SA 8.1).
-  The site does not advertise a free tier or a free public scan.
+- **No free tier on the site.** It offers the 30-day trial without payment details (SA 8.1).
 
 - **Be exact about consent and onboarding.** Each product that reads a tenant has **its own Entra app and its
   own admin consent**, scoped to that product's permissions — the rule `verify.py` enforces, citing the code
