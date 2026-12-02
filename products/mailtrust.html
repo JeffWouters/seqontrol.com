@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MailTrust: DMARC enforcement for every domain you manage</title>
-<meta name="description" content="Take every domain from DMARC monitoring to safe enforcement: real sender inventory, a staged rollout, and the DNS records written in-product.">
+<title>MailTrust: SPF, DKIM, DMARC and DMARC reports for your domains</title>
+<meta name="description" content="MailTrust checks the e-mail security records of your domains and reads the DMARC and TLS reports mail providers send, so you see who sends as you.">
 <meta name="theme-color" content="#151c4f">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SeQontrol">
 <meta property="og:locale" content="en">
-<meta property="og:title" content="MailTrust: DMARC enforcement for every domain you manage">
-<meta property="og:description" content="Take every domain from DMARC monitoring to safe enforcement: real sender inventory, a staged rollout, and the DNS records written in-product.">
+<meta property="og:title" content="MailTrust: SPF, DKIM, DMARC and DMARC reports for your domains">
+<meta property="og:description" content="MailTrust checks the e-mail security records of your domains and reads the DMARC and TLS reports mail providers send, so you see who sends as you.">
 <meta property="og:url" content="https://seqontrol.com/products/mailtrust.html">
 <meta property="og:image" content="https://seqontrol.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -31,9 +31,9 @@
   "name": "MailTrust",
   "url": "https://seqontrol.com/products/mailtrust.html",
   "applicationCategory": "SecurityApplication",
-  "applicationSubCategory": "Microsoft 365 security and compliance",
+  "applicationSubCategory": "Security monitoring",
   "operatingSystem": "Web-based",
-  "description": "Take every domain from DMARC monitoring to safe enforcement: real sender inventory, a staged rollout, and the DNS records written in-product.",
+  "description": "MailTrust checks the e-mail security records of your domains and reads the DMARC and TLS reports mail providers send, so you see who sends as you.",
   "isPartOf": { "@type": "SoftwareApplication", "name": "SeQontrol", "url": "https://seqontrol.com/" },
   "publisher": { "@id": "https://seqontrol.com/#organization" }
 }
@@ -49,7 +49,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="../css/styles.css?v=48bde023d7">
+<link rel="stylesheet" href="../css/styles.css?v=3dd6d2acb8">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -67,18 +67,13 @@
       <li><a href="../platform.html">Platform</a></li>
       <li class="has-sub"><a href="../products/index.html">Products</a>
         <ul class="subnav">
-          <li><a href="sharecare.html"><span class="dot tone-sharecare"></span>ShareCare</a></li>
-          <li><a href="securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
-          <li><a href="conditionalaccessportal.html"><span class="dot tone-condaccess"></span>ConditionalAccessPortal<span class="soon-tag">Soon</span></a></li>
           <li><a href="webscan.html"><span class="dot tone-webscan"></span>WebScan</a></li>
-          <li><a href="complianceportal.html"><span class="dot tone-compliance"></span>CompliancePortal<span class="soon-tag">Soon</span></a></li>
-          <li><a href="postureportal.html"><span class="dot tone-posture"></span>PosturePortal<span class="soon-tag">In dev</span></a></li>
           <li><a href="mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
-          <li><a href="dredd.html"><span class="dot tone-dredd"></span>Dredd<span class="soon-tag">In dev</span></a></li>
+          <li><a href="apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
         </ul>
       </li>
       <li><a href="../pricing.html">Pricing</a></li>
-      <li><a href="../for-msps.html">For MSPs</a></li>
+      <li><a href="../for-msps.html">Partners</a></li>
       <li><a href="../guides/index.html">Guides</a></li>
       <li><a href="../contact.html">Contact</a></li>
       <li class="nav-cta"><a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a></li>
@@ -91,17 +86,17 @@
   <section class="phero tone-mailtrust">
     <div class="wrap">
       <p class="breadcrumb"><a href="index.html">Products</a><span>/</span>MailTrust</p>
-      <span class="eyebrow">Email authentication</span>
-      <h1>Reach DMARC enforcement without breaking real mail</h1>
+      <span class="eyebrow">E-mail security</span>
+      <h1>Who can send mail as you, and how to stop it safely</h1>
       <p class="lede">
-        MailTrust gets an organisation's email authentication to a safe, enforced, spoof-resistant state — and
-        keeps it there — <strong>across every domain and every tenant you manage</strong>. It closes the loop that
-        report-only monitors leave open: it makes the DNS change.
+        MailTrust checks the e-mail security records of your domains and reads the DMARC and TLS reports that
+        mail providers send about them. You see every service that sends mail as you, and a safe path from
+        monitoring to enforcement. <strong>It needs no access to your systems</strong>: you publish the records
+        yourself.
       </p>
-      
       <div class="btn-row">
-        <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
-        <a class="btn btn-ghost" href="../spoofing-report.html">Check my domain, free</a>
+        <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up and add a domain</a>
+        <a class="btn btn-ghost" href="../pricing.html">Pricing</a>
       </div>
     </div>
   </section>
@@ -109,15 +104,13 @@
   <section>
     <div class="wrap">
       <div class="measure">
-
-        <h2>Why it matters now</h2>
-        <p>Email spoofing and business email compromise remain among the most common and most expensive attack
-            routes, and DMARC enforcement is the proven defence. Yet most organisations sit at monitoring-only,
-            because getting to full rejection without blocking legitimate mail is risky: it requires
-            knowing every legitimate sender, fixing SPF and DKIM, and staging the policy.</p>
-          <p>Major mailbox providers now require DMARC for
-            bulk senders, brand indicators in the inbox require enforced DMARC, and cyber-insurance questionnaires
-            increasingly ask about it directly.</p>
+        <h2>Why it matters</h2>
+        <p>A domain without an enforced DMARC policy can be used by anyone to send mail that looks like it
+          came from you. Enforcing the policy without knowing who sends for you is just as risky: you block
+          your own invoices, newsletters or payroll mail.</p>
+        <p>The list of who actually sends as you only exists in the DMARC reports mail providers send. MailTrust
+          reads them for you, so you can enforce on evidence. <a href="../guides/dmarc-without-breaking-mail.html">How
+          to get to enforcement without breaking mail</a>.</p>
       </div>
     </div>
   </section>
@@ -127,89 +120,60 @@
       <div>
         <h2>What it does</h2>
         <ul class="checklist tone-mailtrust">
-          <li><strong>Email-authentication posture</strong> — evaluates SPF, DKIM, DMARC, BIMI and MTA-STS for
-            every domain, continuously rather than at project time. Free tools will draw you a DMARC dashboard;
-            what they rarely do is put that posture next to your Microsoft 365 posture in one audit trail.</li>
-          <li><strong>Real sender inventory</strong> — ingests and analyses DMARC aggregate reports to reveal
-            every source sending as your domain: legitimate services and spoofers alike. This is the prerequisite
-            to enforcing safely, and it is the step most projects skip.</li>
-          <li><strong>Staged rollout guidance</strong> — concrete steps from monitoring, through quarantine, to
-            full rejection, without blocking mail that should be getting through.</li>
-          <li><strong>DNS written in-product</strong> — through the platform's OAuth2 DNS connectors, MailTrust
-            applies the record changes directly for supported providers. Fixing is a click, not a ticket for
-            another team.</li>
-          <li><strong>Drift monitoring</strong> — records change and new senders appear. MailTrust keeps watching
-            after you reach enforcement, which is the half a one-off consulting project cannot do.</li>
-          <li><strong>Parked domains, covered properly</strong> — the acquisitions, retired brands and
-            defensive registrations nobody sends from. They are the easiest to spoof, because no real mail
-            flows so nothing breaks and nobody notices. They are watched for silent record changes and
-            <a href="../pricing.html#mailtrust">priced at a fraction of a sending domain</a>, so covering all of
-            them is never the expensive choice.</li>
-          <li><strong>Fleet-ready</strong> — every client domain in one console, feeding the shared findings store
-            so email authentication shows up on the board and as control evidence.</li>
+          <li><strong>Checks eight records</strong>: DNSSEC, SPF, DKIM, DMARC, BIMI, MTA-STS (including whether
+            the policy covers your MX hosts), TLS-RPT and DANE.</li>
+          <li><strong>Reads your DMARC and TLS reports</strong>: you point the reporting addresses in your
+            records at a SeQontrol report address, and MailTrust processes what comes in.</li>
+          <li><strong>Builds the sender list</strong>: every service that sends mail as your domain, with
+            known e-mail providers recognised, and the DKIM selectors it learns from the reports.</li>
+          <li><strong>Guides you to enforcement</strong>: from <code>p=none</code> to
+            <code>p=quarantine</code> to <code>p=reject</code>, and advises the next step only while
+            legitimate mail that fails alignment stays under 0.5%. A step that is blocked shows up as a
+            finding, with the reason.</li>
+          <li><strong>Notices when records change</strong> between checks.</li>
+          <li><strong>Forensic reports, if you want them</strong>: switched on per domain, stored redacted, and
+            readable by admins only.</li>
+          <li><strong>Tools</strong>: generators for SPF, DKIM, BIMI and MTA-STS records, e-mail header
+            analysis, BIMI logo validation, SPF flattening, DNS lookup and TXT record splitting.</li>
         </ul>
-        <div class="note honest">
-          <h3>The limits</h3>
-          <p>In-product remediation covers the DNS providers we have OAuth2 connectors for today — Azure DNS and
-            DNSimple. Every other provider gets precise, guided manual steps until its connector ships.</p>
-          <p class="mb0">One operational prerequisite: a mailbox to receive DMARC aggregate reports. That is
-            standard for DMARC analysis generally, and setup is part of onboarding.</p>
+
+        <div class="note plain">
+          <h3>What it does not do</h3>
+          <p>MailTrust does not change your DNS. It tells you which records to publish and checks them; you
+            publish them at your DNS provider.</p>
+          <p class="mb0">It does not send alerts or digests when a check fails yet, and it does not look for
+            lookalike domains or blocklist entries. <a href="../limits.html">The limits page</a> has the full
+            list.</p>
         </div>
       </div>
 
       <aside class="aside">
         <h3>Status</h3>
         <ul><li><span class="status built">Available</span> Running today</li></ul>
-        <h3>Metered on</h3>
-        <ul><li>Per sending domain. Parked domains at a much lower rate, five included with each
-          sending domain — <a href="../pricing.html#mailtrust">see the figures</a>.</li></ul>
-        <h3>License flavours</h3>
+        <h3>Price</h3>
+        <div class="price-cell">
+          <!--PRICE:mailtrust-->
+          <span class="unit">per monitored domain / month</span>
+          <dl>
+            <dt>List price</dt><dd>€30</dd>
+          </dl>
+          <span class="note-line">Excluding VAT. 30-day trial, no card needed.</span>
+          <!--/PRICE-->
+        </div>
+        <h3>Writes to your systems?</h3>
+        <ul><li>No. You publish the records yourself.</li></ul>
+        <h3>Needs access?</h3>
+        <ul><li>No. It reads public DNS and the reports sent to its report address.</li></ul>
+        <h3>Keeps</h3>
         <ul>
-          <li><strong>Visibility</strong> — sender inventory, posture, fleet, evidence</li>
-          <li><strong>Governance</strong> — guided rollout, alerting, multi-domain fleet</li>
-          <li><strong>Automation</strong> — DNS write-back, where the provider is supported</li>
+          <li>Domain history and DMARC and TLS reports for 365 days</li>
+          <li>Forensic reports, if switched on, for 30 days</li>
         </ul>
-        <h3>Standards covered</h3>
-        <ul>
-          <li>SPF · DKIM · DMARC</li>
-          <li>BIMI · MTA-STS</li>
-        </ul>
-        <h3>Writes to your tenant?</h3>
-        <ul><li>Never to Microsoft 365. On Automation it writes DNS records, through each DNS provider&rsquo;s
-          own authorisation, which you grant separately.</li></ul>
-        <h3>DNS write-back</h3>
-        <ul>
-          <li>Azure DNS</li>
-          <li>DNSimple</li>
-          <li>Others — guided steps</li>
-        </ul>
-        <h3>Needs</h3>
-        <ul><li>No Graph consent. The posture check reads public DNS; the sender inventory needs DMARC reports
-          pointed at a mailbox, which is part of onboarding.</li></ul>
         <h3>Pairs with</h3>
         <ul>
-          <li><a href="complianceportal.html">CompliancePortal</a> — email authentication as control evidence (coming soon)</li>
-          <li><a href="postureportal.html">PosturePortal</a> — domain posture on the board (in development)</li>
+          <li><a href="webscan.html">WebScan</a>: the website side of the same domains</li>
         </ul>
       </aside>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap">
-      <h2>Capability and what you get from it</h2>
-      <div class="table-wrap table-scroll" tabindex="0" role="group" aria-label="Capability and what you get from it">
-        <table>
-          <thead><tr><th scope="col">Capability</th><th scope="col">What it means for you</th></tr></thead>
-          <tbody>
-            <tr><td>SPF, DKIM, DMARC, BIMI and MTA-STS posture</td><td>The complete email-authentication picture in one place</td></tr>
-            <tr><td>Aggregate report analysis</td><td>Know every sender before you enforce anything</td></tr>
-            <tr><td>Staged rollout guidance</td><td>Reach full enforcement without blocking real mail</td></tr>
-            <tr><td>In-product DNS write-back</td><td>Fix the record without raising a ticket with another team</td></tr>
-            <tr><td>Fleet view</td><td>Every client domain, one console, one posture score</td></tr>
-          </tbody>
-        </table>
-      </div>
     </div>
   </section>
 
@@ -218,24 +182,25 @@
       <h2>Common questions</h2>
       <div class="grid grid-2">
         <article class="card">
-          <h3>"We already have a DMARC monitor."</h3>
-          <p>Does it make the DNS change, stage the rollout, and manage every client domain from one console?
-            Many stop at the report and leave the hard half with you.</p>
+          <h3>"We already publish DMARC."</h3>
+          <p>Most domains that publish DMARC stay at <code>p=none</code>, which blocks nothing. MailTrust shows
+            whether yours is enforced, and what stands between you and enforcement.</p>
         </article>
         <article class="card">
-          <h3>"Enforcement will block legitimate mail."</h3>
-          <p>That is exactly why the product inventories every real sender from actual reports first, and stages
-            the policy.</p>
+          <h3>"What about domains we do not send from?"</h3>
+          <p>Those are the ones worth spoofing, because nothing breaks and nobody notices. Each domain you add
+            is a monitored domain, whether you send from it or not.</p>
         </article>
         <article class="card">
-          <h3>"Our DNS is somewhere you do not support."</h3>
-          <p>Then you get precise guided steps rather than automation, and we will tell you that before you buy.
-            More connectors are coming.</p>
+          <h3>"Does it read our mail?"</h3>
+          <p>No. It reads the reports mail providers send about your domain: sending servers, domains and
+            authentication results. Forensic reports are off unless you switch them on, and are stored
+            redacted.</p>
         </article>
         <article class="card">
-          <h3>"Is email authentication really a priority?"</h3>
-          <p>Providers now mandate DMARC for bulk senders and inbox brand indicators require enforcement. It moved
-            from good practice to a requirement.</p>
+          <h3>"Can it fix the records for us?"</h3>
+          <p>No. It gives you the exact records and checks them once you have published them. Changing your
+            DNS stays with you.</p>
         </article>
       </div>
     </div>
@@ -244,20 +209,20 @@
   <section class="tight">
     <div class="wrap">
       <div class="provider-strip">
-        <p><strong>Managing domains for clients?</strong> A multi-domain fleet view across your book, delegated onboarding with an optional client approval gate, pooled domains and partner margin.</p>
-        <a class="btn btn-ghost" href="../for-msps.html">See the provider model</a>
+        <p><strong>Managing domains for your customers?</strong> Partners manage their customers&rsquo;
+          organisations, with the customer&rsquo;s approval.</p>
+        <a class="btn btn-ghost" href="../for-msps.html">How partners work</a>
       </div>
     </div>
   </section>
 
   <section class="cta">
     <div class="wrap">
-      <h2>Find out who is sending as you</h2>
-      <p>The opener is a free email-authentication and spoofing-exposure report on your primary domains — real
-        reports, real senders, a concrete path to enforcement.</p>
+      <h2>Add a domain and see who sends as you</h2>
+      <p>The first 30 days are free, and you do not need to give payment details.</p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
-        <a class="btn btn-ghost" href="../spoofing-report.html">Check my domain, free</a>
+        <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up and add a domain</a>
+        <a class="btn btn-ghost" href="../limits.html">What it does not do</a>
       </div>
     </div>
   </section>
@@ -276,43 +241,29 @@
     </a>
         <img class="footer-tagline" src="../assets/seqontrol-tagline-on-dark-320.png"
              alt="Secure. Compliant. Confident." width="260" height="12" decoding="async" loading="lazy">
-        <p class="blurb">Security, compliance and configuration governance for Microsoft 365.</p>
+        <p class="blurb">Security checks for your websites, e-mail domains and system configuration.</p>
       </div>
       <div>
         <h2>Products</h2>
         <ul>
-          <li><a href="sharecare.html">ShareCare</a></li>
-          <li><a href="securityportal.html">SecurityPortal</a></li>
-          <li><a href="conditionalaccessportal.html">ConditionalAccessPortal</a></li>
           <li><a href="webscan.html">WebScan</a></li>
-          <li><a href="complianceportal.html">CompliancePortal</a></li>
-          <li><a href="postureportal.html">PosturePortal</a></li>
           <li><a href="mailtrust.html">MailTrust</a></li>
-          <li><a href="dredd.html">Dredd</a></li>
+          <li><a href="apistate.html">APIState</a></li>
         </ul>
       </div>
       <div>
         <h2>Company</h2>
         <ul>
-          <li><a href="../exposure-report.html">Free exposure report</a></li>
-          <li><a href="../spoofing-report.html">Free spoofing check</a></li>
-          <li><a href="../surface-report.html">Free surface scan</a></li>
           <li><a href="../guides/index.html">Guides</a></li>
           <li><a href="../about.html">About</a></li>
           <li><a href="../platform.html">Platform</a></li>
-          <li><a href="../for-msps.html">For MSPs</a></li>
+          <li><a href="../for-msps.html">Partners</a></li>
           <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h2>Compare</h2>
-        <ul>
-          <li><a href="../vs-cipp.html">vs CIPP</a></li>
-          <li><a href="../vs-grc-platforms.html">vs GRC platforms</a></li>
-          <li><a href="../vs-m365-governance.html">vs M365 governance</a></li>
-          <li><a href="../vs-secure-score.html">vs Secure Score</a></li>
-        </ul>
+
         <h2>Trust</h2>
         <ul>
           <li><a href="../limits.html">What we don't do</a></li>
@@ -329,6 +280,6 @@
   </div>
 </footer>
 
-<script src="../js/site.js?v=8210387a0b"></script>
+<script src="../js/site.js?v=1026b9a017"></script>
 </body>
 </html>

@@ -381,7 +381,8 @@ CONTENT_RULES = [
 # outside a generated block still fails check_content, because PRICE_PAGES is checked against the
 # text OUTSIDE those blocks for these pages (see check_content).
 PRICE_PAGES = {"pricing.html"}
-GENERATED_PRICE_PAGES = {"products/index.html", "products/sharecare.html"}
+GENERATED_PRICE_PAGES = {"products/index.html", "products/webscan.html", "products/mailtrust.html",
+                         "products/apistate.html"}
 PRICE_BLOCK_RE = re.compile(r"<!--PRICE(?:-TIERS)?:[a-z]+-->.*?<!--/PRICE(?:-TIERS)?-->", re.S)
 
 # Which CONTENT_RULES state a FIGURE rather than a claim, and are therefore
@@ -429,7 +430,19 @@ SEO_EXEMPT = {"404.html"}
 #
 # privacy.html carried the site's own privacy notice until 2026-12-02. The lawyer-approved privacy
 # statement at legal/privacy.html replaced it; the old URL is linked from outside and redirects.
-REDIRECT_STUBS = {"products/coming.html", "privacy.html"}
+#
+# Since 2026-12-02 the site carries only the three products in the service agreement (clause 1.3). The
+# pages of the products that left the scope, the free assessments that described them or promised a
+# free public scan that does not exist, the comparison pages and the two guides about those products all
+# redirect, for the same reason as above: they were in the sitemap and are linked from outside.
+REDIRECT_STUBS = {
+    "products/coming.html", "privacy.html",
+    "products/sharecare.html", "products/securityportal.html", "products/conditionalaccessportal.html",
+    "products/complianceportal.html", "products/postureportal.html", "products/dredd.html",
+    "exposure-report.html", "spoofing-report.html", "surface-report.html",
+    "vs-cipp.html", "vs-grc-platforms.html", "vs-m365-governance.html", "vs-secure-score.html",
+    "guides/what-copilot-can-reach.html", "guides/evidence-auditors-accept.html",
+}
 
 # 60 is the usual guidance, but the real constraint is pixel width (~600px), so
 # a character or two either side is noise. The cap exists to catch titles that

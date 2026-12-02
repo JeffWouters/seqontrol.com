@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What SeQontrol does not do: every limit, stated up front</title>
-<meta name="description" content="The planes we detect but do not fix yet, what is not on sale yet, where the Microsoft-first scope ends, and why readiness is not an audit opinion.">
+<meta name="description" content="What WebScan, MailTrust and APIState do not do yet, what is not on sale yet, and why a SeQontrol report is not an audit opinion or a certificate.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; object-src 'none'">
 <link rel="canonical" href="https://seqontrol.com/limits.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SeQontrol">
 <meta property="og:locale" content="en">
 <meta property="og:title" content="What SeQontrol does not do: every limit, stated up front">
-<meta property="og:description" content="The planes we detect but do not fix yet, what is not on sale yet, where the Microsoft-first scope ends, and why readiness is not an audit opinion.">
+<meta property="og:description" content="What WebScan, MailTrust and APIState do not do yet, what is not on sale yet, and why a SeQontrol report is not an audit opinion or a certificate.">
 <meta property="og:url" content="https://seqontrol.com/limits.html">
 <meta property="og:image" content="https://seqontrol.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="css/styles.css?v=48bde023d7">
+<link rel="stylesheet" href="css/styles.css?v=3dd6d2acb8">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -46,18 +46,13 @@
       <li><a href="platform.html">Platform</a></li>
       <li class="has-sub"><a href="products/index.html">Products</a>
         <ul class="subnav">
-          <li><a href="products/sharecare.html"><span class="dot tone-sharecare"></span>ShareCare</a></li>
-          <li><a href="products/securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
-          <li><a href="products/conditionalaccessportal.html"><span class="dot tone-condaccess"></span>ConditionalAccessPortal<span class="soon-tag">Soon</span></a></li>
           <li><a href="products/webscan.html"><span class="dot tone-webscan"></span>WebScan</a></li>
-          <li><a href="products/complianceportal.html"><span class="dot tone-compliance"></span>CompliancePortal<span class="soon-tag">Soon</span></a></li>
-          <li><a href="products/postureportal.html"><span class="dot tone-posture"></span>PosturePortal<span class="soon-tag">In dev</span></a></li>
           <li><a href="products/mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
-          <li><a href="products/dredd.html"><span class="dot tone-dredd"></span>Dredd<span class="soon-tag">In dev</span></a></li>
+          <li><a href="products/apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
         </ul>
       </li>
       <li><a href="pricing.html">Pricing</a></li>
-      <li><a href="for-msps.html">For MSPs</a></li>
+      <li><a href="for-msps.html">Partners</a></li>
       <li><a href="guides/index.html">Guides</a></li>
       <li><a href="contact.html">Contact</a></li>
       <li class="nav-cta"><a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a></li>
@@ -71,128 +66,98 @@
     <div class="wrap wrap-narrow">
       <span class="eyebrow">Limits</span>
       <h1>What SeQontrol does not do</h1>
-      <p class="lede">Every current limit in one place: consent, remediation coverage, unreleased products, WebScan discovery, scope and certifications.</p>
+      <p class="lede">Every current limit in one place, so you find it here rather than after you have signed up.</p>
     </div>
   </section>
 
   <section>
     <div class="wrap wrap-narrow">
 
-      
-
 <div class="note honest">
-        <h2 id="consent">Every product asks for its own consent</h2>
-        <p>There is no single grant that switches the platform on. Each product that reads your tenant has
-          its own Entra application and its own admin consent, scoped to that product's permissions &mdash; so
-          adding a product means going back to an administrator, not flipping a switch. The upside is real:
-          nothing inherits permissions it has no use for. But if you were told this was a one-consent
-          platform, it is not, and you would have found out during onboarding.</p>
-        <p>Two products sit outside that shape. <a href="products/webscan.html">WebScan</a> asks for nothing
-          at all &mdash; no tenant, no consent, no agent &mdash; because it works from outside.
-          <a href="products/postureportal.html">PosturePortal</a> connects to nothing of its own; it reads
-          what the other products already wrote.</p>
-        <p class="mb0">Revoking a product's admin consent revokes exactly one product's Graph access. It does
-          not touch the grants sitting beside it: the Exchange management role, the Azure reader assignment,
-          the Power Platform service principal registration and each DNS provider's OAuth authorisation are
-          separate authorities and have to be removed separately. Write-back is a separate opt-in again, and
-          Exchange admin, Power Platform, Azure and DNS each need their own one-time setup &mdash; and for
-          DNS, in-product write-back is live for Azure DNS and DNSimple only, with every other provider
-          getting guided manual steps. The <a href="platform.html">platform page lists every step</a>.</p>
-      </div>
-
-<div class="note honest">
-        <h2>Some workloads are detected but not yet fixed</h2>
-        <p>Where one of our products remediates a workload app-only, it does. Exchange forwarding, SharePoint
-          site roles, Power Platform and delegated-admin relationships are detected and reported rather than
-          written back.</p>
-        <p class="mb0">That is our gap, not Microsoft's, and this page used to say otherwise. Each of those has a documented application-only write path &mdash; certificate-based Exchange Online
-          PowerShell, Sites.FullControl.All on the SharePoint admin APIs, a Power Platform service principal,
-          DelegatedAdminRelationship.ReadWrite.All on Graph. In some cases we have not built the connector;
-          in others we are unwilling to ask you for permission that broad in order to ship it. Either way the
-          limit is ours to lift. When a product cannot safely act, it gives the precise reason rather than
-          guessing or quietly failing.</p>
-      </div>
-
-<div class="note honest">
-        <h2>Half the catalogue is not on sale yet</h2>
-        <p>Four of the eight products run today: <a href="products/sharecare.html">ShareCare</a>,
-          <a href="products/securityportal.html">SecurityPortal</a>,
-          <a href="products/webscan.html">WebScan</a> and <a href="products/mailtrust.html">MailTrust</a>.
-          <a href="products/conditionalaccessportal.html">ConditionalAccessPortal</a> and
-          <a href="products/complianceportal.html">CompliancePortal</a> are built and running but not
-          released. <a href="products/postureportal.html">PosturePortal</a> and
-          <a href="products/dredd.html">Dredd</a> are still being written.</p>
-        <p class="mb0">Two of them have no price. Dredd is quoted rather than listed, because its licence
-          unit is still being set; PosturePortal carries no number at all. And nothing unreleased has a date.</p>
-      </div>
-
-<div class="note honest">
-        <h2>Subdomain discovery is not a complete inventory</h2>
-        <p>The list of hostnames WebScan shows is what it has seen so far, not everything you own, and a host it has never seen usually turns up at its next certificate renewal.</p>
-        <p>WebScan finds hostnames two ways, and only one of them is immediate. The names carried on the
-          certificate your site serves at scan time are read straight away &mdash; though a wildcard
-          certificate names a shape rather than hosts and yields nothing to enumerate, and a shared CDN or
-          load-balancer certificate can carry names that are not yours.</p>
-        <p>The rest come from public certificate transparency logs. We tail those logs from the day we add
-          them rather than replaying their history, so we hold nothing logged before we started watching.
-          That is our design and not a property of CT &mdash; the logs are append-only and can be read from
-          their first entry &mdash; and it is a limit we could lift.</p>
-        <p>Certificates reach the logs within hours of issuance, so the delay is not the log's, it is ours. A
-          name we never saw reaches us at its next renewal: about ninety days on a Let's Encrypt default, and
-          potentially the better part of a year on a longer-lived commercial certificate.</p>
-        <p>We also do not follow every log that exists, and the set we do follow changes as the public logs
-          themselves do &mdash; they are retired and replaced on a schedule the whole industry runs on. More
-          to the point: <strong>a log starts counting for us on the day we add it.</strong> Adding one widens
-          what we will see from that day forward; we do not go back and replay what it recorded before.</p>
-        <p class="mb0">Which means an empty or short list is a statement about our coverage, not about your environment, and nothing in the product will present it as one. Read it as &ldquo;what we have seen so
-          far&rdquo; and it is useful. Read it as &ldquo;what exists&rdquo; and it is wrong.</p>
+        <h2>APIState is not on sale yet</h2>
+        <p class="mb0"><a href="products/apistate.html">APIState</a> is built but not released. You cannot buy
+          it or try it yet, and this site gives no launch date. Its price is already in the service
+          agreement.</p>
       </div>
 
 <div class="note honest">
         <h2>WebScan is not a penetration test</h2>
-        <p class="mb0">It grades configuration against published standards, from outside, as any visitor
-          would. It attempts no exploitation, runs no fuzzing, and sees nothing behind a login. Active
-          testing and authenticated scanning are on the roadmap; until they ship, a clean grade says the
-          outside is configured well, not that the application is safe.</p>
+        <p>WebScan checks how your websites are configured, from outside, against published standards. It does
+          not try to break in, does not fuzz, and cannot see anything behind a login. A good result says the
+          outside is configured well. It does not say the application is safe.</p>
+        <p class="mb0">WebScan does not check e-mail records. That is MailTrust.</p>
       </div>
 
 <div class="note honest">
-        <h2>We are Microsoft-first</h2>
-        <p class="mb0">Microsoft 365 and Entra are covered in depth. Box sharing ships today with app-only
-          revoke; Slack Connect is detect-only until the admin APIs exist to act on. Google Cloud and AWS are
-          read-only connectors in CompliancePortal, which is built and running but not released yet.
-          Everything else is roadmap, and we will not pretend otherwise on a sales call.</p>
+        <h2>WebScan and MailTrust do not alert on failing checks yet</h2>
+        <p class="mb0">You see new results in the product. Today WebScan and MailTrust notify your admins only
+          of admin actions, such as a website or domain being removed. There is no alert or digest when a check
+          starts failing.</p>
+      </div>
+
+<div class="note honest">
+        <h2>MailTrust does not change your DNS</h2>
+        <p>MailTrust tells you which records to publish and checks them. You publish them yourself at your DNS
+          provider; MailTrust has no access to your DNS.</p>
+        <p class="mb0">It does not look for lookalike domains, check blocklists or convert BIMI logos.</p>
+      </div>
+
+<div class="note honest">
+        <h2>APIState covers a limited set of settings</h2>
+        <p>For Microsoft 365, APIState covers identity policies in Microsoft Entra ID. Conditional access
+          policies, named locations and authentication methods can be restored. Security defaults, directory
+          role assignments and user consent settings are watched only. It does not cover Intune, Exchange,
+          SharePoint or Teams settings.</p>
+        <p class="mb0">TOPdesk and other REST APIs are watched only, not restored. When a system&rsquo;s API
+          changes, a check or a restore may fail until SeQontrol has adapted.</p>
+      </div>
+
+<div class="note honest">
+        <h2>It checks only what it is set up to check</h2>
+        <p class="mb0">SeQontrol checks what you add, at the intervals it shows. It can miss a change or a
+          weakness, for example when a system does not report a setting, an API cannot be reached, or a check
+          has not run yet.</p>
       </div>
 
 <div class="note honest">
         <h2>Readiness is not an audit opinion</h2>
-        <p class="mb0">CompliancePortal &mdash; built and running, not released yet &mdash; turns the
-          continuous evidence the scanning products already produce into readiness for the technical controls
-          on the platforms we support. The evidence underneath is continuous; the assessments themselves run
-          when you raise one, not on a schedule. Your auditor still signs the opinion, and the controls that
-          live in people and process are still yours to run.</p>
+        <p class="mb0">SeQontrol gives readiness and evidence, not an audit opinion. Its findings, scores and
+          reports are not a certification, a legal opinion or proof that your systems are secure or compliant.
+          You decide what to do with them.</p>
+      </div>
+
+<div class="note honest">
+        <h2>No service level</h2>
+        <p class="mb0">We make reasonable efforts to keep SeQontrol available, but we promise no uninterrupted
+          availability and give no service level or service credits. Support is by e-mail, in English or Dutch,
+          on Dutch business days, with no fixed response time.</p>
       </div>
 
 <div class="note honest">
         <h2>What our own assurance rests on today</h2>
-        <p class="mb0">Product data lives in <a href="legal/subprocessors.html#clause-1-1">Microsoft Azure, in the EU</a>; the
-          subprocessors, and how long data is kept &mdash; as Dutch and European law set it &mdash; are on
-          the same page. <a href="security.html">The security page</a> says that we hold no
-          certifications yet. If your procurement needs one before you can buy, ask early.</p>
+        <p class="mb0">Your data is stored in <a href="legal/subprocessors.html">Microsoft Azure, in the EU</a>.
+          SeQontrol holds no certification such as ISO 27001 or SOC 2; <a href="security.html">the security
+          page</a> says how your data is protected instead. If your procurement needs a certificate before you
+          can buy, ask early.</p>
+      </div>
+
+<div class="note honest">
+        <h2>Businesses only</h2>
+        <p class="mb0">SeQontrol is for businesses and organisations. It is not offered to consumers.</p>
       </div>
 
       <h2>Why this page exists</h2>
-      <p>You should know these before the first call, because every one of these limits is something you would eventually hit —
-        and finding out late costs you more than it costs us.</p>
+      <p>You should know these before you sign up, because every one of these limits is something you would
+        eventually hit, and finding out late costs you more than it costs us.</p>
       <p>If one of them is a dealbreaker, tell us and we will say so. <a href="mailto:support@seqontrol.com?subject=Dealbreaker%20question&amp;body=Hello%2C%0D%0A%0D%0AOne%20of%20the%20limits%20on%20your%20site%20may%20be%20a%20dealbreaker%20for%20us.%20The%20product%20and%20the%20limit%3A%0D%0A%0D%0AWhat%20we%20need%20instead%3A%0D%0A">Ask the awkward question</a>.</p>
 
       <h2>If none of them stopped you</h2>
-      <p>The quickest way to find out whether the rest holds up is to point it at something real. Two of
-        these need nothing from your tenant at all.</p>
+      <p>The quickest way to find out whether the rest holds up is to point it at something real. Try it for
+        30 days, without payment details.</p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="exposure-report.html">Get the free exposure report</a>
-        <a class="btn btn-ghost" href="surface-report.html">Scan a site, free</a>
-        <a class="btn btn-ghost" href="for-msps.html">Running a client book?</a>
+        <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
+        <a class="btn btn-ghost" href="products/index.html">See the products</a>
+        <a class="btn btn-ghost" href="for-msps.html">Managing customers?</a>
       </div>
     </div>
   </section>
@@ -211,43 +176,29 @@
     </a>
         <img class="footer-tagline" src="assets/seqontrol-tagline-on-dark-320.png"
              alt="Secure. Compliant. Confident." width="260" height="12" decoding="async" loading="lazy">
-        <p class="blurb">Security, compliance and configuration governance for Microsoft 365.</p>
+        <p class="blurb">Security checks for your websites, e-mail domains and system configuration.</p>
       </div>
       <div>
         <h2>Products</h2>
         <ul>
-          <li><a href="products/sharecare.html">ShareCare</a></li>
-          <li><a href="products/securityportal.html">SecurityPortal</a></li>
-          <li><a href="products/conditionalaccessportal.html">ConditionalAccessPortal</a></li>
           <li><a href="products/webscan.html">WebScan</a></li>
-          <li><a href="products/complianceportal.html">CompliancePortal</a></li>
-          <li><a href="products/postureportal.html">PosturePortal</a></li>
           <li><a href="products/mailtrust.html">MailTrust</a></li>
-          <li><a href="products/dredd.html">Dredd</a></li>
+          <li><a href="products/apistate.html">APIState</a></li>
         </ul>
       </div>
       <div>
         <h2>Company</h2>
         <ul>
-          <li><a href="exposure-report.html">Free exposure report</a></li>
-          <li><a href="spoofing-report.html">Free spoofing check</a></li>
-          <li><a href="surface-report.html">Free surface scan</a></li>
           <li><a href="guides/index.html">Guides</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="platform.html">Platform</a></li>
-          <li><a href="for-msps.html">For MSPs</a></li>
+          <li><a href="for-msps.html">Partners</a></li>
           <li><a href="pricing.html">Pricing</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h2>Compare</h2>
-        <ul>
-          <li><a href="vs-cipp.html">vs CIPP</a></li>
-          <li><a href="vs-grc-platforms.html">vs GRC platforms</a></li>
-          <li><a href="vs-m365-governance.html">vs M365 governance</a></li>
-          <li><a href="vs-secure-score.html">vs Secure Score</a></li>
-        </ul>
+
         <h2>Trust</h2>
         <ul>
           <li><a href="limits.html">What we don't do</a></li>
@@ -264,6 +215,6 @@
   </div>
 </footer>
 
-<script src="js/site.js?v=8210387a0b"></script>
+<script src="js/site.js?v=1026b9a017"></script>
 </body>
 </html>
