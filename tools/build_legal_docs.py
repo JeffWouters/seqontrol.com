@@ -282,8 +282,8 @@ APPROVED_SHA256 = {
     "dpa.nl.md": "ed39179dae38b20eb77e086e29d45afa796a5cbd5171871d813b4672dd2052b8",
     "privacy-statement.md": "64ccb0f4388910a7cbe09fa7b3f42d7220d7dd57f65fdf12838d362bebb285be",
     "privacy-statement.nl.md": "5aee7a3205e7cbfa38abb290889b6a312e22eccd10bd8488dfbbf2a24f44cf15",
-    "service-agreement.md": "5ff3503a22e8e2e942409bee597f26980120db6c5f4c0c0be1f0030e7676a3c4",
-    "service-agreement.nl.md": "15a71262ef2815344bdfca0249ab419220ac957b6ebfd07e573457fd2cacad5c",
+    "service-agreement.md": "0bb144c80ededa2abcc72e14bdcb246c86ff7bd9f8053233dce518d55786d07a",
+    "service-agreement.nl.md": "8115bf6ab6ec87765790c9cc6d54407ce2c283f89840af4051fad2371d5018a9",
     "subprocessors.md": "1a4f7c5a7cd9acacc47a49128490c08f84736ffb17a097553b451b92796440a9",
     "subprocessors.nl.md": "6ca435515076bffdbd39c73293f4a1d4e58e58959254aba9daf5b4cd225d82a4",
 }

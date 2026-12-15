@@ -22,7 +22,7 @@ SeQontrol is created or approved.
 - **User**: a person who signs in to the Customer's Organisation, including a Tenant admin.
 - **Customer Data**: all data the Customer, its Users or its Partner put into the Service, and all data the Service collects or creates
   for the Customer, such as scan results, DMARC reports, configuration snapshots, baselines, history and audit records.
-- **Unit**: a billable item: a monitored website, a monitored domain, a watched API connection or a restored API connection.
+- **Unit**: a billable item: a monitored website, a monitored domain, a watched API connection, a restored API connection or a SecurityPortal user (a user account in a tenant that SecurityPortal scans for the Customer).
 - **Partner**: an organisation approved by JeffOps that manages Organisations of its customers (clause 6).
 - **Connection**: in APIState, a link to one of the Customer's systems, such as a Microsoft 365 tenant or a REST API at one base URL.
 - **Baseline**: in APIState, a reading of a Connection's configuration that the Customer has reviewed and confirmed as the state it wants.
@@ -192,10 +192,13 @@ of this version they are:
 | Monitored domain (MailTrust) | EUR 30 |
 | Watched API connection (APIState) | EUR 25 |
 | Restored API connection (APIState) | EUR 50 |
+| SecurityPortal user, with a ShareCare plan | EUR 1.50 |
+| SecurityPortal user, standalone | EUR 3.50 |
 
 9.2 An APIState Connection counts as one Unit from the moment the Customer confirms its first Baseline until it is removed. A Microsoft 365
 Connection is one Unit per Microsoft 365 tenant; a REST Connection is one Unit per base URL. A Connection counts as either watched or
-restored, never both.
+restored, never both. A SecurityPortal user is one Unit for each user account in a tenant that SecurityPortal scans for the Customer. The
+SecurityPortal user price with a ShareCare plan applies when the Customer has a ShareCare plan, and the standalone price applies otherwise.
 
 9.3 There is no minimum number of Units, no minimum term and no discount.
 

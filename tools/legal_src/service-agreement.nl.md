@@ -22,8 +22,8 @@ wordt aangemaakt of goedgekeurd.
 - **Gebruiker**: een persoon die inlogt in de Organisatie van de Klant, ook een Tenantbeheerder.
 - **Klantgegevens**: alle gegevens die de Klant, zijn Gebruikers of zijn Partner in de Dienst invoeren, en alle gegevens die de Dienst voor
   de Klant verzamelt of maakt, zoals scanresultaten, DMARC-rapporten, configuratiemomentopnamen, baselines, historie en auditgegevens.
-- **Eenheid**: een gefactureerd onderdeel: een gevolgde website, een gevolgd domein, een bewaakte API-koppeling of een herstelde
-  API-koppeling.
+- **Eenheid**: een gefactureerd onderdeel: een gevolgde website, een gevolgd domein, een bewaakte API-koppeling, een herstelde
+  API-koppeling of een SecurityPortal-gebruiker (een gebruikersaccount in een tenant die SecurityPortal voor de Klant scant).
 - **Partner**: een door JeffOps goedgekeurde organisatie die Organisaties van haar klanten beheert (artikel 6).
 - **Koppeling**: in APIState een verbinding met een systeem van de Klant, zoals een Microsoft 365-tenant of een REST-API op één basis-URL.
 - **Baseline**: in APIState een uitlezing van de configuratie van een Koppeling die de Klant heeft bekeken en bevestigd als de gewenste
@@ -205,10 +205,14 @@ exclusief btw. Op de datum van deze versie zijn dat:
 | Gevolgd domein (MailTrust) | EUR 30 |
 | Bewaakte API-koppeling (APIState) | EUR 25 |
 | Herstelde API-koppeling (APIState) | EUR 50 |
+| SecurityPortal-gebruiker, met een ShareCare-abonnement | EUR 1.50 |
+| SecurityPortal-gebruiker, zelfstandig | EUR 3.50 |
 
 9.2 Een APIState-Koppeling telt als één Eenheid vanaf het moment dat de Klant de eerste Baseline bevestigt tot zij wordt verwijderd. Een
 Microsoft 365-Koppeling is één Eenheid per Microsoft 365-tenant; een REST-Koppeling is één Eenheid per basis-URL. Een Koppeling telt als
-bewaakt of als hersteld, nooit als beide.
+bewaakt of als hersteld, nooit als beide. Een SecurityPortal-gebruiker telt als één Eenheid per gebruikersaccount in een tenant die
+SecurityPortal voor de Klant scant. De prijs met een ShareCare-abonnement geldt wanneer de Klant een ShareCare-abonnement heeft, en anders
+geldt de prijs zelfstandig.
 
 9.3 Er is geen minimumaantal Eenheden, geen minimale looptijd en geen korting.
 

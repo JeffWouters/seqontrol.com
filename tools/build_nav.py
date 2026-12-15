@@ -30,11 +30,12 @@ PRODUCTS = [
     ("webscan.html",           "WebScan",           "--t-webscan",    None),
     ("mailtrust.html",         "MailTrust",         "--t-mailtrust",  None),
     ("apistate.html",          "APIState",          "--t-apistate",   "Soon"),
+    ("securityportal.html",    "SecurityPortal",    "--t-security",   None),
 ]
-# Since 2026-12-02 the site carries only the three products in the service agreement (clause 1.3):
-# WebScan, MailTrust and APIState. The pages of the products that left the scope (ShareCare,
-# SecurityPortal, ConditionalAccessPortal, CompliancePortal, PosturePortal, Dredd) are redirect stubs to
-# products/index.html, so old links do not 404.
+# Since 2026-12-02 the site carries only the products in the service agreement (clause 1.3). SecurityPortal
+# returned on 2026-12-15 with its own page and price. The pages of the products that left the scope (ShareCare,
+# ConditionalAccessPortal, CompliancePortal, PosturePortal, Dredd) are redirect stubs to products/index.html,
+# so old links do not 404.
 
 # The footer's Company column carries the three free assessments — one per
 # product a prospect can start with before talking to anyone. It was duplicated

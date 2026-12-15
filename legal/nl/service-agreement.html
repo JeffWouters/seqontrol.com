@@ -30,7 +30,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="../../css/styles.css?v=3dd6d2acb8">
+<link rel="stylesheet" href="../../css/styles.css?v=a34202c45d">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -51,6 +51,7 @@
           <li><a href="../../products/webscan.html"><span class="dot tone-webscan"></span>WebScan</a></li>
           <li><a href="../../products/mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
           <li><a href="../../products/apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
+          <li><a href="../../products/securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
         </ul>
       </li>
       <li><a href="../../pricing.html">Pricing</a></li>
@@ -87,7 +88,7 @@
         <li><strong>Tenantbeheerder</strong>: een persoon die de Klant beheerder van zijn Organisatie heeft gemaakt.</li>
         <li><strong>Gebruiker</strong>: een persoon die inlogt in de Organisatie van de Klant, ook een Tenantbeheerder.</li>
         <li><strong>Klantgegevens</strong>: alle gegevens die de Klant, zijn Gebruikers of zijn Partner in de Dienst invoeren, en alle gegevens die de Dienst voor de Klant verzamelt of maakt, zoals scanresultaten, DMARC-rapporten, configuratiemomentopnamen, baselines, historie en auditgegevens.</li>
-        <li><strong>Eenheid</strong>: een gefactureerd onderdeel: een gevolgde website, een gevolgd domein, een bewaakte API-koppeling of een herstelde API-koppeling.</li>
+        <li><strong>Eenheid</strong>: een gefactureerd onderdeel: een gevolgde website, een gevolgd domein, een bewaakte API-koppeling, een herstelde API-koppeling of een SecurityPortal-gebruiker (een gebruikersaccount in een tenant die SecurityPortal voor de Klant scant).</li>
         <li><strong>Partner</strong>: een door JeffOps goedgekeurde organisatie die Organisaties van haar klanten beheert (artikel 6).</li>
         <li><strong>Koppeling</strong>: in APIState een verbinding met een systeem van de Klant, zoals een Microsoft 365-tenant of een REST-API op één basis-URL.</li>
         <li><strong>Baseline</strong>: in APIState een uitlezing van de configuratie van een Koppeling die de Klant heeft bekeken en bevestigd als de gewenste stand.</li>
@@ -174,10 +175,12 @@
             <tr><td>Gevolgd domein (MailTrust)</td><td>EUR 30</td></tr>
             <tr><td>Bewaakte API-koppeling (APIState)</td><td>EUR 25</td></tr>
             <tr><td>Herstelde API-koppeling (APIState)</td><td>EUR 50</td></tr>
+            <tr><td>SecurityPortal-gebruiker, met een ShareCare-abonnement</td><td>EUR 1.50</td></tr>
+            <tr><td>SecurityPortal-gebruiker, zelfstandig</td><td>EUR 3.50</td></tr>
           </tbody>
         </table>
       </div>
-      <p id="clause-9-2">9.2 Een APIState-Koppeling telt als één Eenheid vanaf het moment dat de Klant de eerste Baseline bevestigt tot zij wordt verwijderd. Een Microsoft 365-Koppeling is één Eenheid per Microsoft 365-tenant; een REST-Koppeling is één Eenheid per basis-URL. Een Koppeling telt als bewaakt of als hersteld, nooit als beide.</p>
+      <p id="clause-9-2">9.2 Een APIState-Koppeling telt als één Eenheid vanaf het moment dat de Klant de eerste Baseline bevestigt tot zij wordt verwijderd. Een Microsoft 365-Koppeling is één Eenheid per Microsoft 365-tenant; een REST-Koppeling is één Eenheid per basis-URL. Een Koppeling telt als bewaakt of als hersteld, nooit als beide. Een SecurityPortal-gebruiker telt als één Eenheid per gebruikersaccount in een tenant die SecurityPortal voor de Klant scant. De prijs met een ShareCare-abonnement geldt wanneer de Klant een ShareCare-abonnement heeft, en anders geldt de prijs zelfstandig.</p>
       <p id="clause-9-3">9.3 Er is geen minimumaantal Eenheden, geen minimale looptijd en geen korting.</p>
       <p id="clause-9-4">9.4 Er wordt maandelijks gefactureerd via de betaaldienstverlener van JeffOps, Stripe, vanaf de datum van de eerste betaling. Het aantal Eenheden wordt doorlopend geteld: een toegevoegde Eenheid wordt naar rato voor de rest van de factuurperiode berekend, een verwijderde naar rato gecrediteerd. Een verwijderde Eenheid telt niet meer vanaf het moment van verwijderen.</p>
       <p id="clause-9-5">9.5 De Klant betaalt met de betaalmethoden die bij het afrekenen worden aangeboden, zoals creditcard of SEPA-incasso. Facturen worden per e-mail verstuurd en zijn direct opeisbaar; een automatische betaling wordt geïncasseerd bij het uitbrengen van de factuur.</p>
@@ -311,6 +314,7 @@
           <li><a href="../../products/webscan.html">WebScan</a></li>
           <li><a href="../../products/mailtrust.html">MailTrust</a></li>
           <li><a href="../../products/apistate.html">APIState</a></li>
+          <li><a href="../../products/securityportal.html">SecurityPortal</a></li>
         </ul>
       </div>
       <div>
@@ -342,6 +346,6 @@
   </div>
 </footer>
 
-<script src="../../js/site.js?v=1026b9a017"></script>
+<script src="../../js/site.js?v=b3ec1d4eb2"></script>
 </body>
 </html>
