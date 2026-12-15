@@ -120,32 +120,45 @@
       <div>
         <h2>What it checks</h2>
         <ul class="checklist tone-webscan">
-          <li><strong>TLS and certificates</strong>: HTTPS and the redirect to it, certificate validity, expiry,
-            chain and key strength, TLS 1.0 and 1.1 switched off, strong ciphers, OCSP and certificate
-            transparency.</li>
-          <li><strong>Security headers</strong>: HSTS, Content Security Policy, framing, MIME sniffing,
-            Referrer-Policy, Permissions-Policy, the cross-origin headers, and whether the server gives away
-            its version.</li>
-          <li><strong>Cookies</strong>: <code>Secure</code>, <code>HttpOnly</code>, <code>SameSite</code> and
-            the <code>__Host-</code> and <code>__Secure-</code> prefixes.</li>
-          <li><strong>DNS</strong>: DNSSEC, CAA, dangling CNAME records that allow a subdomain takeover, and
-            whether zone transfers are refused.</li>
-          <li><strong>Content and infrastructure</strong>: mixed content, a published
-            <code>security.txt</code>, IPv6 records, and which firewall or CDN sits in front.</li>
-          <li><strong>Modern protocols</strong>: TLS 1.3, HTTP/2, HTTP/3 and HTTPS over IPv6.</li>
-          <li><strong>Exposure and client compatibility</strong>: sensitive ports open to the internet, the
-            attack surface, and which modern and legacy clients can connect.</li>
+          <li><strong>TLS and certificates (19)</strong>: HTTPS is reachable and HTTP redirects to it. The certificate
+            is valid, trusted, not expiring, with a complete chain and an adequate key. OCSP and certificate
+            transparency are checked. TLS 1.0 and 1.1 and weak ciphers are refused, and renegotiation, compression,
+            DHE parameters and the SHA-1 or MD5 signature are checked. Also Heartbleed, downgrade protection, and
+            whether current and legacy clients can connect.</li>
+          <li><strong>Protocols (4)</strong>: TLS 1.3, HTTP/2 and HTTP/3 are offered, and HTTPS answers over IPv6.</li>
+          <li><strong>Security headers (13)</strong>: HSTS; a Content Security Policy that is present, enforced and free
+            of weak sources; clickjacking protection; <code>X-Content-Type-Options</code>; Referrer-Policy;
+            Permissions-Policy; cross-origin isolation; the cross-domain policy; CORS with credentials; and no
+            server or framework version given away.</li>
+          <li><strong>Cookies (4)</strong>: <code>Secure</code>, <code>HttpOnly</code>, a safe <code>SameSite</code>,
+            and the <code>__Host-</code> or <code>__Secure-</code> prefix on session cookies.</li>
+          <li><strong>DNS (7)</strong>: DNSSEC is enabled and uses a current algorithm, CAA records restrict who can
+            issue certificates, no dangling CNAME allows a subdomain takeover, zone transfers are refused, at least
+            two nameservers sit on separate networks, and SPF and DMARC are in place.</li>
+          <li><strong>Content (7)</strong>: no mixed content, a published <code>security.txt</code>, no form that posts
+            over HTTP, third-party scripts and styles carry integrity checks, POST forms carry a CSRF token, source
+            maps are not published, and error pages reveal nothing internal.</li>
+          <li><strong>Technology (2)</strong>: front-end libraries are not known to be vulnerable, and the CMS version
+            is not exposed or out of date.</li>
+          <li><strong>Exposure (5)</strong>: sensitive files are not publicly exposed, directory listing is disabled,
+            admin and login panels are not advertised, the TRACE method is disabled, and write methods are not
+            advertised.</li>
+          <li><strong>Infrastructure and ports (5)</strong>: a web application firewall and a CDN are identified, IPv6
+            address records are published, no sensitive infrastructure port is reachable, and the attack surface
+            beyond the web ports is minimal.</li>
           <li><strong>Most checks cite their standard</strong>: the RFC or specification is shown next to the
             finding, with why it matters and how to fix it.</li>
         </ul>
+        <p class="small dim">Some checks request paths or resources beyond the address you give, such as common
+          file locations or the scripts a page loads. These are part of the paid plan.</p>
 
         <div class="note plain">
           <h3>What it is not</h3>
           <p>Not a penetration test. WebScan checks configuration against published standards. It does not try
             to break in, and it cannot see anything behind a login. A good result says the outside is
             configured well. It does not say the application is safe.</p>
-          <p class="mb0">It does not check your e-mail records either. SPF, DKIM and DMARC are
-            <a href="mailtrust.html">MailTrust</a>, on the same domains.</p>
+          <p class="mb0">WebScan checks only whether SPF and DMARC are in place. <a href="mailtrust.html">MailTrust</a>
+            checks your e-mail records in depth, on the same domains.</p>
         </div>
       </div>
 
