@@ -53,8 +53,8 @@ SUMMARY = {
     },
     "securityportal": {
         "unit": "per user / month",
-        "rows": [("With ShareCare", "€1.50"), ("Standalone", "€3.50"), ("Minimum", "€50 per tenant, per month")],
-        "note": "Excluding VAT. The minimum applies to the larger of the two charges. 30-day trial, without payment details.",
+        "rows": [("With ShareCare", "€1.50"), ("Standalone", "€3.50")],
+        "note": "Excluding VAT. 30-day trial, without payment details.",
     },
 }
 

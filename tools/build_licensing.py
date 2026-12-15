@@ -142,7 +142,7 @@ PRODUCTS = [
     ),
     dict(
         key="securityportal", name="SecurityPortal", tone="--t-security", status=None,
-        counted="€1.50 per user with any ShareCare tier &middot; €3.50 standalone &middot; €50 monthly tenant minimum",
+        counted="€1.50 per user with any ShareCare tier &middot; €3.50 standalone",
         tech=[("Microsoft 365 and Entra", [("Conditional Access", 1), ("MFA enforcement", 1),
                                            ("Entra ID app permissions", 1), ("Sign-in risk signals", 1),
                                            ("Log Analytics (KQL checks)", 1)])],
@@ -150,7 +150,6 @@ PRODUCTS = [
         rows=["Price",
               ("Per user, per month — with any ShareCare tier", ["€1.50"]),
               ("Per user, per month — standalone", ["€3.50"]),
-              ("Monthly minimum per tenant, greater-of", ["€50"]),
               "Capability",
               ("On-demand scan, whenever you want one", [Y]),
               ("Scheduled scan cadence — daily", [Y]),
@@ -161,8 +160,6 @@ PRODUCTS = [
               ("Findings history and reports", [Y]),
               ("Fleet-wide across managed tenants", [Y]),
               ("Write access to your tenant", [N])],
-        # Why the per-tenant minimum exists is explained once, in the panel note build_legal.py writes
-        # above this block; it used to be stated here as well, word for word.
         after=("One tier, not a ladder: SecurityPortal is scan-only, so there is no write access to sell on a "
                "higher tier. Remediation lives in the products built to write safely. The log-analytics checks "
                "need the tenant to export activity logs; without that export they report &ldquo;not "
