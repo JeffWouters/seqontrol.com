@@ -386,7 +386,7 @@ CONTENT_RULES = [
 # text OUTSIDE those blocks for these pages (see check_content).
 PRICE_PAGES = {"pricing.html"}
 GENERATED_PRICE_PAGES = {"products/index.html", "products/webscan.html", "products/mailtrust.html",
-                         "products/apistate.html"}
+                         "products/apistate.html", "products/securityportal.html"}
 PRICE_BLOCK_RE = re.compile(r"<!--PRICE(?:-TIERS)?:[a-z]+-->.*?<!--/PRICE(?:-TIERS)?-->", re.S)
 
 # Which CONTENT_RULES state a FIGURE rather than a claim, and are therefore
@@ -435,13 +435,13 @@ SEO_EXEMPT = {"404.html"}
 # privacy.html carried the site's own privacy notice until 2026-12-02. The lawyer-approved privacy
 # statement at legal/privacy.html replaced it; the old URL is linked from outside and redirects.
 #
-# Since 2026-12-02 the site carries only the three products in the service agreement (clause 1.3). The
+# Since 2026-12-02 the site carries only the products in the service agreement (clause 1.3). The
 # pages of the products that left the scope, the free assessments that described them or promised a
 # free public scan that does not exist, the comparison pages and the two guides about those products all
 # redirect, for the same reason as above: they were in the sitemap and are linked from outside.
 REDIRECT_STUBS = {
     "products/coming.html", "privacy.html",
-    "products/sharecare.html", "products/securityportal.html", "products/conditionalaccessportal.html",
+    "products/sharecare.html", "products/conditionalaccessportal.html",
     "products/complianceportal.html", "products/postureportal.html", "products/dredd.html",
     "exposure-report.html", "spoofing-report.html", "surface-report.html",
     "vs-cipp.html", "vs-grc-platforms.html", "vs-m365-governance.html", "vs-secure-score.html",

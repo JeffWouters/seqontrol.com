@@ -188,6 +188,9 @@ PAGES = {
             <tr><th scope="row"><a href="products/mailtrust.html">MailTrust</a></th><td>A monitored domain</td><td>€30</td></tr>
             <tr><th scope="row"><a href="products/apistate.html">APIState</a> <span class="status early">Coming soon</span></th><td>A watched API connection</td><td>€25</td></tr>
             <tr><th scope="row"><a href="products/apistate.html">APIState</a> <span class="status early">Coming soon</span></th><td>A restored API connection</td><td>€50</td></tr>
+            <tr><th scope="row"><a href="products/securityportal.html">SecurityPortal</a></th><td>A user in a tenant with a ShareCare plan</td><td>€1.50</td></tr>
+            <tr><th scope="row"><a href="products/securityportal.html">SecurityPortal</a></th><td>A user, standalone</td><td>€3.50</td></tr>
+            <tr><th scope="row"><a href="products/securityportal.html">SecurityPortal</a></th><td>A tenant, minimum per month (the larger of the two charges applies)</td><td>€50</td></tr>
           </tbody>
         </table>
       </div>
@@ -361,11 +364,12 @@ PAGES = {
         happens rather than at the next audit.</p>
 
       <h2>What we built</h2>
-      <p>Three products on one platform. <a href="products/webscan.html">WebScan</a> checks your public
+      <p>Four products on one platform. <a href="products/webscan.html">WebScan</a> checks your public
         websites. <a href="products/mailtrust.html">MailTrust</a> checks the e-mail security of your domains.
-        <a href="products/apistate.html">APIState</a>, coming soon, watches the configuration of your systems
-        and can put it back. They share your organisation, your sign-in and one audit log, and you pay per
-        website, per domain or per connection.</p>
+        <a href="products/securityportal.html">SecurityPortal</a> checks the identity and configuration of your
+        Microsoft 365 and Entra tenant, read-only. <a href="products/apistate.html">APIState</a>, coming soon,
+        watches the configuration of your systems and can put it back. They share your organisation, your
+        sign-in and one audit log, and you pay per website, per domain, per user or per connection.</p>
 
       <h2>Who</h2>
       <p>SeQontrol is built by Jeff Wouters, who also writes, speaks and consults on the Microsoft

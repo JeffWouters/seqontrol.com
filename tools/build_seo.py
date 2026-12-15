@@ -30,8 +30,8 @@ META = {
         "SeQontrol checks your public websites, the e-mail security of your domains and, soon, the configuration of your systems. For businesses.",
         None),
     "platform.html": (
-        "How SeQontrol works: one platform, three products | SeQontrol",
-        "What WebScan, MailTrust and APIState share: your organisation, sign-in with Microsoft Entra ID, roles, an audit log, export and deletion.",
+        "How SeQontrol works: one platform, four products | SeQontrol",
+        "What WebScan, MailTrust, SecurityPortal and APIState share: your organisation, sign-in with Microsoft Entra ID, roles, an audit log, export and deletion.",
         "Platform"),
     "for-msps.html": (
         "SeQontrol for partners: manage your customers' organisations",
@@ -123,8 +123,8 @@ META = {
         "Where SeQontrol keeps your data, how it is encrypted and separated, how APIState protects credentials, backups, and how to report a vulnerability.",
         "Security"),
     "products/index.html": (
-        "SeQontrol products and prices: WebScan, MailTrust, APIState",
-        "Three products: WebScan for your public websites, MailTrust for the e-mail security of your domains, and APIState, coming soon, for configuration drift.",
+        "Products: WebScan, MailTrust, SecurityPortal, APIState",
+        "Four products: WebScan for your public websites, MailTrust for your e-mail domains, SecurityPortal for Microsoft 365 and Entra, and APIState, coming soon.",
         "Products"),
     "products/webscan.html": (
         "WebScan: security checks of your public websites",
@@ -134,6 +134,10 @@ META = {
         "MailTrust: SPF, DKIM, DMARC and DMARC reports for your domains",
         "MailTrust checks the e-mail security records of your domains and reads the DMARC and TLS reports mail providers send, so you see who sends as you.",
         "MailTrust"),
+    "products/securityportal.html": (
+        "SecurityPortal: Microsoft 365 and Entra security checks",
+        "SecurityPortal checks your Microsoft 365 and Entra tenant against 34 checks, read-only. It shows where you stand and what blocks the next level.",
+        "SecurityPortal"),
     "products/apistate.html": (
         "APIState: configuration drift alerts and restore (coming soon)",
         "APIState reads the configuration of your systems, compares it with a baseline you confirmed, alerts on changes and can restore it. Coming soon.",

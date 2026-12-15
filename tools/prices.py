@@ -26,6 +26,7 @@ PRODUCT_PAGES = {
     "webscan":   "webscan.html",
     "mailtrust": "mailtrust.html",
     "apistate":  "apistate.html",
+    "securityportal": "securityportal.html",
 }
 
 # The one-cell summary used in the products/index.html table and in the aside of each product page.
@@ -49,6 +50,11 @@ SUMMARY = {
         "unit": "per API connection / month &middot; on release",
         "rows": [("Watched", "€25"), ("Restored", "€50")],
         "note": "Excluding VAT. A connection counts as watched or restored, never both.",
+    },
+    "securityportal": {
+        "unit": "per user / month",
+        "rows": [("With ShareCare", "€1.50"), ("Standalone", "€3.50"), ("Minimum", "€50 per tenant, per month")],
+        "note": "Excluding VAT. The minimum applies to the larger of the two charges. 30-day trial, without payment details.",
     },
 }
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SecurityPortal: Microsoft 365 and Entra security posture</title>
-<meta name="description" content="SecurityPortal checks the identity and configuration of your Microsoft 365 and Entra tenant, read-only, and shows where you stand, what blocks the next level and which findings have an owner.">
+<title>SecurityPortal: Microsoft 365 and Entra security checks</title>
+<meta name="description" content="SecurityPortal checks your Microsoft 365 and Entra tenant against 34 checks, read-only. It shows where you stand and what blocks the next level.">
 <meta name="theme-color" content="#151c4f">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SeQontrol">
 <meta property="og:locale" content="en">
-<meta property="og:title" content="SecurityPortal: Microsoft 365 and Entra security posture">
-<meta property="og:description" content="SecurityPortal checks the identity and configuration of your Microsoft 365 and Entra tenant, read-only, and shows where you stand and what blocks the next level.">
+<meta property="og:title" content="SecurityPortal: Microsoft 365 and Entra security checks">
+<meta property="og:description" content="SecurityPortal checks your Microsoft 365 and Entra tenant against 34 checks, read-only. It shows where you stand and what blocks the next level.">
 <meta property="og:url" content="https://seqontrol.com/products/securityportal.html">
 <meta property="og:image" content="https://seqontrol.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -31,9 +31,9 @@
   "name": "SecurityPortal",
   "url": "https://seqontrol.com/products/securityportal.html",
   "applicationCategory": "SecurityApplication",
-  "applicationSubCategory": "Microsoft 365 and Entra security posture",
+  "applicationSubCategory": "Security monitoring",
   "operatingSystem": "Web-based",
-  "description": "SecurityPortal checks the identity and configuration of your Microsoft 365 and Entra tenant, read-only, and shows where you stand, what blocks the next level and which findings have an owner.",
+  "description": "SecurityPortal checks your Microsoft 365 and Entra tenant against 34 checks, read-only. It shows where you stand and what blocks the next level.",
   "isPartOf": { "@type": "SoftwareApplication", "name": "SeQontrol", "url": "https://seqontrol.com/" },
   "publisher": { "@id": "https://seqontrol.com/#organization" }
 }
@@ -49,7 +49,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="../css/styles.css?v=3dd6d2acb8">
+<link rel="stylesheet" href="../css/styles.css?v=a34202c45d">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -70,6 +70,7 @@
           <li><a href="webscan.html"><span class="dot tone-webscan"></span>WebScan</a></li>
           <li><a href="mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
           <li><a href="apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
+          <li><a href="securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
         </ul>
       </li>
       <li><a href="../pricing.html">Pricing</a></li>
@@ -153,13 +154,15 @@
         <ul><li><span class="status built">Available</span> Running today</li></ul>
         <h3>Price</h3>
         <div class="price-cell">
-          <span class="unit">per user / month, with any ShareCare plan</span>
+          <!--PRICE:securityportal-->
+          <span class="unit">per user / month</span>
           <dl>
-            <dt>With ShareCare</dt><dd>$1.50</dd>
-            <dt>Standalone</dt><dd>$3.50</dd>
-            <dt>Minimum</dt><dd>$50 per tenant, per month</dd>
+            <dt>With ShareCare</dt><dd>€1.50</dd>
+            <dt>Standalone</dt><dd>€3.50</dd>
+            <dt>Minimum</dt><dd>€50 per tenant, per month</dd>
           </dl>
-          <span class="note-line">The minimum applies to the larger of the two charges. Excluding VAT. 30-day trial, without payment details.</span>
+          <span class="note-line">Excluding VAT. The minimum applies to the larger of the two charges. 30-day trial, without payment details.</span>
+          <!--/PRICE-->
         </div>
         <h3>Writes to your tenant?</h3>
         <ul><li>No. It reads settings and writes nothing.</li></ul>
@@ -300,6 +303,7 @@
           <li><a href="webscan.html">WebScan</a></li>
           <li><a href="mailtrust.html">MailTrust</a></li>
           <li><a href="apistate.html">APIState</a></li>
+          <li><a href="securityportal.html">SecurityPortal</a></li>
         </ul>
       </div>
       <div>
@@ -331,6 +335,6 @@
   </div>
 </footer>
 
-<script src="../js/site.js?v=1026b9a017"></script>
+<script src="../js/site.js?v=b3ec1d4eb2"></script>
 </body>
 </html>
