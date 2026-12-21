@@ -37,7 +37,7 @@ SHOTS = "assets/Screenshots"
 # wrapper too is what makes a second run a no-op instead of a nesting doll: the whole thing is
 # rewritten from the <img> every time, so the output depends on the image, not on how often this ran.
 PICTURE_RE = re.compile(
-    r'(?:<picture>\s*<source[^>]*>\s*)?'
+    r'(?:<picture>\s*(?:<source[^>]*>\s*)*)?'
     r'(<img\b[^>]*?src="([^"]*' + SHOTS.split("/")[-1] + r'/[^"]*\.png)"[^>]*?>)'
     r'(?:\s*</picture>)?',
     re.S,
