@@ -1,6 +1,6 @@
 # SeQontrol privacyverklaring
 
-Versie 1.0, 2 december 2026
+Versie 1.2, 21 december 2026
 
 Deze verklaring legt uit welke persoonsgegevens JeffOps rond SeQontrol voor eigen doeleinden verwerkt, waarom en hoe lang.
 
@@ -17,12 +17,37 @@ gegevensbescherming (AVG).
 ## 2. Waarover deze verklaring gaat
 
 2.1 Deze verklaring gaat over: bezoek aan seqontrol.com, e-mail en contact met ons, je JeffOps-inlogaccount, klant- en factuurcontacten,
-service-e-mails, beveiligingslogboeken en aanmeldingen als partner.
+de vastlegging van wie de dienstverleningsovereenkomst aanvaardde, service-e-mails, beveiligingslogboeken en aanmeldingen als partner.
 
 2.2 Zij gaat niet over de gegevens die klanten in SeQontrol plaatsen of die SeQontrol voor hen verzamelt, zoals de personen in een
-organisatie, scanresultaten, rapporten en configuraties. Voor die gegevens is de klant verwerkingsverantwoordelijke en verwerkt JeffOps ze
+organisatie en hun profielfoto's, het logo van de organisatie, scanresultaten (waaronder de Microsoft 365-instellingen die SeQontrol uitleest en hoe bestanden en andere items in Microsoft 365 zijn gedeeld), rapporten,
+configuraties, verzoeken tussen partners en klanten, en wat SeQontrol stuurt naar een ticketsysteem dat een klant of zijn partner koppelt.
+Voor die gegevens is de klant verwerkingsverantwoordelijke en verwerkt JeffOps ze
 namens de klant volgens de Verwerkersovereenkomst. Ben je gebruiker in de organisatie van een klant, dan geldt de privacyinformatie van die
 klant; neem eerst contact op met je eigen organisatie. Wij helpen haar je verzoek te beantwoorden.
+
+2.3 **Het logo van de organisatie.** Als een organisatie wordt aangemaakt, als een partner een klantorganisatie aanmaakt en als een beheerder
+erom vraagt, zoekt SeQontrol het logo van het bedrijf, zodat de beheerder kan kiezen het te tonen op de documenten van de organisatie, zoals
+rapporten. Daarvoor gebruiken we alleen de domeinnaam van het bedrijf: het deel na de @ van het e-mailadres van wie zich aanmeldt, of het
+domein dat de partner of de beheerder invult. Openbare e-maildomeinen zoals gmail.com worden nooit doorzocht. Twee dingen verlaten
+SeQontrol: naar de openbare aanmeldservice van Microsoft (zonder in te loggen) het domein en een verzonnen gebruikersnaam op dat domein,
+nooit het echte e-mailadres van iemand; en naar de eigen website van het bedrijf de gewone verzoeken van een bezoeker om de startpagina en
+enkele afbeeldingsbestanden, waarbij we de robots.txt van de site respecteren. We gebruiken geen logodienst van een derde. Wat we vinden is
+alleen een voorstel: het staat in geen enkel document totdat een beheerder het accepteert, en de beheerder kan ook een eigen logo uploaden
+of het verwijderen. SeQontrol bewaart de afbeelding, waar en wanneer die is gevonden, het doorzochte domein en wie het accepteerde, zolang
+de organisatie bestaat. Dit zijn gegevens van de organisatie van de klant: de klant is verwerkingsverantwoordelijke en JeffOps verwerkt ze
+volgens de Verwerkersovereenkomst (artikel 7.10).
+
+2.4 **ShareCare.** ShareCare laat een organisatie zien waar haar Microsoft 365 is gedeeld met mensen buiten de organisatie, met iedereen erin of met
+apps. Het leest dat met toestemming van een beheerder uit de eigen Microsoft 365 van de organisatie en wijzigt daar niets. Het bewaart
+identificaties en codes, geen namen: bijvoorbeeld de directory-identificatie van een gast, of een vingerafdruk van een e-mailadres buiten de
+organisatie waaruit het adres niet terug te lezen is, en het domein buiten de organisatie. Namen van personen en bestanden worden alleen bij
+Microsoft opgehaald terwijl iemand ernaar kijkt, en worden niet bewaard. Als de organisatie dat goedkeurt, leest ShareCare ook de gebeurtenissen
+over delen en rechten in het auditlogboek van haar Microsoft 365 voor SharePoint en OneDrive, alleen om te zien wat sinds de vorige scan is
+veranderd; die records zeggen wie iets deed, vanaf welk IP-adres en met welk bestand, en ShareCare bewaart niets van die persoonsgegevens. Dit zijn
+gegevens van de organisatie van de klant: de klant is verwerkingsverantwoordelijke en JeffOps verwerkt ze volgens de Verwerkersovereenkomst
+(artikelen 1.6 en 7.11 tot en met 7.14). Is iets van jou gedeeld met een organisatie die ShareCare gebruikt, neem dan contact op met die
+organisatie.
 
 ## 3. Bezoek aan seqontrol.com
 
@@ -37,8 +62,9 @@ bezoekers te herkennen.
 
 ## 4. E-mail en contact
 
-4.1 Het contactformulier en de aanvragen voor gratis rapporten op de website sturen zelf niets naar ons: ze openen je eigen e-mailprogramma
-met een bericht dat je daarna zelf verstuurt. Je kunt ons ook direct mailen, bijvoorbeeld via support@seqontrol.com.
+4.1 Het contactformulier op de website stuurt zelf niets naar ons: het opent je eigen e-mailprogramma met een bericht dat je daarna zelf
+verstuurt. De link naar support in het accountmenu van SeQontrol werkt op dezelfde manier en vult geen gegevens van jou in. Je kunt ons ook direct
+mailen, bijvoorbeeld via support@seqontrol.com.
 
 4.2 **Gegevens:** wat je stuurt: je naam, e-mailadres, organisatie en de inhoud van je bericht.
 
@@ -85,6 +111,15 @@ plichten.
 6.5 **Bewaard:** facturen en de gegevens daarachter 7 jaar, zoals de Nederlandse belastingwet vereist; andere contactgegevens zolang de
 klantrelatie duurt, en daarna verwijderd met de organisatie.
 
+6.6 **Aanvaarding van de dienstverleningsovereenkomst.** Als iemand de SeQontrol-dienstverleningsovereenkomst voor een organisatie
+aanvaardt, bij het aanmaken ervan of op verzoek als beheerder, leggen wij vast wie haar aanvaardde, welke versie, wanneer en op welke
+manier. Deze vastlegging bewijst dat de organisatie de overeenkomst aanvaardde en welke versie geldt. **Grondslag:** de uitvoering van de
+overeenkomst en ons gerechtvaardigd belang om dat te kunnen bewijzen. **Bewaard:** zolang de organisatie in SeQontrol bestaat; zij zit in
+het exitpakket van de organisatie. Wordt de organisatie verwijderd, dan bewaren wij een beperkte vastlegging bij de verwijderverklaring, als
+bewijs dat de overeenkomst is aanvaard: het organisatie-id, de aanvaarde versie, het tijdstip en de manier van aanvaarden. Zij bevat geen
+persoonsnaam of e-mailadres. **Doel:** bewijs van de overeenkomst. **Grondslag:** ons gerechtvaardigd belang. Worden de gegevens van de
+persoon binnen de organisatie gewist, dan blijft de vastlegging bestaan maar noemt zij de persoon niet meer.
+
 ## 7. Service-e-mails
 
 7.1 Wij sturen e-mails die voor de dienst nodig zijn, zoals herinneringen over de proefperiode, betaalberichten, waarschuwingen voor
@@ -106,6 +141,12 @@ verantwoording kunnen afleggen over die handelingen.
 
 8.4 **Doel en grondslag:** ons gerechtvaardigd belang bij het veilig houden van SeQontrol en de gegevens van onze klanten, het opsporen en
 onderzoeken van misbruik, en verantwoording over onze eigen handelingen.
+
+**Controles van buitenaf door Partners.** Als een Partner de Dienst het internetdomein laat controleren van een organisatie die niet haar
+klant is (artikel 6.10 van de Dienstverleningsovereenkomst), leggen wij het domein vast, de beheerder van de Partner die de controle heeft
+bevestigd en het tijdstip. Wij gebruiken dit om misbruik te voorkomen en te onderzoeken en bewaren het 90 dagen. De uitkomsten en het
+rapport bewaren wij niet. Het domein kan een persoonsgegeven zijn, bijvoorbeeld bij een eenmanszaak. Onze grondslag is ons gerechtvaardigd
+belang om misbruik te voorkomen.
 
 ## 9. Aanmeldingen als partner
 

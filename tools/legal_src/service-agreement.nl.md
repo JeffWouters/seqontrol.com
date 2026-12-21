@@ -1,6 +1,6 @@
 # SeQontrol Dienstverleningsovereenkomst
 
-Versie 1.0, 2 december 2026
+Versie 1.2, 21 december 2026
 
 Deze overeenkomst regelt het gebruik van de dienst SeQontrol op https://app.seqontrol.com. De voorwaarden op https://seqontrol.com/terms
 gelden alleen voor de website. De Verwerkersovereenkomst en de lijst van subverwerkers maken deel uit van deze overeenkomst.
@@ -15,7 +15,7 @@ wordt aangemaakt of goedgekeurd.
 
 1.3 In deze overeenkomst betekent:
 
-- **Dienst**: het SeQontrol-platform met de producten WebScan, MailTrust en APIState, met de schermen, koppelvlakken, meldingen en
+- **Dienst**: het SeQontrol-platform met de producten WebScan, MailTrust, APIState, SecurityPortal en ShareCare, met de schermen, koppelvlakken, meldingen en
   documentatie.
 - **Organisatie**: de werkomgeving van de Klant in SeQontrol. De gegevens ervan zijn gescheiden van die van andere organisaties.
 - **Tenantbeheerder**: een persoon die de Klant beheerder van zijn Organisatie heeft gemaakt.
@@ -51,6 +51,10 @@ of voor het eerst betaalt, wat het eerst gebeurt.
   e-mailproviders over die domeinen sturen.
 - **APIState** leest via API's de configuratie van de systemen van de Klant uit, vergelijkt die met een Baseline, meldt wijzigingen en zet,
   waar de Klant dat kiest, de Baseline terug (artikel 7).
+- **SecurityPortal** scant de Microsoft 365- en Microsoft Entra ID-tenants van de Klant, alleen-lezen, en legt de resultaten vast. Het
+  wijzigt niets in die tenants.
+- **ShareCare** laat zien waar de Microsoft 365 van de Klant is gedeeld met mensen buiten de organisatie, met iedereen erin of met apps,
+  beoordeelt het risico en legt vast wat het vindt, alleen-lezen. Het wijzigt niets in de tenant van de Klant.
 
 3.2 SeQontrol geeft inzicht in gereedheid en bewijs, geen auditoordeel. De bevindingen, scores en rapporten helpen de Klant. Ze zijn geen
 certificering, geen juridisch advies en geen bewijs dat de systemen van de Klant veilig zijn of aan regels voldoen. De Klant beslist wat hij
@@ -127,6 +131,41 @@ betalen of een andere Partner te kiezen. Daarna geldt artikel 11. Door de wijzig
 6.8 De afspraken tussen de Klant en zijn Partner zijn van hen. JeffOps is daarbij geen partij en is niet verantwoordelijk voor wat de
 Partner doet binnen de toegang die de Klant heeft gegeven. De Partner is tegenover JeffOps verantwoordelijk voor haar eigen medewerkers en
 voor het naleven van deze overeenkomst.
+
+6.9 Een Partner kan een bestaande Klant vragen haar als Partner van die Klant te aanvaarden, via de partnercode van de Klant of via een
+Tenantbeheerder van de Klant. Zo'n verzoek geeft de Partner geen toegang tot de gegevens of systemen van de Klant. Toegang ontstaat pas
+wanneer een Tenantbeheerder van de Klant het verzoek goedkeurt en de reikwijdte van die toegang vastlegt volgens artikel 6.2; de Klant kan
+die toegang op elk moment wijzigen of beëindigen volgens artikel 6.3.
+
+6.10 **Controle van buitenaf bij een prospect.** In afwijking van de artikelen 5.1 en 5.2 mag een Partner de Dienst van buitenaf laten kijken
+naar het internetdomein van een organisatie die niet haar klant is, om een aanbod aan die organisatie voor te bereiden. De controle leest
+alleen wat iedereen op internet zonder aanmelden kan lezen: de openbare DNS-records van het domein, ook die voor e-mail, het gepubliceerde
+beleid voor e-mailtransport, en één gewoon bezoek aan de startpagina met de bijbehorende antwoordheaders, cookies en certificaat. Er wordt
+niet actief getest: geen poortscan, geen andere pagina's, geen ongebruikelijke verzoeken en geen poging om aan te melden of een beveiliging
+te omzeilen.
+
+Vóór elke controle bevestigt de Partner dat zij het domein mag controleren. De Partner controleert een domein alleen als zij daarvoor een
+zakelijke reden heeft, geen wet of overeenkomst het verbiedt en de houder van het domein haar niet heeft gezegd het niet te doen. Een Partner
+kan ten hoogste 10 controles per dag uitvoeren. JeffOps legt het domein, de persoon die heeft bevestigd en het tijdstip vast en bewaart die
+vastlegging 90 dagen. De uitkomsten en het rapport bewaart JeffOps niet.
+
+Het rapport toont alleen wat op dat moment van buitenaf te zien was en vermeldt wat niet gecontroleerd kon worden. Het is geen audit van de
+organisatie; artikel 3.2 is van toepassing. De Partner is verantwoordelijk voor het gebruik van het rapport en voor de manier waarop zij de
+organisatie benadert, en vrijwaart JeffOps voor aanspraken van anderen die voortkomen uit een controle of gebruik in strijd met dit artikel.
+
+6.11 **Rapporten van een Partner.** Een Partner kan de Dienst een periodiek beveiligingsrapport laten opstellen over een Klant die zij
+beheert, onder de naam en huisstijl van de Partner. Het rapport bevat titels en aantallen van bevindingen, wat de Partner voor de Klant heeft
+gedaan en, als de Partner die toevoegt, een toelichting. De Partner kiest per Klant of zij het rapport zelf verstuurt, het na beoordeling
+vrijgeeft of de Dienst het automatisch laat versturen. Als de Dienst het verstuurt, gaat het per e-mail vanaf een adres van SeQontrol, met de
+naam van de Partner in onderwerp en tekst en antwoorden naar de Partner, aan de Tenantbeheerders van de Klant, aan adressen die de Partner
+invult en aan adressen die de Klant invult, naar keuze (ten hoogste 10 ingevulde adressen voor elk van beide).
+
+De Tenantbeheerders van de Klant kunnen deze instellingen en de door de Partner ingevulde adressen zien en de e-mails op elk moment
+stopzetten; de Partner kan dat niet ongedaan maken. Elke ontvanger kan zich afmelden.
+
+De Partner zorgt ervoor dat elk adres dat zij invult toebehoort aan iemand die beveiligingsinformatie over de Klant mag ontvangen, en dat haar
+toelichting en huisstijl rechtmatig zijn, geen bijzondere categorieën persoonsgegevens bevatten en alleen personen noemen als de Klant dat
+nodig heeft. De Partner beantwoordt de vragen van haar ontvangers. Het rapport helpt de Klant; artikel 3.2 is van toepassing.
 
 ## 7. APIState: Toegangsgegevens en schrijven in de systemen van de Klant
 
