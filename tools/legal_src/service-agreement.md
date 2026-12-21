@@ -1,6 +1,6 @@
 # SeQontrol Service Agreement
 
-Version 1.0, 2 December 2026
+Version 1.2, 21 December 2026
 
 This agreement covers the use of the SeQontrol service at https://app.seqontrol.com. The terms on https://seqontrol.com/terms cover the
 website only. The Data Processing Agreement (DPA) and the sub-processor list are part of this agreement.
@@ -15,7 +15,7 @@ SeQontrol is created or approved.
 
 1.3 In this agreement:
 
-- **Service**: the SeQontrol platform and its products WebScan, MailTrust and APIState, with their screens, interfaces, notifications and
+- **Service**: the SeQontrol platform and its products WebScan, MailTrust, APIState, SecurityPortal and ShareCare, with their screens, interfaces, notifications and
   documentation.
 - **Organisation**: the Customer's workspace in SeQontrol. Its data is kept apart from other organisations.
 - **Tenant admin**: a person the Customer has made an administrator of its Organisation.
@@ -49,6 +49,10 @@ whichever comes first.
   send about those domains.
 - **APIState** reads the configuration of the Customer's systems through their APIs, compares it with a Baseline, alerts on changes and,
   where the Customer chooses, restores the Baseline (clause 7).
+- **SecurityPortal** scans the Customer's Microsoft 365 and Microsoft Entra ID tenants, read-only, and records the results. It changes
+  nothing in those tenants.
+- **ShareCare** shows where the Customer's Microsoft 365 is shared with people outside the organisation, with everyone in it or with apps, scores
+  the risk and records what it finds, read-only. It changes nothing in the Customer's tenant.
 
 3.2 SeQontrol gives readiness and evidence, not an audit opinion. Its findings, scores and reports help the Customer. They are not a
 certification, a legal opinion or proof that the Customer's systems are secure or compliant. The Customer decides what to do with them.
@@ -122,6 +126,39 @@ choose another Partner. After that period, clause 11 applies. No Customer Data i
 6.8 The arrangement between the Customer and its Partner is theirs. JeffOps is not a party to it and is not responsible for what the
 Partner does within the access the Customer gave it. The Partner is responsible to JeffOps for its own staff and for complying with this
 agreement.
+
+6.9 A Partner may ask an existing Customer to accept it as that Customer's Partner, by the Customer's partner code or through a Tenant
+admin of the Customer. Such a request gives the Partner no access to the Customer's data or systems. Access begins only when a Tenant admin
+of the Customer approves the request and sets the scope of that access under clause 6.2; the Customer may change or end that access at any
+time under clause 6.3.
+
+6.10 **Outside check of a prospect.** As an exception to clauses 5.1 and 5.2, a Partner may have the Service look from outside at the
+internet domain of an organisation that is not its customer, to prepare an offer to that organisation. The check reads only what anyone on
+the internet can read without signing in: the domain's public DNS records, including those for e-mail, its published e-mail transport
+policy, and one ordinary visit of its home page with the response headers, cookies and certificate that come with it. It includes no active
+testing: no port scan, no other pages, no unusual requests and no attempt to sign in or to get past any protection.
+
+Before each check the Partner confirms that it may check the domain. The Partner checks a domain only when it has a business reason to do so,
+no law or agreement forbids it, and the holder of the domain has not told it not to. A Partner can run at most 10 checks a day. JeffOps
+records the domain, the person who confirmed and the time, and keeps that record for 90 days. It does not keep the results or the report.
+
+The report shows only what could be seen from outside at that moment, and says what could not be checked. It is not an audit of the
+organisation; clause 3.2 applies. The Partner is responsible for how it uses the report and how it approaches the organisation, and
+indemnifies JeffOps against claims of others that result from a check or use in breach of this clause.
+
+6.11 **Reports from a Partner.** A Partner may have the Service prepare a periodic security report about a Customer it manages, under the
+Partner's name and branding. The report holds titles and numbers of findings, what the Partner did for the Customer and, if the Partner adds
+one, a note. The Partner chooses per Customer whether it sends the report itself, releases it after review, or has the Service send it
+automatically. When the Service sends it, it goes by e-mail from a SeQontrol address, with the Partner's name in the subject and text and
+replies to the Partner, to the Customer's Tenant admins, to addresses the Partner enters and to addresses the Customer enters, as chosen
+(at most 10 entered addresses for each of the two).
+
+The Customer's Tenant admins can see these settings and the addresses the Partner entered, and can stop the e-mails at any time; the Partner
+cannot undo that. Every recipient can unsubscribe.
+
+The Partner makes sure that each address it enters belongs to a person who may receive security information about the Customer, and that its
+note and branding are lawful, contain no special categories of personal data and name people only where the Customer needs that. The Partner
+answers its recipients' questions. The report helps the Customer; clause 3.2 applies.
 
 ## 7. APIState: Credentials and writing into the Customer's systems
 

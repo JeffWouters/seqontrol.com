@@ -57,11 +57,11 @@ INDEX_TEXT = {
     "en": dict(
         h1="Legal documents",
         lede="The documents that govern the SeQontrol service, and how JeffOps handles personal data.",
-        website='The <a href="../terms.html">website terms</a> cover this website only.'),
+        website='The <a href="../terms.html">website terms</a> cover this website only. Earlier versions are available on request.'),
     "nl": dict(
         h1="Juridische documenten",
         lede="De documenten voor de dienst SeQontrol, en hoe JeffOps met persoonsgegevens omgaat.",
-        website='De <a href="../../terms.html" hreflang="en">websitevoorwaarden</a> (Engels) gelden alleen voor deze website.'),
+        website='De <a href="../../terms.html" hreflang="en">websitevoorwaarden</a> (Engels) gelden alleen voor deze website. Eerdere versies zijn op verzoek beschikbaar.'),
 }
 
 
@@ -275,17 +275,17 @@ def page(rel: str, lang: str, crumb: tuple[str, str] | None, eyebrow: str, h1: s
     )
 
 
-# SHA-256 of each approved source (UTF-8, LF line endings), version 1.0 of 2 December 2026. A changed file fails the build:
+# SHA-256 of each approved source (UTF-8, LF line endings), version 1.2 of 21 December 2026. A changed file fails the build:
 # a new version is approved first, then copied here and its hash updated in the same commit.
 APPROVED_SHA256 = {
-    "dpa.md": "900fa0ec2e9a56d4595a326842a5d5c8087c48ff7c78ac8a6882ffb5532004f9",
-    "dpa.nl.md": "ed39179dae38b20eb77e086e29d45afa796a5cbd5171871d813b4672dd2052b8",
-    "privacy-statement.md": "64ccb0f4388910a7cbe09fa7b3f42d7220d7dd57f65fdf12838d362bebb285be",
-    "privacy-statement.nl.md": "5aee7a3205e7cbfa38abb290889b6a312e22eccd10bd8488dfbbf2a24f44cf15",
-    "service-agreement.md": "0bb144c80ededa2abcc72e14bdcb246c86ff7bd9f8053233dce518d55786d07a",
-    "service-agreement.nl.md": "8115bf6ab6ec87765790c9cc6d54407ce2c283f89840af4051fad2371d5018a9",
-    "subprocessors.md": "1a4f7c5a7cd9acacc47a49128490c08f84736ffb17a097553b451b92796440a9",
-    "subprocessors.nl.md": "6ca435515076bffdbd39c73293f4a1d4e58e58959254aba9daf5b4cd225d82a4",
+    "dpa.md": "c80127cbe5b30fafc657a9cdb9822f371c90119b40eb42ea0013e60005539b0b",
+    "dpa.nl.md": "a3413334dc554f71423bfe53387a0fe1889e063138186b55ffa65c086e261da7",
+    "privacy-statement.md": "a4196c945616ca575c22746c913e9980e06b58199132847b5a0d364fc820366e",
+    "privacy-statement.nl.md": "1ef882f18df130d181d932c424844e3e211ce8a31449182fe5f04f1fcc680b70",
+    "service-agreement.md": "b21a42767273f52bb61c4c63c31a22438bb0e83867fac5ada61d8ff0adab6d88",
+    "service-agreement.nl.md": "269f3faacd757947bb48ba905d80ef6fe200c65b1772b84e920bde0538ed6c5f",
+    "subprocessors.md": "c8aca5a00d83ca22038f109b0c2596110a5f553b4ff7cb8cfb4b9d38204a9ae1",
+    "subprocessors.nl.md": "3dacae4eb2e0f42f37cccfc03b7d289112a901df46c31c0d32082521a7af810f",
 }
 
 

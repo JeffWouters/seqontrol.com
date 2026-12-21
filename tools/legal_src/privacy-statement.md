@@ -1,6 +1,6 @@
 # SeQontrol privacy statement
 
-Version 1.0, 2 December 2026
+Version 1.2, 21 December 2026
 
 This statement explains which personal data JeffOps handles for its own purposes around SeQontrol, why, and for how long.
 
@@ -16,12 +16,34 @@ This statement explains which personal data JeffOps handles for its own purposes
 ## 2. What this statement covers
 
 2.1 This statement covers: visits to seqontrol.com, e-mail and contact with us, your JeffOps sign-in account, customer and billing
-contacts, service e-mails, security logs, and partner applications.
+contacts, the record of who accepted the service agreement, service e-mails, security logs, and partner applications.
 
 2.2 It does not cover the data that customers put into SeQontrol or that SeQontrol collects for them, such as the people in an
-organisation, scan results, reports and configurations. For that data the customer is the controller and JeffOps processes it on the
+organisation and their profile photos, the organisation's logo, scan results (including the Microsoft 365 settings SeQontrol reads and how files and other items in Microsoft 365 are shared), reports, configurations,
+requests between partners and customers, and what SeQontrol sends to a ticketing system a customer or its partner connects. For that data the customer is the controller and JeffOps processes it on the
 customer's behalf under the Data Processing Agreement. If you are a user in a customer's organisation, the customer's own privacy
 information applies; contact your organisation first. We will help it answer your request.
+
+2.3 **The organisation's logo.** When an organisation is created, when a partner creates a customer organisation, and when an administrator
+asks for it, SeQontrol looks for the company's logo, so that the administrator can choose to show it on the organisation's documents, such
+as reports. For this we use only the company's domain name: the part after the @ of the e-mail address of the person who signs up, or the
+domain that the partner or the administrator enters. Public e-mail domains such as gmail.com are never searched. Two things leave
+SeQontrol: to Microsoft's public sign-in service (without signing in) the domain and a made-up user name at that domain, never anyone's real
+e-mail address; and to the company's own website the ordinary requests of a visitor for its home page and a few image files, respecting the
+site's robots.txt. We use no third-party logo service. What we find is only a proposal: it appears in no document until an administrator
+accepts it, and the administrator can also upload their own logo or remove it. SeQontrol keeps the image, where and when it was found, the
+domain searched and who accepted it, for as long as the organisation exists. This is data of the customer's organisation: the customer is
+the controller and JeffOps processes it under the Data Processing Agreement (clause 7.10).
+
+2.4 **ShareCare.** ShareCare shows an organisation where its Microsoft 365 is shared with people outside it, with everyone in it or with apps. It
+reads this from the organisation's own Microsoft 365 with an administrator's consent and changes nothing there. It keeps identifiers and codes,
+not names: for example the directory identifier of a guest, or a fingerprint of an outside e-mail address from which the address cannot be read
+back, and the outside domain. Names of people and files are read from Microsoft only while someone looks at them and are not stored. If the
+organisation approves it, ShareCare also reads the sharing and permission events in its Microsoft 365 audit log for SharePoint and OneDrive, only
+to find out what changed since the last scan; these records say who did something, from which IP address and to which file, and ShareCare keeps
+none of that personal data. This is data of the customer's organisation: the customer is the controller and JeffOps processes it under the Data
+Processing Agreement (clauses 1.6 and 7.11 to 7.14). If something of yours is shared with an organisation that uses ShareCare, contact that
+organisation.
 
 ## 3. Visiting seqontrol.com
 
@@ -35,8 +57,9 @@ such as your IP address, browser and the page requested. We do not receive these
 
 ## 4. E-mail and contact
 
-4.1 The contact form and the free report requests on the website do not send anything to us themselves: they open your own e-mail program
-with a message you then send. You can also e-mail us directly, for example at support@seqontrol.com.
+4.1 The contact form on the website does not send anything to us itself: it opens your own e-mail program with a message you then send.
+The support link in SeQontrol's account menu works the same way and fills in none of your data. You can also e-mail us directly, for example at
+support@seqontrol.com.
 
 4.2 **Data:** what you send: your name, e-mail address, organisation, and the content of your message.
 
@@ -80,6 +103,14 @@ number; for each invoice: what was billed, when and to whom, and the payment sta
 6.5 **Kept:** invoices and the records behind them for 7 years, as Dutch tax law requires; other contact details for as long as the
 customer relationship lasts, and then deleted with the organisation.
 
+6.6 **Acceptance of the service agreement.** When someone accepts the SeQontrol service agreement for an organisation, when creating it or
+when asked as its administrator, we record who accepted it, which version, when, and how. This record proves that the organisation accepted
+the agreement and which version applies. **Basis:** the performance of the agreement and our legitimate interest in being able to prove it.
+**Kept:** as long as the organisation exists in SeQontrol; it is part of the organisation's exit package. When the organisation is
+deleted, we keep a reduced record with the deletion certificate, as proof that the agreement was accepted: the organisation id, the version
+accepted, the time and how it was accepted. It holds no personal name or e-mail address. **Purpose:** proof of the agreement. **Basis:** our
+legitimate interest. If the person's data is erased inside the organisation, the record stays but no longer names them.
+
 ## 7. Service e-mails
 
 7.1 We send e-mails that are needed for the service, such as trial reminders, payment notices, warnings before read-only or deletion,
@@ -100,6 +131,11 @@ those actions.
 
 8.4 **Purpose and basis:** our legitimate interest in keeping SeQontrol and our customers' data secure, detecting and investigating misuse,
 and being accountable for our own actions.
+
+**Outside checks by Partners.** When a Partner has the Service check the internet domain of an organisation that is not its customer
+(Service Agreement clause 6.10), we record the domain, the Partner's administrator who confirmed the check and the time. We use this to
+prevent and investigate misuse, and keep it for 90 days. We do not keep the results or the report. The domain can be personal data, for
+example for a one-person business. Our basis is our legitimate interest in preventing misuse.
 
 ## 9. Partner applications
 
