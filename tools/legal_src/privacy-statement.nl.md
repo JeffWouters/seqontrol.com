@@ -1,6 +1,6 @@
 # SeQontrol privacyverklaring
 
-Versie 1.2, 21 december 2026
+Versie 1.3, 21 december 2026
 
 Deze verklaring legt uit welke persoonsgegevens JeffOps rond SeQontrol voor eigen doeleinden verwerkt, waarom en hoe lang.
 
@@ -144,9 +144,14 @@ onderzoeken van misbruik, en verantwoording over onze eigen handelingen.
 
 **Controles van buitenaf door Partners.** Als een Partner de Dienst het internetdomein laat controleren van een organisatie die niet haar
 klant is (artikel 6.10 van de Dienstverleningsovereenkomst), leggen wij het domein vast, de beheerder van de Partner die de controle heeft
-bevestigd en het tijdstip. Wij gebruiken dit om misbruik te voorkomen en te onderzoeken en bewaren het 90 dagen. De uitkomsten en het
-rapport bewaren wij niet. Het domein kan een persoonsgegeven zijn, bijvoorbeeld bij een eenmanszaak. Onze grondslag is ons gerechtvaardigd
-belang om misbruik te voorkomen.
+bevestigd en het tijdstip. Wij gebruiken dit om misbruik te voorkomen en te onderzoeken en bewaren het 90 dagen. Een verzoek tot wissing
+verkort deze 90 dagen niet: wij hebben de vastlegging nodig om rechtsvorderingen te kunnen instellen en ons ertegen te verweren (artikel 17,
+lid 3, onder e, AVG). De uitkomsten en het rapport bewaren wij niet. Het domein kan een persoonsgegeven zijn, bijvoorbeeld bij een
+eenmanszaak. Onze grondslag is ons gerechtvaardigd belang om misbruik te voorkomen.
+
+**Partnerrapporten per e-mail.** Als u zich afmeldt, bewaren wij een versleutelde vorm van uw adres, zodat wij u niet opnieuw mailen. De
+vastlegging van wie een rapport heeft ontvangen, met het adres, bewaren wij zolang de organisatie bestaat waarover het rapport gaat. Beide
+blijven na een verzoek tot wissing: het eerste om uw bezwaar na te komen, het tweede als bewijs van wat is verzonden.
 
 ## 9. Aanmeldingen als partner
 

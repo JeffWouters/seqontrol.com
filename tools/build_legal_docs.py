@@ -275,15 +275,16 @@ def page(rel: str, lang: str, crumb: tuple[str, str] | None, eyebrow: str, h1: s
     )
 
 
-# SHA-256 of each approved source (UTF-8, LF line endings), version 1.2 of 21 December 2026. A changed file fails the build:
+# SHA-256 of each approved source (UTF-8, LF line endings): service agreement and privacy statement version 1.3, DPA and
+# sub-processor list version 1.2, all of 21 December 2026. A changed file fails the build:
 # a new version is approved first, then copied here and its hash updated in the same commit.
 APPROVED_SHA256 = {
     "dpa.md": "c80127cbe5b30fafc657a9cdb9822f371c90119b40eb42ea0013e60005539b0b",
     "dpa.nl.md": "a3413334dc554f71423bfe53387a0fe1889e063138186b55ffa65c086e261da7",
-    "privacy-statement.md": "a4196c945616ca575c22746c913e9980e06b58199132847b5a0d364fc820366e",
-    "privacy-statement.nl.md": "1ef882f18df130d181d932c424844e3e211ce8a31449182fe5f04f1fcc680b70",
-    "service-agreement.md": "b21a42767273f52bb61c4c63c31a22438bb0e83867fac5ada61d8ff0adab6d88",
-    "service-agreement.nl.md": "269f3faacd757947bb48ba905d80ef6fe200c65b1772b84e920bde0538ed6c5f",
+    "privacy-statement.md": "ca8a738a46231a61ee09063a94944bf304a22114cec8597e37f8ac7163599e40",
+    "privacy-statement.nl.md": "04a2e1027e3b2380e13c1efb1fe8b87e87ec91f16ddcf176baa669e4904dbd5d",
+    "service-agreement.md": "14a8ed64383269dc0232124a451b41763a9b06c4b64e0aad5535af0b6eda7a0f",
+    "service-agreement.nl.md": "7fd1ba29b41a15bd43ad9145716b170db6665b83371003488dfdb9ed4633f38b",
     "subprocessors.md": "c8aca5a00d83ca22038f109b0c2596110a5f553b4ff7cb8cfb4b9d38204a9ae1",
     "subprocessors.nl.md": "3dacae4eb2e0f42f37cccfc03b7d289112a901df46c31c0d32082521a7af810f",
 }

@@ -1,6 +1,6 @@
 # SeQontrol Dienstverleningsovereenkomst
 
-Versie 1.2, 21 december 2026
+Versie 1.3, 21 december 2026
 
 Deze overeenkomst regelt het gebruik van de dienst SeQontrol op https://app.seqontrol.com. De voorwaarden op https://seqontrol.com/terms
 gelden alleen voor de website. De Verwerkersovereenkomst en de lijst van subverwerkers maken deel uit van deze overeenkomst.
@@ -146,8 +146,8 @@ te omzeilen.
 
 Vóór elke controle bevestigt de Partner dat zij het domein mag controleren. De Partner controleert een domein alleen als zij daarvoor een
 zakelijke reden heeft, geen wet of overeenkomst het verbiedt en de houder van het domein haar niet heeft gezegd het niet te doen. Een Partner
-kan ten hoogste 10 controles per dag uitvoeren. JeffOps legt het domein, de persoon die heeft bevestigd en het tijdstip vast en bewaart die
-vastlegging 90 dagen. De uitkomsten en het rapport bewaart JeffOps niet.
+kan in elke periode van 24 uur ten hoogste 10 controles uitvoeren. JeffOps legt het domein, de persoon die heeft bevestigd en het tijdstip
+vast en bewaart die vastlegging 90 dagen. De uitkomsten en het rapport bewaart JeffOps niet.
 
 Het rapport toont alleen wat op dat moment van buitenaf te zien was en vermeldt wat niet gecontroleerd kon worden. Het is geen audit van de
 organisatie; artikel 3.2 is van toepassing. De Partner is verantwoordelijk voor het gebruik van het rapport en voor de manier waarop zij de

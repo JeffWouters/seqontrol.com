@@ -1,6 +1,6 @@
 # SeQontrol privacy statement
 
-Version 1.2, 21 December 2026
+Version 1.3, 21 December 2026
 
 This statement explains which personal data JeffOps handles for its own purposes around SeQontrol, why, and for how long.
 
@@ -134,8 +134,13 @@ and being accountable for our own actions.
 
 **Outside checks by Partners.** When a Partner has the Service check the internet domain of an organisation that is not its customer
 (Service Agreement clause 6.10), we record the domain, the Partner's administrator who confirmed the check and the time. We use this to
-prevent and investigate misuse, and keep it for 90 days. We do not keep the results or the report. The domain can be personal data, for
+prevent and investigate misuse, and keep it for 90 days. An erasure request does not shorten these 90 days: we need the record to be able to
+establish and defend legal claims (Article 17(3)(e) GDPR). We do not keep the results or the report. The domain can be personal data, for
 example for a one-person business. Our basis is our legitimate interest in preventing misuse.
+
+**Partner reports by e-mail.** When you unsubscribe, we keep a scrambled form of your address, so that we do not mail you again. The record
+of who was mailed a report, with the address, is kept for as long as the organisation the report is about exists. Both remain after an
+erasure request: the first to honour your objection, the second as evidence of what was sent.
 
 ## 9. Partner applications
 
