@@ -1,6 +1,6 @@
 # SeQontrol Service Agreement
 
-Version 1.2, 21 December 2026
+Version 1.3, 21 December 2026
 
 This agreement covers the use of the SeQontrol service at https://app.seqontrol.com. The terms on https://seqontrol.com/terms cover the
 website only. The Data Processing Agreement (DPA) and the sub-processor list are part of this agreement.
@@ -139,8 +139,9 @@ policy, and one ordinary visit of its home page with the response headers, cooki
 testing: no port scan, no other pages, no unusual requests and no attempt to sign in or to get past any protection.
 
 Before each check the Partner confirms that it may check the domain. The Partner checks a domain only when it has a business reason to do so,
-no law or agreement forbids it, and the holder of the domain has not told it not to. A Partner can run at most 10 checks a day. JeffOps
-records the domain, the person who confirmed and the time, and keeps that record for 90 days. It does not keep the results or the report.
+no law or agreement forbids it, and the holder of the domain has not told it not to. A Partner can run at most 10 checks in any period of 24
+hours. JeffOps records the domain, the person who confirmed and the time, and keeps that record for 90 days. It does not keep the results or
+the report.
 
 The report shows only what could be seen from outside at that moment, and says what could not be checked. It is not an audit of the
 organisation; clause 3.2 applies. The Partner is responsible for how it uses the report and how it approaches the organisation, and
