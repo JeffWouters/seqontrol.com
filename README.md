@@ -13,7 +13,7 @@ python -m http.server 8080
 ## Layout
 
 ```
-index.html          Home: pitch, the three products, how it works, principle, partners, questions
+index.html          Home: pitch, the six products, how it works, principle, partners, questions
 platform.html       What the products share, what each needs from you, where the data is
 pricing.html        Every price (the service agreement's list prices), the calculator and the billing rules
 for-msps.html       Partners: how a partner manages customers' organisations, resell and direct (SA clause 6)
@@ -30,12 +30,14 @@ legal/
 404.html            Not-found page (noindex, carries the same chrome)
 products/
   index.html        Product overview + at-a-glance table with prices
-  webscan.html  mailtrust.html   the two products available today
+  webscan.html  mailtrust.html  securityportal.html  sharecare.html
+                    the four products available today (ShareCare: service agreement clause 3.1)
   apistate.html     coming soon (built, not released)
-  sharecare.html  securityportal.html  conditionalaccessportal.html  complianceportal.html
-  postureportal.html  dredd.html  coming.html
-                    Redirect stubs to products/index.html since 2026-12-02: the service agreement
-                    covers WebScan, MailTrust and APIState only (clause 1.3).
+  incarta.html      coming soon (built, not released); not in the service agreement, so no price
+                    and no trial, and its state note is worded separately in build_nav.py
+  conditionalaccessportal.html  complianceportal.html  postureportal.html  dredd.html  coming.html
+                    Redirect stubs to products/index.html since 2026-12-02: these products are not
+                    offered (clause 3.1).
 exposure-report.html  spoofing-report.html  surface-report.html
 vs-cipp.html  vs-grc-platforms.html  vs-m365-governance.html  vs-secure-score.html
                     Redirect stubs since 2026-12-02 (to products/, mailtrust.html and webscan.html).
@@ -466,8 +468,9 @@ What that involved, and why, so it does not get undone:
 
 ## Content rules baked into the copy
 
-- **The service agreement is the source of truth (since 2026-12-02).** The site offers exactly the products
-  in the SeQontrol Service Agreement, clause 1.3: WebScan, MailTrust and APIState. Prices, the trial, billing,
+- **The service agreement is the source of truth (since 2026-12-02).** The site offers the products
+  in the SeQontrol Service Agreement, clause 3.1 (WebScan, MailTrust, APIState, SecurityPortal and ShareCare), and shows
+  Incarta as coming soon by owner decision (2026-12-22), although it is not in the agreement. Prices, the trial, billing,
   partners, price changes and late payment follow clauses 6 and 8 to 11; there are no tiers and no discounts
   of any kind (clause 9.3), including for partners. Where an older bullet below names a product that is no
   longer offered, it records why a `verify.py` rule exists, not what the site sells.

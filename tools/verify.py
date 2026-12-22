@@ -386,7 +386,8 @@ CONTENT_RULES = [
 # text OUTSIDE those blocks for these pages (see check_content).
 PRICE_PAGES = {"pricing.html"}
 GENERATED_PRICE_PAGES = {"products/index.html", "products/webscan.html", "products/mailtrust.html",
-                         "products/apistate.html", "products/securityportal.html"}
+                         "products/apistate.html", "products/securityportal.html",
+                         "products/sharecare.html"}
 PRICE_BLOCK_RE = re.compile(r"<!--PRICE(?:-TIERS)?:[a-z]+-->.*?<!--/PRICE(?:-TIERS)?-->", re.S)
 
 # Which CONTENT_RULES state a FIGURE rather than a claim, and are therefore
@@ -441,7 +442,7 @@ SEO_EXEMPT = {"404.html"}
 # redirect, for the same reason as above: they were in the sitemap and are linked from outside.
 REDIRECT_STUBS = {
     "products/coming.html", "privacy.html",
-    "products/sharecare.html", "products/conditionalaccessportal.html",
+    "products/conditionalaccessportal.html",
     "products/complianceportal.html", "products/postureportal.html", "products/dredd.html",
     "exposure-report.html", "spoofing-report.html", "surface-report.html",
     "vs-cipp.html", "vs-grc-platforms.html", "vs-m365-governance.html", "vs-secure-score.html",

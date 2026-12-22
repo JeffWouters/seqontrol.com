@@ -112,6 +112,7 @@
   --t-mailtrust: #0E6E7E;
   --t-dredd:     #3E4863;
   --t-apistate:  #1D5FA8;
+  --t-incarta:   #7D2F6E;
   --t-soon:      #565C7C;
 
   --radius-sm: 8px;
@@ -155,6 +156,7 @@
   --focus:         #C3B8F5;
   --t-sharecare: #B9A8FF; --t-security: #8EC2FF; --t-condaccess: #E7A6D6; --t-webscan: #FF9CD2;
   --t-compliance:#D7A6FF; --t-posture: #A9B2FF;  --t-mailtrust: #7FD6E0;  --t-dredd: #C3C9DB; --t-apistate: #8EC2FF;
+  --t-incarta:   #E7A6D6;
   --t-soon:      #A9ADC8;
   color: var(--text);
 }
@@ -1404,6 +1406,7 @@ tbody tr:hover td { background: rgba(108, 79, 223, .03); }
 .tone-mailtrust { --tone: var(--t-mailtrust); }
 .tone-dredd { --tone: var(--t-dredd); }
 .tone-apistate { --tone: var(--t-apistate); }
+.tone-incarta { --tone: var(--t-incarta); }
 .tone-soon { --tone: var(--t-soon); }
 
 

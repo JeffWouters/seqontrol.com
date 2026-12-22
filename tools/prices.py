@@ -27,6 +27,7 @@ PRODUCT_PAGES = {
     "mailtrust": "mailtrust.html",
     "apistate":  "apistate.html",
     "securityportal": "securityportal.html",
+    "sharecare": "sharecare.html",
 }
 
 # The one-cell summary used in the products/index.html table and in the aside of each product page.
@@ -55,6 +56,13 @@ SUMMARY = {
         "unit": "per user / month",
         "rows": [("With ShareCare", "€1.50"), ("Standalone", "€3.50")],
         "note": "Excluding VAT. 30-day trial, without payment details.",
+    },
+    # ShareCare has no price of its own in the service agreement (clause 9.1). The only figure tied to it is
+    # the SecurityPortal user price with a ShareCare plan, so that is the one thing shown, and it says so.
+    "sharecare": {
+        "unit": "no price of its own in the service agreement",
+        "rows": [("SecurityPortal user, with a ShareCare plan", "€1.50")],
+        "note": "Per month, excluding VAT.",
     },
 }
 
