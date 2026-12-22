@@ -1,6 +1,6 @@
 # SeQontrol Service Agreement
 
-Version 1.3, 21 December 2026
+Version 1.4, 22 December 2026
 
 This agreement covers the use of the SeQontrol service at https://app.seqontrol.com. The terms on https://seqontrol.com/terms cover the
 website only. The Data Processing Agreement (DPA) and the sub-processor list are part of this agreement.
@@ -15,8 +15,8 @@ SeQontrol is created or approved.
 
 1.3 In this agreement:
 
-- **Service**: the SeQontrol platform and its products WebScan, MailTrust, APIState, SecurityPortal and ShareCare, with their screens, interfaces, notifications and
-  documentation.
+- **Service**: the SeQontrol platform and its products WebScan, MailTrust, APIState, SecurityPortal, ShareCare and Incarta, with their screens, interfaces,
+  notifications and documentation.
 - **Organisation**: the Customer's workspace in SeQontrol. Its data is kept apart from other organisations.
 - **Tenant admin**: a person the Customer has made an administrator of its Organisation.
 - **User**: a person who signs in to the Customer's Organisation, including a Tenant admin.
@@ -53,6 +53,11 @@ whichever comes first.
   nothing in those tenants.
 - **ShareCare** shows where the Customer's Microsoft 365 is shared with people outside the organisation, with everyone in it or with apps, scores
   the risk and records what it finds, read-only. It changes nothing in the Customer's tenant.
+- **Incarta** reads the Conditional Access configuration of the Customer's Microsoft 365 and Microsoft Entra ID tenants (policies, named locations and
+  authentication strengths), with the users, groups, roles, applications, devices and licence facts those policies refer to, read-only, and keeps each
+  reading as a snapshot that cannot be changed afterwards. It evaluates sign-in scenarios against a snapshot, shows which policies would apply, and
+  raises findings and notifications when a policy changes. Where a policy uses a feature Incarta does not support, it says "not known" and does not
+  guess. It changes nothing in the Customer's tenant.
 
 3.2 SeQontrol gives readiness and evidence, not an audit opinion. Its findings, scores and reports help the Customer. They are not a
 certification, a legal opinion or proof that the Customer's systems are secure or compliant. The Customer decides what to do with them.

@@ -1,6 +1,6 @@
 # SeQontrol privacy statement
 
-Version 1.3, 21 December 2026
+Version 1.4, 22 December 2026
 
 This statement explains which personal data JeffOps handles for its own purposes around SeQontrol, why, and for how long.
 
@@ -44,6 +44,15 @@ to find out what changed since the last scan; these records say who did somethin
 none of that personal data. This is data of the customer's organisation: the customer is the controller and JeffOps processes it under the Data
 Processing Agreement (clauses 1.6 and 7.11 to 7.14). If something of yours is shared with an organisation that uses ShareCare, contact that
 organisation.
+
+2.5 **Incarta.** Incarta shows an organisation how the Conditional Access of its Microsoft 365 and Microsoft Entra ID is configured, and what changed.
+It reads this from the organisation's own Microsoft 365 with an administrator's consent and changes nothing there. It keeps each reading as a
+snapshot. A snapshot holds the display name and user principal name of the users of the organisation's directory, and the directory identifiers of the
+members and owners of its groups; where the organisation has Entra ID P2, also the risk level of a user, by directory identifier only. Snapshots are
+kept for 30 days (where history is switched on, 90 days and then one a month for up to 13 months). If the organisation switches them on, Incarta also
+keeps daily sign-in counts, with no user, address or device, for 90 days, and who changed a Conditional Access policy, by identifier and not by name,
+like the snapshots. This is data of the customer's organisation: the customer is the controller and JeffOps processes it under the Data Processing
+Agreement (clauses 1.7 and 7.15 to 7.17). If something of yours appears in an organisation's Incarta, contact that organisation.
 
 ## 3. Visiting seqontrol.com
 

@@ -1,6 +1,6 @@
 # SeQontrol sub-processors
 
-Version 1.2, 21 December 2026
+Version 1.3, 22 December 2026
 
 JeffOps uses the sub-processors below to provide SeQontrol. This list is part of the Data Processing Agreement (DPA). JeffOps announces a new
 or replaced sub-processor at least 30 days in advance (DPA clause 8).
@@ -22,9 +22,9 @@ These parties are involved in using SeQontrol but do not process Customer Data f
 Microsoft Azure (sub-processor 1.1). It is not a separate party.
 
 2.2 **The Customer's own Microsoft Entra ID, Microsoft 365, Power BI and Power Platform.** Users sign in with accounts in the Customer's own
-directory. APIState and the directory connection read (and, for Restore, write), and SecurityPortal and ShareCare read, the Customer's own Microsoft
-365 tenant with its admin's consent; ShareCare also reads the Customer's Power BI and Power Apps where the Customer has set that up. Microsoft acts
-there for the Customer under the Customer's own agreement with Microsoft.
+directory. APIState and the directory connection read (and, for Restore, write), and SecurityPortal, ShareCare and Incarta read, the Customer's own
+Microsoft 365 tenant with its admin's consent; ShareCare also reads the Customer's Power BI and Power Apps where the Customer has set that up.
+Microsoft acts there for the Customer under the Customer's own agreement with Microsoft.
 
 2.3 **The Customer's own systems and receivers.** The APIs APIState connects to (such as TOPdesk), and the receivers the Customer sets up for
 notifications (such as Microsoft Teams workflows, webhooks or a SIEM), are chosen and controlled by the Customer.

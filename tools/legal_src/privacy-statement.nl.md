@@ -1,6 +1,6 @@
 # SeQontrol privacyverklaring
 
-Versie 1.3, 21 december 2026
+Versie 1.4, 22 december 2026
 
 Deze verklaring legt uit welke persoonsgegevens JeffOps rond SeQontrol voor eigen doeleinden verwerkt, waarom en hoe lang.
 
@@ -48,6 +48,16 @@ veranderd; die records zeggen wie iets deed, vanaf welk IP-adres en met welk bes
 gegevens van de organisatie van de klant: de klant is verwerkingsverantwoordelijke en JeffOps verwerkt ze volgens de Verwerkersovereenkomst
 (artikelen 1.6 en 7.11 tot en met 7.14). Is iets van jou gedeeld met een organisatie die ShareCare gebruikt, neem dan contact op met die
 organisatie.
+
+2.5 **Incarta.** Incarta laat een organisatie zien hoe de Conditional Access van haar Microsoft 365 en Microsoft Entra ID is ingesteld, en wat er is
+veranderd. Het leest dat met toestemming van een beheerder uit de eigen Microsoft 365 van de organisatie en wijzigt daar niets. Elke uitlezing bewaart
+het als momentopname. Een momentopname bevat de weergavenaam en de user principal name van de gebruikers in de directory van de organisatie, en de
+directory-identificaties van de leden en eigenaren van haar groepen; heeft de organisatie Entra ID P2, dan ook het risiconiveau van een gebruiker,
+alleen met directory-identificatie. Momentopnamen worden 30 dagen bewaard (waar historie is aangezet, 90 dagen en daarna één per maand tot 13
+maanden). Als de organisatie het aanzet, bewaart Incarta ook dagelijkse aanmeldtellingen, zonder gebruiker, adres of apparaat, 90 dagen, en wie een
+Conditional Access-beleidsregel wijzigde, met identificatie en niet met naam, zoals de momentopnamen. Dit zijn gegevens van de organisatie van de
+klant: de klant is verwerkingsverantwoordelijke en JeffOps verwerkt ze volgens de Verwerkersovereenkomst (artikelen 1.7 en 7.15 tot en met 7.17). Komt
+iets van jou voor in de Incarta van een organisatie, neem dan contact op met die organisatie.
 
 ## 3. Bezoek aan seqontrol.com
 

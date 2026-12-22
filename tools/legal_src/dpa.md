@@ -1,6 +1,6 @@
 # SeQontrol Data Processing Agreement
 
-Version 1.2, 21 December 2026
+Version 1.3, 22 December 2026
 
 This Data Processing Agreement (DPA) is part of the SeQontrol Service Agreement between JeffOps, a sole proprietorship (eenmanszaak) registered with
 the Dutch Chamber of Commerce (KvK) under number 99353946, Hermesburg 29, 3437 HG Nieuwegein, the Netherlands, and the Customer. Words
@@ -32,16 +32,23 @@ identifiers of the people who own or receive what is shared, keyed fingerprints 
 This content comes from the Customer's own systems and the Customer is its controller. JeffOps erases it with the scan that no longer finds it, with
 its source (clause 7.13), with ShareCare's connection (clause 7.12) or with the Organisation, not per person (clause 10.3).
 
+1.7 **Incarta content.** The Conditional Access settings that Incarta reads, and stores as snapshots (Annex 1, Incarta), hold the display name and
+user principal name of the users of the Customer's directory, the directory identifiers of the members and owners of groups, role assignments, and the
+applications, devices and licence facts those settings refer to. Where the tenant has Microsoft Entra ID P2, Incarta also holds the risk level of a
+user, by directory identifier only. Unlike SecurityPortal, which keeps at most 50 affected people per check, Incarta keeps this for all users of the
+Customer's directory. This content comes from the Customer's own systems and the Customer is its controller. JeffOps erases it when the snapshot
+reaches the end of its retention, with Incarta's connection (clause 7.16) or with the Organisation, not per person inside a snapshot (clause 10.3).
+
 ## 2. Subject matter, nature, purpose and duration
 
-2.1 **Subject matter:** providing the Service: WebScan, MailTrust, APIState, SecurityPortal, ShareCare and the platform around them (sign-in, roles,
-notifications, integrations with ticketing systems, partners, audit, billing, export and deletion).
+2.1 **Subject matter:** providing the Service: WebScan, MailTrust, APIState, SecurityPortal, ShareCare, Incarta and the platform around them
+(sign-in, roles, notifications, integrations with ticketing systems, partners, audit, billing, export and deletion).
 
-2.2 **Nature:** collecting, storing, comparing, analysing, displaying, sending as notifications, exporting and deleting data; for APIState
-also reading configuration from, and on the Customer's instruction writing configuration to, the Customer's systems; for SecurityPortal reading settings of the Customer's Microsoft 365 without changing them; for ShareCare reading how the Customer's Microsoft 365
-is shared (clause 7.11) without changing it, recording what it finds as identifiers and codes rather than names, and, where the Customer has approved
-it, reading the sharing and permission events in the Customer's audit log to find what changed since the last scan (clause 7.14); looking up the Organisation's logo from public sources (clause 7.10); sending findings to the ticketing systems and other receivers
-the Customer chooses (clause 8.6); and sending a Partner's reports about the Customer by e-mail (clause 14.5).
+2.2 **Nature:** collecting, storing, comparing, analysing, displaying, sending as notifications, exporting and deleting data; for APIState also reading configuration from, and on the Customer's instruction writing configuration to, the Customer's systems; for
+SecurityPortal reading settings of the Customer's Microsoft 365 without changing them; for ShareCare reading how the Customer's Microsoft 365 is shared (clause 7.11) without changing it, recording what it finds as identifiers and codes rather than names, and,
+where the Customer has approved it, reading the sharing and permission events in the Customer's audit log to find what changed since the last scan (clause 7.14); for Incarta reading the Conditional Access configuration of the Customer's Microsoft 365, and the
+directory objects it refers to, without changing it (clause 7.15), keeping it as snapshots, and evaluating sign-in scenarios against a snapshot; looking up the Organisation's logo from public sources (clause 7.10); sending findings to the ticketing systems and
+other receivers the Customer chooses (clause 8.6); and sending a Partner's reports about the Customer by e-mail (clause 14.5).
 
 2.3 **Purpose:** only to provide, secure and support the Service for the Customer, and as the law requires.
 
@@ -54,11 +61,10 @@ data (GDPR article 9) or criminal data into it.
 
 ## 4. Instructions
 
-4.1 JeffOps processes personal data only on the Customer's documented instructions. The Service Agreement, this DPA and the Customer's
-settings and actions in the Service (such as adding a website, confirming a Baseline, switching automatic restore on, starting a
-restore, connecting SecurityPortal or ShareCare, starting a ShareCare scan, switching a ShareCare source on or off, setting up a source or approving
-ShareCare's optional audit-log permissions, allowing a Partner to see names in ShareCare, connecting a ticketing system, or allowing a Partner's ticketing system to receive findings) are those
-instructions.
+4.1 JeffOps processes personal data only on the Customer's documented instructions. The Service Agreement, this DPA and the Customer's settings and actions in the Service (such as adding a
+website, confirming a Baseline, switching automatic restore on, starting a restore, connecting SecurityPortal, ShareCare or Incarta, starting a ShareCare scan, switching on Incarta's optional
+sign-in counts or directory audit events, switching a ShareCare source on or off, setting up a source or approving ShareCare's optional audit-log permissions, allowing a Partner to see names
+in ShareCare, connecting a ticketing system, or allowing a Partner's ticketing system to receive findings) are those instructions.
 
 4.2 JeffOps may process personal data otherwise only where EU or Dutch law requires it. It then tells the Customer first, unless that law
 forbids it.
@@ -153,6 +159,23 @@ the permission it already holds, it reads the entries of the Customer's Entra au
 and keeps only whether such a change happened. The Customer can withdraw the optional permissions at any time in Microsoft Entra ID; ShareCare then
 reads everything on every scan.
 
+7.15 **Incarta reads only.** Incarta reads the Conditional Access configuration of the Customer's Microsoft 365 with its own SeQontrol application,
+separate from the applications of APIState, SecurityPortal and ShareCare, and only after an admin of the Customer's Microsoft Entra ID has consented
+to it. It asks only for read permissions, listed in the Service, and never writes into the Customer's systems. With them it reads Conditional Access
+policies, named locations and authentication strengths, and the users, groups, roles, applications, devices and licence facts they refer to. It does
+not read the content of files, mail, chats or calendar events. It changes nothing in the Customer's tenant. It signs in with a SeQontrol certificate
+whose private key stays in a key vault; it holds no Credential of the Customer.
+
+7.16 **Ending Incarta's connection.** When a Tenant admin disconnects Incarta, or the consent is withdrawn in the Customer's Microsoft Entra ID,
+reading stops at once. Incarta's data of the Organisation is then kept for at most 30 days, so that the Customer can connect again without losing its
+history; after those 30 days it is deleted, unless Incarta was connected again in the meantime.
+
+7.17 **Incarta's optional data.** Incarta reads sign-in counts and directory audit events only where they are switched on. Of sign-ins it keeps daily
+counts per policy, application and result, and never a user, an address, a city or a device. Of directory audit events it keeps, for each addition,
+change or removal of a Conditional Access policy, the policy, the time, the activity and the identifier of the one who acted, and no name; the name is
+shown from the snapshot's directory copy while that exists. The user risk level is read only where the tenant has Microsoft Entra ID P2, and kept by
+directory identifier only.
+
 ## 8. Sub-processors
 
 8.1 The Customer gives general authorisation for JeffOps to use sub-processors. The current list is in the SeQontrol sub-processor list.
@@ -202,12 +225,14 @@ Customer any request it receives directly, without answering it itself.
 products. Records the Customer needs as evidence, such as audit entries and reasons given for accepting a change, keep the event but no
 longer name the person.
 
-10.3 **APIState, SecurityPortal and ShareCare content.** Personal data inside configuration content (clause 1.4) is erased with its Connection or
-Organisation, inside SecurityPortal scan content (clause 1.5) with its scan, SecurityPortal's connection or the Organisation, and inside ShareCare
-content (clause 1.6) with the scan that no longer finds it, its source, ShareCare's connection or the Organisation; not separately per person. To
-remove a person from it, the Customer changes the configuration or the sharing in its own system, after which the person's data leaves the history
-when it reaches the end of its retention, and leaves ShareCare's records when the next complete scan no longer finds it. To answer a person's
-request for access, a User can look up in ShareCare what is shared with an e-mail address.
+10.3 **APIState, SecurityPortal, ShareCare and Incarta content.** Personal data inside configuration content (clause 1.4) is erased with its
+Connection or Organisation, inside SecurityPortal scan content (clause 1.5) with its scan, SecurityPortal's connection or the Organisation, inside
+ShareCare content (clause 1.6) with the scan that no longer finds it, its source, ShareCare's connection or the Organisation, and inside Incarta
+content (clause 1.7) with its snapshot at the end of the snapshot's retention, Incarta's connection or the Organisation; not separately per
+person. To remove a person from it, the Customer changes the configuration, the sharing or the directory in its own system, after which the
+person's data leaves the history when it reaches the end of its retention, leaves ShareCare's records when the next complete scan no longer finds
+it, and leaves Incarta's snapshots as they reach the end of their retention. To answer a person's request for access, a User can look up in
+ShareCare what is shared with an e-mail address.
 
 10.4 **Other assistance.** JeffOps gives the Customer reasonable help with security, breach notifications, data protection impact
 assessments and prior consultation of a supervisory authority, as far as these concern the Service and taking into account the information
@@ -296,10 +321,10 @@ remove the address from their own list. The reports and their figures are part o
 
 ## Annex 1: Personal data, data subjects and retention
 
-**Data subjects:** the Customer's Users and administrators; people in the Customer's directory who are given a role in SeQontrol; people
-named in the Customer's system configurations, in the Microsoft 365 settings that SecurityPortal reads, or in the e-mail reports and notifications that the Service processes; people who own, receive or act on what is shared in the Customer's
-Microsoft 365 as ShareCare reads it (the Customer's staff, its guests, and outside people and organisations it shares with); administrators of the Customer's Partner who act in the Organisation or send it a request; the
-Customer's billing contact; recipients of a Partner's report, including people without an account.
+**Data subjects:** the Customer's Users and administrators; people in the Customer's directory who are given a role in SeQontrol; people named in the Customer's system configurations, in the Microsoft 365 settings that SecurityPortal reads,
+in the Conditional Access configuration that Incarta reads (the users and guests of the Customer's directory, and the members and owners of its groups), or in the e-mail reports and notifications that the Service processes; people who own,
+receive or act on what is shared in the Customer's Microsoft 365 as ShareCare reads it (the Customer's staff, its guests, and outside people and organisations it shares with); administrators of the Customer's Partner who act in the
+Organisation or send it a request; the Customer's billing contact; recipients of a Partner's report, including people without an account.
 
 | Area | Personal data | Kept |
 |---|---|---|
@@ -317,6 +342,7 @@ Customer's billing contact; recipients of a Partner's report, including people w
 | SecurityPortal | Settings of the Customer's Microsoft 365 and the results of each check; per check at most 50 affected users, guests, administrators, groups or applications by display name and directory identifier; owners of checks (by internal person key), due dates and notes; reasons and comments Users type when accepting a finding as a risk, and who requested, approved or revoked it; the scan schedule and who changed it | Scans: the latest 100 per Organisation and none older than 365 days (the latest scan always stays); findings, owners and accepted risks while SecurityPortal stays connected; everything deleted at once when a Tenant admin disconnects SecurityPortal, or 30 days after the consent is withdrawn in Microsoft Entra ID unless it is connected again (clause 7.8) |
 | ShareCare | Per share and recipient: the source; Microsoft's identifiers of the site, library and item, of the Power BI workspace and item, or of the Power Platform environment and app; how it is shared and the access level; expiry date; the identifier of the item's sensitivity label and whether it counts as sensitive; whether a guest is dormant; score, tier and detection codes; first and last seen; **the directory identifier of the owner** (of a OneDrive, mailbox or calendar) **and of a recipient in the directory, or a keyed fingerprint of an outside recipient's address**; the outside domain; the identifier of an app, a connector or another organisation's team; what a User decided (open, seen, not a risk), who and when, by internal person key. Per scan: who started it (internal person key), whether it was a full scan and why, counts and coverage. Per Organisation: who consented (internal person key), the schedule, the sources switched off, what Partners may see, whether the optional audit-log permissions are granted, statistics without identifiers; per library the times of its last reads; identifiers of directory groups; a hash of the domain list. No names, e-mail addresses, or file, site, workspace or app names, and no content of files, mail, chats or calendars, are stored | A share until the first complete scan that no longer finds it; scans and statistics 13 months; group identifiers 40 days after they were last seen; a source's data at once when it is switched off; everything at once when a Tenant admin disconnects ShareCare, or 30 days after the consent is withdrawn in Microsoft Entra ID unless it is connected again (clause 7.12); deleted with the Organisation |
 | ShareCare, read but not stored | Names, e-mail addresses and user principal names of people; names, paths and links of files, folders, sites, teams, channels, workspaces, apps and labels; forwarding and calendar addresses; as Microsoft returns them during a scan or for a page. The address a User types to look someone up, sent to Microsoft to find the person. With the optional permissions (clause 7.14): audit records of sharing and permission events (who acted, IP address, file name and address) and Entra audit entries of a user's type changing | Not stored, logged or sent elsewhere: names on screen at most 5 minutes in memory; a scan's directory read at most 1 hour after its last use; audit records reduced as they are received |
+| Incarta | Conditional Access policies (name, state, conditions and controls), named locations and authentication strengths. Of the directory objects they refer to: **of every user of the Customer's directory** the object identifier, display name, user principal name, user type, whether the account is enabled and, for guests, the external user state; of groups the name, type, whether it can be given a role, and the object identifiers of members and owners; role assignments (role, directory identifier of the person or object, active or eligible, scope); applications (service principals); devices, without display name; licence facts as yes or no (Entra ID P1, Entra ID P2, Intune, Workload ID Premium). Where the tenant has Entra ID P2: **the risk level that Microsoft assigns to a user's account** (its assessment of whether the account may be compromised), with risk state and time of last update, by object identifier only, without name. Where the Customer switches it on: daily counts of sign-in results per policy, application and result, with no user, address, city or device; and, for each addition, change or removal of a Conditional Access policy, who changed it: the policy, the time, the activity and the actor's identifier, without name. What a User decided on findings and scenarios, and who (by internal person key). No content of files, mail, chats or calendars is read | Snapshots 30 days; where the Customer has switched on history, 90 days, then the earliest snapshot of each calendar month for up to 13 months (when history is switched off, older snapshots are deleted after 30 days); who changed a policy, like snapshots; sign-in counts 90 days; at most 30 days after Incarta is disconnected or the consent is withdrawn in Microsoft Entra ID, unless it is connected again (clause 7.16); deleted with the Organisation |
 | Partners | The Partner's name and the access the Customer approved; partner requests (proposed way of paying, the Partner's message, dates); each entry into the Organisation and each change made in it by a Partner's administrator | Relationship and requests while the relationship lasts, and then for 2 years after the request or relationship ends (ended, declined or expired), after which they are deleted; an unanswered request ends after 30 days; the record of entries and changes for the daily summary 30 days (the changes themselves stay in the audit log) |
 | Partner reports | The recipients' e-mail addresses; the result of each send; the partner's note and reply address, which can name a person; the partner's company name and logo; numbers and titles of findings and tallies of the partner's actions, without names | Settings and recipients while the partnership lasts; a report, its note and its send results until the next report is ready; figures and tallies 13 months; all of these removed when the partnership ends. Unsubscribes (a hash of the address) while the Organisation exists; the address in the disclosure log while the Organisation exists. Branding while the partner's organisation exists |
 | Ticketing | Per finding sent: product, title, what it is about, severity, state, dates, link and the text sent (which can include a reason a User typed); the ticket's number in the ticketing system; the system's address and the login name of its account (the password is only in a key vault) | Texts sent 30 days after sending; the link between a finding and its ticket while the connection exists, and 30 days after the connection is removed or the Partner's access ends; deleted with the Organisation. Tickets stay in the ticketing system of whoever connected it |
@@ -335,6 +361,7 @@ Customer's billing contact; recipients of a Partner's report, including people w
    for it and never reads its private key. Passwords of connected ticketing systems are kept only in a key vault.
    ShareCare's access to Microsoft 365 uses its own certificate, whose private key cannot be exported from its key vault; only
    ShareCare's internal worker can have the vault sign with it.
+   Incarta's access to Microsoft 365 uses its own certificate, whose private key cannot be exported from its key vault.
 4. **Tenant isolation.** Each Organisation's data is separated by row-level security in the database on every table that holds it, in
    addition to checks in the application.
 5. **Access control.** Users sign in through Microsoft Entra ID with the Customer's own accounts. Role-based access within the
@@ -345,12 +372,14 @@ Customer's billing contact; recipients of a Partner's report, including people w
    application with read permissions only; a write permission found granted to it is reported and never used.
    ShareCare has its own application with read permissions only; the part that reads the Customer's systems is an internal service
    with no public address, and the public part never signs for Microsoft.
+   Incarta has its own application with read permissions only.
 7. **Network.** Databases, key vaults, storage and cache are reachable only through private endpoints. APIState calls the Customer's
    systems from one fixed outbound IP address and refuses private and internal addresses. Ticketing connections go only to TOPdesk's cloud
    addresses (topdesk.net) over HTTPS. The logo search connects only to public internet addresses over HTTPS, follows at most three
    redirects and limits time and size.
    ShareCare connects only to Microsoft's own interfaces (Microsoft Graph and, for Power BI and Power Apps, their administration
    interfaces) over HTTPS, follows no redirects and refuses any path that is not on its fixed list.
+   Incarta connects only to Microsoft's own interfaces (Microsoft Graph) over HTTPS.
 8. **Audit.** Actions in an Organisation are recorded in an append-only audit log, whose integrity is checked against anchors kept in
    storage that does not allow them to be changed or deleted. Access to key vaults and database permission changes are logged.
 9. **Support access.** JeffOps staff access an Organisation only with a Tenant admin's grant, read-only unless the grant allows more, and
