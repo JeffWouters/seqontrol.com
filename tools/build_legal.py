@@ -525,8 +525,7 @@ PAGES = {
 
       <h2>How the platform is built</h2>
       <ul>
-        <li><strong>Data in the EU.</strong> Your data is stored in Microsoft Azure, in the Sweden Central
-          region. Backups stay in the same region.</li>
+        <li><strong>Data in the EU.</strong> Your data is stored in Microsoft Azure, in the EU. Backups stay in the EU.</li>
         <li><strong>Encrypted in transit and at rest.</strong> All connections use TLS. Databases and storage
           are encrypted at rest.</li>
         <li><strong>Organisations kept apart.</strong> Each organisation&rsquo;s data is separated by row-level
