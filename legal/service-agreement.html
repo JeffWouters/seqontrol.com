@@ -72,7 +72,7 @@
       <p class="breadcrumb"><a href="index.html">Legal</a></p>
       <span class="eyebrow">Legal</span>
       <h1>SeQontrol Service Agreement</h1>
-      <p class="lede">Version 1.3, 21 December 2026</p>
+      <p class="lede">Version 1.4, 22 December 2026</p>
       <p class="mb0"><a href="nl/service-agreement.html" hreflang="nl" lang="nl">Nederlandse versie</a></p>
     </div>
   </section>
@@ -85,7 +85,7 @@
       <p id="clause-1-2">1.2 <strong>Customer</strong> is the business or organisation that uses SeQontrol for its own organisation, and on whose behalf an organisation in SeQontrol is created or approved.</p>
       <p id="clause-1-3">1.3 In this agreement:</p>
       <ul>
-        <li><strong>Service</strong>: the SeQontrol platform and its products WebScan, MailTrust, APIState, SecurityPortal and ShareCare, with their screens, interfaces, notifications and documentation.</li>
+        <li><strong>Service</strong>: the SeQontrol platform and its products WebScan, MailTrust, APIState, SecurityPortal, ShareCare and Incarta, with their screens, interfaces, notifications and documentation.</li>
         <li><strong>Organisation</strong>: the Customer's workspace in SeQontrol. Its data is kept apart from other organisations.</li>
         <li><strong>Tenant admin</strong>: a person the Customer has made an administrator of its Organisation.</li>
         <li><strong>User</strong>: a person who signs in to the Customer's Organisation, including a Tenant admin.</li>
@@ -109,6 +109,7 @@
         <li><strong>APIState</strong> reads the configuration of the Customer's systems through their APIs, compares it with a Baseline, alerts on changes and, where the Customer chooses, restores the Baseline (clause 7).</li>
         <li><strong>SecurityPortal</strong> scans the Customer's Microsoft 365 and Microsoft Entra ID tenants, read-only, and records the results. It changes nothing in those tenants.</li>
         <li><strong>ShareCare</strong> shows where the Customer's Microsoft 365 is shared with people outside the organisation, with everyone in it or with apps, scores the risk and records what it finds, read-only. It changes nothing in the Customer's tenant.</li>
+        <li><strong>Incarta</strong> reads the Conditional Access configuration of the Customer's Microsoft 365 and Microsoft Entra ID tenants (policies, named locations and authentication strengths), with the users, groups, roles, applications, devices and licence facts those policies refer to, read-only, and keeps each reading as a snapshot that cannot be changed afterwards. It evaluates sign-in scenarios against a snapshot, shows which policies would apply, and raises findings and notifications when a policy changes. Where a policy uses a feature Incarta does not support, it says "not known" and does not guess. It changes nothing in the Customer's tenant.</li>
       </ul>
       <p id="clause-3-2">3.2 SeQontrol gives readiness and evidence, not an audit opinion. Its findings, scores and reports help the Customer. They are not a certification, a legal opinion or proof that the Customer's systems are secure or compliant. The Customer decides what to do with them.</p>
       <p id="clause-3-3">3.3 SeQontrol checks only what it is set up to check, at the intervals it shows. It can miss a change or a weakness, for example when a system does not report a setting, an API is unreachable or a check has not yet run.</p>

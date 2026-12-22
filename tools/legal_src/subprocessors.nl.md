@@ -1,6 +1,6 @@
 # SeQontrol subverwerkers
 
-Versie 1.2, 21 december 2026
+Versie 1.3, 22 december 2026
 
 JeffOps schakelt de onderstaande subverwerkers in om SeQontrol te leveren. Deze lijst maakt deel uit van de Verwerkersovereenkomst. JeffOps
 meldt een nieuwe of vervangende subverwerker ten minste 30 dagen vooraf (artikel 8 van de Verwerkersovereenkomst).
@@ -22,9 +22,9 @@ Deze partijen zijn betrokken bij het gebruik van SeQontrol, maar verwerken geen 
 die zelf, op Microsoft Azure (subverwerker 1.1). Het is geen aparte partij.
 
 2.2 **De eigen Microsoft Entra ID, Microsoft 365, Power BI en Power Platform van de Klant.** Gebruikers loggen in met accounts in de eigen directory
-van de Klant. APIState en de directorykoppeling lezen (en bij Herstel schrijven in), en SecurityPortal en ShareCare lezen, de eigen Microsoft
-365-tenant van de Klant met toestemming van diens beheerder; ShareCare leest ook Power BI en Power Apps van de Klant waar de Klant dat heeft
-ingesteld. Microsoft handelt daar voor de Klant, onder de eigen overeenkomst van de Klant met Microsoft.
+van de Klant. APIState en de directorykoppeling lezen (en bij Herstel schrijven in), en SecurityPortal, ShareCare en Incarta lezen, de eigen
+Microsoft 365-tenant van de Klant met toestemming van diens beheerder; ShareCare leest ook Power BI en Power Apps van de Klant waar de Klant dat
+heeft ingesteld. Microsoft handelt daar voor de Klant, onder de eigen overeenkomst van de Klant met Microsoft.
 
 2.3 **De eigen systemen en ontvangers van de Klant.** De API's waarmee APIState koppelt (zoals TOPdesk) en de ontvangers die de Klant voor
 meldingen instelt (zoals Microsoft Teams-werkstromen, webhooks of een SIEM), worden door de Klant gekozen en beheerd.

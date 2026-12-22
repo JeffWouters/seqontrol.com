@@ -1,6 +1,6 @@
 # SeQontrol Dienstverleningsovereenkomst
 
-Versie 1.3, 21 december 2026
+Versie 1.4, 22 december 2026
 
 Deze overeenkomst regelt het gebruik van de dienst SeQontrol op https://app.seqontrol.com. De voorwaarden op https://seqontrol.com/terms
 gelden alleen voor de website. De Verwerkersovereenkomst en de lijst van subverwerkers maken deel uit van deze overeenkomst.
@@ -15,8 +15,8 @@ wordt aangemaakt of goedgekeurd.
 
 1.3 In deze overeenkomst betekent:
 
-- **Dienst**: het SeQontrol-platform met de producten WebScan, MailTrust, APIState, SecurityPortal en ShareCare, met de schermen, koppelvlakken, meldingen en
-  documentatie.
+- **Dienst**: het SeQontrol-platform met de producten WebScan, MailTrust, APIState, SecurityPortal, ShareCare en Incarta, met de schermen, koppelvlakken,
+  meldingen en documentatie.
 - **Organisatie**: de werkomgeving van de Klant in SeQontrol. De gegevens ervan zijn gescheiden van die van andere organisaties.
 - **Tenantbeheerder**: een persoon die de Klant beheerder van zijn Organisatie heeft gemaakt.
 - **Gebruiker**: een persoon die inlogt in de Organisatie van de Klant, ook een Tenantbeheerder.
@@ -55,6 +55,12 @@ of voor het eerst betaalt, wat het eerst gebeurt.
   wijzigt niets in die tenants.
 - **ShareCare** laat zien waar de Microsoft 365 van de Klant is gedeeld met mensen buiten de organisatie, met iedereen erin of met apps,
   beoordeelt het risico en legt vast wat het vindt, alleen-lezen. Het wijzigt niets in de tenant van de Klant.
+- **Incarta** leest de Conditional Access-configuratie van de Microsoft 365- en Microsoft Entra ID-tenants van de Klant (beleidsregels, benoemde
+  locaties en authenticatiesterktes), met de gebruikers, groepen, rollen, applicaties, apparaten en licentiegegevens waarnaar die beleidsregels
+  verwijzen, alleen-lezen, en bewaart elke uitlezing als een momentopname die daarna niet meer kan worden gewijzigd. Het beoordeelt aanmeldscenario's
+  aan de hand van een momentopname, laat zien welke beleidsregels zouden gelden, en maakt bevindingen en meldingen als een beleidsregel wijzigt.
+  Gebruikt een beleidsregel een functie die Incarta niet ondersteunt, dan zegt het 'niet bekend' en raadt het niet. Het wijzigt niets in de tenant van
+  de Klant.
 
 3.2 SeQontrol geeft inzicht in gereedheid en bewijs, geen auditoordeel. De bevindingen, scores en rapporten helpen de Klant. Ze zijn geen
 certificering, geen juridisch advies en geen bewijs dat de systemen van de Klant veilig zijn of aan regels voldoen. De Klant beslist wat hij

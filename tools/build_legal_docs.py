@@ -275,18 +275,18 @@ def page(rel: str, lang: str, crumb: tuple[str, str] | None, eyebrow: str, h1: s
     )
 
 
-# SHA-256 of each approved source (UTF-8, LF line endings): service agreement and privacy statement version 1.3, DPA and
-# sub-processor list version 1.2, all of 21 December 2026. A changed file fails the build:
+# SHA-256 of each approved source (UTF-8, LF line endings): service agreement version 1.4, DPA version 1.3, privacy statement version 1.4 and
+# sub-processor list version 1.3, all of 22 December 2026. A changed file fails the build:
 # a new version is approved first, then copied here and its hash updated in the same commit.
 APPROVED_SHA256 = {
-    "dpa.md": "c80127cbe5b30fafc657a9cdb9822f371c90119b40eb42ea0013e60005539b0b",
-    "dpa.nl.md": "a3413334dc554f71423bfe53387a0fe1889e063138186b55ffa65c086e261da7",
-    "privacy-statement.md": "ca8a738a46231a61ee09063a94944bf304a22114cec8597e37f8ac7163599e40",
-    "privacy-statement.nl.md": "04a2e1027e3b2380e13c1efb1fe8b87e87ec91f16ddcf176baa669e4904dbd5d",
-    "service-agreement.md": "14a8ed64383269dc0232124a451b41763a9b06c4b64e0aad5535af0b6eda7a0f",
-    "service-agreement.nl.md": "7fd1ba29b41a15bd43ad9145716b170db6665b83371003488dfdb9ed4633f38b",
-    "subprocessors.md": "c8aca5a00d83ca22038f109b0c2596110a5f553b4ff7cb8cfb4b9d38204a9ae1",
-    "subprocessors.nl.md": "3dacae4eb2e0f42f37cccfc03b7d289112a901df46c31c0d32082521a7af810f",
+    "dpa.md": "bb896d29a94f718ee19d1ab8840173677a498af5d130768603075f84aa9f2b1f",
+    "dpa.nl.md": "44613b77fff4cfb58533f9bac40fd7220ad2481a99b3ebdb4a3c4ca7970071c0",
+    "privacy-statement.md": "e7a723130c1ff233860f0ad095efb899239e4bb0b7acb6f366b1348ff529aad2",
+    "privacy-statement.nl.md": "f6e4258ffac382b365f911fe6ac91baee86e4a41a18b44394a9118dd5c50b376",
+    "service-agreement.md": "7e58fe1b4f517e78a4d9967e89a1752e09faa47d157a531ade284d81cd1dc90f",
+    "service-agreement.nl.md": "24a2d370b2526fa7822e796101d9e2c4163772554354203a89d5dfdd1d3e2ae2",
+    "subprocessors.md": "40f4ddfe46d12090b73493b0c0603a693d60a744d6a392424a4ae1cd43250d0b",
+    "subprocessors.nl.md": "3bd5fb4f12b66cb2b6ac8af151672562aed86c689ae9c2d3a8df5587666837c9",
 }
 
 

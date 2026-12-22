@@ -1,6 +1,6 @@
 # SeQontrol Verwerkersovereenkomst
 
-Versie 1.2, 21 december 2026
+Versie 1.3, 22 december 2026
 
 Deze Verwerkersovereenkomst maakt deel uit van de SeQontrol Dienstverleningsovereenkomst tussen JeffOps, een eenmanszaak ingeschreven bij de
 Kamer van Koophandel onder nummer 99353946, Hermesburg 29, 3437 HG Nieuwegein, Nederland, en de Klant. Begrippen die daar zijn
@@ -35,18 +35,28 @@ e-mailadressen van ontvangers buiten de organisatie, en domeinnamen buiten de or
 Klant is er verwerkingsverantwoordelijke voor. JeffOps wist haar met de scan die haar niet meer vindt, met haar bron (artikel 7.13), met de
 koppeling van ShareCare (artikel 7.12) of met de Organisatie, niet per persoon (artikel 10.3).
 
+1.7 **Inhoud in Incarta.** De Conditional Access-instellingen die Incarta uitleest en bewaart als momentopnamen (Bijlage 1, Incarta), bevatten de
+weergavenaam en de user principal name van de gebruikers in de directory van de Klant, de directory-identificaties van de leden en eigenaren van
+groepen, roltoewijzingen, en de applicaties, apparaten en licentiegegevens waarnaar die instellingen verwijzen. Heeft de tenant Microsoft Entra ID P2,
+dan bevat Incarta ook het risiconiveau van een gebruiker, alleen met directory-identificatie. In tegenstelling tot SecurityPortal, dat per controle
+hoogstens 50 betrokken personen bewaart, bewaart Incarta dit voor alle gebruikers in de directory van de Klant. Deze inhoud komt uit de eigen systemen
+van de Klant en de Klant is er verwerkingsverantwoordelijke voor. JeffOps wist haar als de momentopname het einde van haar bewaartermijn bereikt, met
+de koppeling van Incarta (artikel 7.16) of met de Organisatie, niet per persoon binnen een momentopname (artikel 10.3).
+
 ## 2. Onderwerp, aard, doel en duur
 
-2.1 **Onderwerp:** het leveren van de Dienst: WebScan, MailTrust, APIState, SecurityPortal, ShareCare en het platform eromheen (inloggen, rollen,
-meldingen, koppelingen met ticketsystemen, partners, audit, facturering, export en verwijdering).
+2.1 **Onderwerp:** het leveren van de Dienst: WebScan, MailTrust, APIState, SecurityPortal, ShareCare, Incarta en het platform eromheen
+(inloggen, rollen, meldingen, koppelingen met ticketsystemen, partners, audit, facturering, export en verwijdering).
 
-2.2 **Aard:** verzamelen, opslaan, vergelijken, analyseren, tonen, als melding versturen, exporteren en verwijderen van gegevens; bij
-APIState ook het uitlezen van configuratie uit, en op instructie van de Klant het schrijven van configuratie in, de systemen van de Klant;
-bij SecurityPortal het uitlezen van instellingen van de Microsoft 365 van de Klant zonder ze te wijzigen; bij ShareCare het uitlezen van hoe de
-Microsoft 365 van de Klant is gedeeld (artikel 7.11), zonder die te wijzigen, het vastleggen van wat het vindt als identificaties en codes in plaats
-van namen, en, als de Klant dat heeft goedgekeurd, het lezen van de gebeurtenissen over delen en rechten in het auditlogboek van de Klant om te zien
-wat sinds de vorige scan is veranderd (artikel 7.14); het opzoeken van het logo van de Organisatie in openbare bronnen (artikel 7.10); het versturen van bevindingen
-naar de ticketsystemen en andere ontvangers die de Klant kiest (artikel 8.6); en het per e-mail versturen van rapporten van een Partner over de Klant (artikel 14.5).
+2.2 **Aard:** verzamelen, opslaan, vergelijken, analyseren, tonen, als melding versturen, exporteren en verwijderen van gegevens; bij APIState ook het uitlezen van
+configuratie uit, en op instructie van de Klant het schrijven van configuratie in, de systemen van de Klant; bij SecurityPortal het uitlezen van instellingen van de
+Microsoft 365 van de Klant zonder ze te wijzigen; bij ShareCare het uitlezen van hoe de Microsoft 365 van de Klant is gedeeld (artikel 7.11), zonder die te
+wijzigen, het vastleggen van wat het vindt als identificaties en codes in plaats van namen, en, als de Klant dat heeft goedgekeurd, het lezen van de gebeurtenissen
+over delen en rechten in het auditlogboek van de Klant om te zien wat sinds de vorige scan is veranderd (artikel 7.14); bij Incarta het uitlezen van de Conditional
+Access-configuratie van de Microsoft 365 van de Klant, en van de directory-objecten waarnaar die verwijst, zonder die te wijzigen (artikel 7.15), het bewaren ervan
+als momentopnamen en het beoordelen van aanmeldscenario's aan de hand van een momentopname; het opzoeken van het logo van de Organisatie in openbare bronnen
+(artikel 7.10); het versturen van bevindingen naar de ticketsystemen en andere ontvangers die de Klant kiest (artikel 8.6); en het per e-mail versturen van
+rapporten van een Partner over de Klant (artikel 14.5).
 
 2.3 **Doel:** alleen het leveren, beveiligen en ondersteunen van de Dienst voor de Klant, en voor zover de wet dat vereist.
 
@@ -59,11 +69,11 @@ naar de ticketsystemen en andere ontvangers die de Klant kiest (artikel 8.6); en
 
 ## 4. Instructies
 
-4.1 JeffOps verwerkt persoonsgegevens alleen op gedocumenteerde instructie van de Klant. De Dienstverleningsovereenkomst, deze
-Verwerkersovereenkomst en de instellingen en handelingen van de Klant in de Dienst (zoals een website toevoegen, een Baseline bevestigen,
-automatisch herstel aanzetten, een herstel starten, SecurityPortal of ShareCare koppelen, een scan van ShareCare starten, een bron van ShareCare aan- of uitzetten, een bron instellen of de
-optionele rechten van ShareCare voor het auditlogboek goedkeuren, een Partner namen laten zien in ShareCare, een ticketsysteem koppelen, of het ticketsysteem van een
-Partner bevindingen laten ontvangen) zijn die instructies.
+4.1 JeffOps verwerkt persoonsgegevens alleen op gedocumenteerde instructie van de Klant. De Dienstverleningsovereenkomst, deze Verwerkersovereenkomst en de instellingen en handelingen van
+de Klant in de Dienst (zoals een website toevoegen, een Baseline bevestigen, automatisch herstel aanzetten, een herstel starten, SecurityPortal, ShareCare of Incarta koppelen, een scan van
+ShareCare starten, de optionele aanmeldtellingen of directory-auditgebeurtenissen van Incarta aanzetten, een bron van ShareCare aan- of uitzetten, een bron instellen of de optionele
+rechten van ShareCare voor het auditlogboek goedkeuren, een Partner namen laten zien in ShareCare, een ticketsysteem koppelen, of het ticketsysteem van een Partner bevindingen laten
+ontvangen) zijn die instructies.
 
 4.2 JeffOps mag persoonsgegevens alleen anders verwerken als het recht van de EU of Nederland dat verplicht. JeffOps meldt dat dan eerst aan
 de Klant, tenzij dat recht dat verbiedt.
@@ -163,6 +173,25 @@ het de regels in het auditlogboek van Microsoft Entra van de Klant die vastlegge
 bewaart het alleen of zo'n wijziging plaatsvond. De Klant kan de optionele rechten altijd intrekken in Microsoft Entra ID; ShareCare leest dan bij
 elke scan alles.
 
+7.15 **Incarta leest alleen.** Incarta leest de Conditional Access-configuratie van de Microsoft 365 van de Klant met een eigen applicatie van
+SeQontrol, los van de applicaties van APIState, SecurityPortal en ShareCare, en alleen nadat een beheerder van de Microsoft Entra ID van de Klant daar
+toestemming voor heeft gegeven. Het vraagt alleen leesrechten, die in de Dienst worden vermeld, en schrijft nooit in de systemen van de Klant. Daarmee
+leest het Conditional Access-beleidsregels, benoemde locaties en authenticatiesterktes, en de gebruikers, groepen, rollen, applicaties, apparaten en
+licentiegegevens waarnaar die verwijzen. Het leest geen inhoud van bestanden, e-mail, chats of agenda-afspraken. Het wijzigt niets in de tenant van de
+Klant. Het meldt zich aan met een certificaat van SeQontrol waarvan de privésleutel in een sleutelkluis blijft; het bewaart geen Toegangsgegeven van
+de Klant.
+
+7.16 **Einde van de koppeling van Incarta.** Als een Tenantbeheerder Incarta ontkoppelt, of de toestemming wordt ingetrokken in de Microsoft Entra ID
+van de Klant, stopt het lezen direct. De gegevens van Incarta van de Organisatie worden daarna hoogstens 30 dagen bewaard, zodat de Klant opnieuw kan
+koppelen zonder zijn historie te verliezen; na die 30 dagen worden ze verwijderd, tenzij Incarta in de tussentijd opnieuw is gekoppeld.
+
+7.17 **Optionele gegevens van Incarta.** Incarta leest aanmeldtellingen en directory-auditgebeurtenissen alleen als ze zijn aangezet. Van aanmeldingen
+bewaart het dagelijkse tellingen per beleidsregel, applicatie en resultaat, en nooit een gebruiker, adres, plaats of apparaat. Van
+directory-auditgebeurtenissen bewaart het, bij elke toevoeging, wijziging of verwijdering van een Conditional Access-beleidsregel, de beleidsregel,
+het tijdstip, de handeling en de identificatie van wie handelde, en geen naam; de naam wordt getoond uit de directorykopie van de momentopname zolang
+die bestaat. Het risiconiveau van een gebruiker wordt alleen gelezen als de tenant Microsoft Entra ID P2 heeft, en alleen met directory-identificatie
+bewaard.
+
 ## 8. Subverwerkers
 
 8.1 De Klant geeft JeffOps algemene toestemming om subverwerkers in te schakelen. De actuele lijst staat in de SeQontrol-lijst van
@@ -214,12 +243,14 @@ verzoek bij andere verzoeken, en stuurt een verzoek dat zij rechtstreeks ontvang
 handelingen in de producten. Gegevens die de Klant als bewijs nodig heeft, zoals auditregels en opgegeven redenen voor het accepteren van
 een wijziging, houden de gebeurtenis maar noemen de persoon niet meer.
 
-10.3 **Inhoud in APIState, SecurityPortal en ShareCare.** Persoonsgegevens in configuratie-inhoud (artikel 1.4) worden gewist met de Koppeling of
-Organisatie, in scaninhoud van SecurityPortal (artikel 1.5) met de scan, de koppeling van SecurityPortal of de Organisatie, en in inhoud van
-ShareCare (artikel 1.6) met de scan die ze niet meer vindt, de bron, de koppeling van ShareCare of de Organisatie; niet apart per persoon. Om een
-persoon eruit te verwijderen, past de Klant de configuratie of het delen in zijn eigen systeem aan; daarna verdwijnen de gegevens van die persoon
-uit de historie als hun bewaartermijn eindigt, en uit de gegevens van ShareCare zodra de volgende volledige scan ze niet meer vindt. Om een
-verzoek om inzage te beantwoorden, kan een Gebruiker in ShareCare opzoeken wat met een e-mailadres is gedeeld.
+10.3 **Inhoud in APIState, SecurityPortal, ShareCare en Incarta.** Persoonsgegevens in configuratie-inhoud (artikel 1.4) worden gewist met de
+Koppeling of Organisatie, in scaninhoud van SecurityPortal (artikel 1.5) met de scan, de koppeling van SecurityPortal of de Organisatie, in
+inhoud van ShareCare (artikel 1.6) met de scan die ze niet meer vindt, de bron, de koppeling van ShareCare of de Organisatie, en in inhoud van
+Incarta (artikel 1.7) met de momentopname aan het einde van haar bewaartermijn, de koppeling van Incarta of de Organisatie; niet apart per
+persoon. Om een persoon eruit te verwijderen, past de Klant de configuratie, het delen of de directory in zijn eigen systeem aan; daarna
+verdwijnen de gegevens van die persoon uit de historie als hun bewaartermijn eindigt, uit de gegevens van ShareCare zodra de volgende volledige
+scan ze niet meer vindt, en uit de momentopnamen van Incarta naarmate die het einde van hun bewaartermijn bereiken. Om een verzoek om inzage te
+beantwoorden, kan een Gebruiker in ShareCare opzoeken wat met een e-mailadres is gedeeld.
 
 10.4 **Overige bijstand.** JeffOps geeft de Klant redelijke hulp bij beveiliging, meldingen van datalekken, gegevensbeschermingseffectbeoordelingen
 en voorafgaande raadpleging van een toezichthouder, voor zover die de Dienst betreffen en rekening houdend met de informatie waarover
@@ -316,11 +347,10 @@ Dienstverleningsovereenkomst, voor zover de AVG dat toestaat.
 
 ## Bijlage 1: Persoonsgegevens, betrokkenen en bewaartermijnen
 
-**Betrokkenen:** Gebruikers en beheerders van de Klant; personen in de directory van de Klant die een rol in SeQontrol krijgen; personen
-die voorkomen in configuraties van systemen van de Klant, in de Microsoft 365-instellingen die SecurityPortal uitleest, of in de e-mailrapporten en meldingen die de Dienst verwerkt; personen die eigenaar zijn van, ontvangen of handelen met wat in de Microsoft
-365 van de Klant is gedeeld, zoals ShareCare dat leest (medewerkers van de Klant, zijn gasten, en personen en organisaties buiten de Klant met wie
-hij deelt); beheerders van de Partner van de Klant die in de Organisatie handelen of haar een
-verzoek sturen; de factuurcontactpersoon van de Klant; ontvangers van een rapport van een Partner, ook mensen zonder account.
+**Betrokkenen:** Gebruikers en beheerders van de Klant; personen in de directory van de Klant die een rol in SeQontrol krijgen; personen die voorkomen in configuraties van systemen van de Klant, in de Microsoft 365-instellingen die SecurityPortal uitleest, in
+de Conditional Access-configuratie die Incarta uitleest (de gebruikers en gasten in de directory van de Klant, en de leden en eigenaren van haar groepen), of in de e-mailrapporten en meldingen die de Dienst verwerkt; personen die eigenaar zijn van, ontvangen
+of handelen met wat in de Microsoft 365 van de Klant is gedeeld, zoals ShareCare dat leest (medewerkers van de Klant, zijn gasten, en personen en organisaties buiten de Klant met wie hij deelt); beheerders van de Partner van de Klant die in de Organisatie
+handelen of haar een verzoek sturen; de factuurcontactpersoon van de Klant; ontvangers van een rapport van een Partner, ook mensen zonder account.
 
 | Onderdeel | Persoonsgegevens | Bewaard |
 |---|---|---|
@@ -338,6 +368,7 @@ verzoek sturen; de factuurcontactpersoon van de Klant; ontvangers van een rappor
 | SecurityPortal | Instellingen van de Microsoft 365 van de Klant en de resultaten van elke controle; per controle ten hoogste 50 betrokken gebruikers, gasten, beheerders, groepen of applicaties met weergavenaam en directory-identificatie; eigenaren van controles (via een interne persoonssleutel), streefdata en notities; redenen en opmerkingen die Gebruikers intypen bij het accepteren van een bevinding als risico, en wie dat aanvroeg, goedkeurde of introk; het scanschema en wie het wijzigde | Scans: de laatste 100 per Organisatie en geen ouder dan 365 dagen (de laatste scan blijft altijd); bevindingen, eigenaren en geaccepteerde risico's zolang SecurityPortal gekoppeld blijft; alles direct verwijderd als een Tenantbeheerder SecurityPortal ontkoppelt, of 30 dagen nadat de toestemming in Microsoft Entra ID is ingetrokken, tenzij opnieuw gekoppeld (artikel 7.8) |
 | ShareCare | Per deling en ontvanger: de bron; de identificaties van Microsoft van de site, de bibliotheek en het item, van de werkruimte en het item in Power BI, of van de omgeving en de app in Power Platform; hoe is gedeeld en het toegangsniveau; vervaldatum; de identificatie van het gevoeligheidslabel van het item en of het als gevoelig telt; of een gast inactief is; score, niveau en detectiecodes; eerst en laatst gezien; **de directory-identificatie van de eigenaar** (van een OneDrive, mailbox of agenda) **en van een ontvanger in de directory, of een met een sleutel berekende vingerafdruk van het adres van een ontvanger buiten de organisatie**; het domein buiten de organisatie; de identificatie van een app, een connector of een team van een andere organisatie; wat een Gebruiker besliste (open, gezien, geen risico), wie en wanneer, via een interne persoonssleutel. Per scan: wie hem startte (interne persoonssleutel), of het een volledige scan was en waarom, aantallen en dekking. Per Organisatie: wie toestemming gaf (interne persoonssleutel), het schema, de uitgezette bronnen, wat Partners mogen zien, of de optionele rechten voor het auditlogboek zijn verleend, statistieken zonder identificaties; per bibliotheek de tijdstippen van de laatste lezingen; identificaties van directorygroepen; een hash van de lijst met domeinen. Er worden geen namen, e-mailadressen of namen van bestanden, sites, werkruimten of apps bewaard, en geen inhoud van bestanden, e-mail, chats of agenda's | Een deling tot de eerste volledige scan die haar niet meer vindt; scans en statistieken 13 maanden; identificaties van groepen 40 dagen nadat ze voor het laatst zijn gezien; de gegevens van een bron direct als die wordt uitgezet; alles direct als een Tenantbeheerder ShareCare ontkoppelt, of 30 dagen nadat de toestemming in Microsoft Entra ID is ingetrokken, tenzij opnieuw gekoppeld (artikel 7.12); verwijderd met de Organisatie |
 | ShareCare, gelezen maar niet bewaard | Namen, e-mailadressen en user principal names van personen; namen, paden en links van bestanden, mappen, sites, teams, kanalen, werkruimten, apps en labels; doorstuur- en agenda-adressen; zoals Microsoft die tijdens een scan of voor een pagina teruggeeft. Het adres dat een Gebruiker intypt om iemand op te zoeken, naar Microsoft gestuurd om de persoon te vinden. Met de optionele rechten (artikel 7.14): auditrecords van gebeurtenissen over delen en rechten (wie handelde, IP-adres, bestandsnaam en -adres) en regels in het auditlogboek van Microsoft Entra over een gewijzigd gebruikerstype | Niet bewaard, gelogd of elders heen gestuurd: namen op het scherm ten hoogste 5 minuten in het geheugen; de directorygegevens van een scan ten hoogste 1 uur na het laatste gebruik; auditrecords bij ontvangst teruggebracht |
+| Incarta | Conditional Access-beleidsregels (naam, status, voorwaarden en maatregelen), benoemde locaties en authenticatiesterktes. Van de directory-objecten waarnaar ze verwijzen: **van elke gebruiker in de directory van de Klant** de objectidentificatie, weergavenaam, user principal name, gebruikerstype, of het account is ingeschakeld en, bij gasten, de status van de externe gebruiker; van groepen de naam, het type, of er een rol aan kan worden gegeven, en de objectidentificaties van leden en eigenaren; roltoewijzingen (rol, directory-identificatie van de persoon of het object, actief of in aanmerking komend, bereik); applicaties (service principals); apparaten, zonder weergavenaam; licentiegegevens als ja of nee (Entra ID P1, Entra ID P2, Intune, Workload ID Premium). Heeft de tenant Entra ID P2: **het risiconiveau dat Microsoft aan het account van een gebruiker toekent** (diens beoordeling of het account mogelijk is gecompromitteerd), met risicostatus en tijdstip van de laatste update, alleen met objectidentificatie, zonder naam. Als de Klant dat aanzet: dagelijkse tellingen van aanmeldresultaten per beleidsregel, applicatie en resultaat, zonder gebruiker, adres, plaats of apparaat; en, bij elke toevoeging, wijziging of verwijdering van een Conditional Access-beleidsregel, wie haar wijzigde: de beleidsregel, het tijdstip, de handeling en de identificatie van wie handelde, zonder naam. Wat een Gebruiker besliste over bevindingen en scenario's, en wie, via een interne persoonssleutel. Er wordt geen inhoud van bestanden, e-mail, chats of agenda's gelezen | Momentopnamen 30 dagen; waar de Klant historie heeft aangezet, 90 dagen, daarna de eerste momentopname van elke kalendermaand tot 13 maanden (wordt historie uitgezet, dan worden oudere momentopnamen na 30 dagen verwijderd); wie een beleidsregel wijzigde, zoals momentopnamen; aanmeldtellingen 90 dagen; hoogstens 30 dagen nadat Incarta is ontkoppeld of de toestemming in Microsoft Entra ID is ingetrokken, tenzij opnieuw gekoppeld (artikel 7.16); verwijderd met de Organisatie |
 | Partners | De naam van de Partner en de toegang die de Klant goedkeurde; partnerverzoeken (voorgestelde manier van betalen, het bericht van de Partner, data); elke keer dat een beheerder van de Partner de Organisatie binnengaat en elke wijziging die hij daarin doet | Relatie en verzoeken zolang de relatie duurt, en daarna 2 jaar na het einde van het verzoek of de relatie (geëindigd, afgewezen of vervallen), waarna ze worden verwijderd; een verzoek zonder antwoord vervalt na 30 dagen; de vastlegging van binnengaan en wijzigingen voor de dagelijkse samenvatting 30 dagen (de wijzigingen zelf blijven in het auditlog) |
 | Rapporten van een Partner | De e-mailadressen van de ontvangers; het resultaat van elke verzending; de toelichting en het antwoordadres van de Partner, die een persoon kunnen noemen; de bedrijfsnaam en het logo van de Partner; aantallen en titels van bevindingen en tellingen van de handelingen van de Partner, zonder namen | Instellingen en ontvangers zolang het partnerschap duurt; een rapport, de toelichting en de verzendresultaten tot het volgende rapport klaar is; cijfers en tellingen 13 maanden; dit alles wordt verwijderd als het partnerschap eindigt. Afmeldingen (een hash van het adres) zolang de Organisatie bestaat; het adres in het verstrekkingenlog zolang de Organisatie bestaat. Huisstijl zolang de organisatie van de Partner bestaat |
 | Ticketsystemen | Per verstuurde bevinding: product, titel, waar zij over gaat, ernst, status, data, link en de verstuurde tekst (die een door een Gebruiker ingetypte reden kan bevatten); het ticketnummer in het ticketsysteem; het adres van het systeem en de inlognaam van het account (het wachtwoord staat alleen in een sleutelkluis) | Verstuurde teksten 30 dagen na verzending; de koppeling tussen een bevinding en haar ticket zolang de koppeling met het systeem bestaat, en 30 dagen nadat die wordt verwijderd of de toegang van de Partner eindigt; verwijderd met de Organisatie. Tickets blijven in het ticketsysteem van wie het koppelde |
@@ -357,6 +388,7 @@ verzoek sturen; de factuurcontactpersoon van de Klant; ontvangers van een rappor
    nooit. Wachtwoorden van gekoppelde ticketsystemen staan alleen in een sleutelkluis.
    De toegang van ShareCare tot Microsoft 365 gebruikt een eigen certificaat waarvan de privésleutel niet uit de sleutelkluis kan
    worden geëxporteerd; alleen de interne verwerkingsdienst van ShareCare kan de kluis ermee laten ondertekenen.
+   De toegang van Incarta tot Microsoft 365 gebruikt een eigen certificaat waarvan de privésleutel niet uit de sleutelkluis kan worden geëxporteerd.
 4. **Scheiding tussen klanten.** De gegevens van elke Organisatie zijn gescheiden door beveiliging op rijniveau in de database, op elke
    tabel die ze bevat, naast controles in de applicatie.
 5. **Toegangsbeheer.** Gebruikers loggen in via Microsoft Entra ID met de eigen accounts van de Klant. Toegang op basis van rollen binnen de
@@ -368,12 +400,14 @@ verzoek sturen; de factuurcontactpersoon van de Klant; ontvangers van een rappor
    nooit gebruikt.
    ShareCare heeft een eigen applicatie met alleen leesrechten; het deel dat de systemen van de Klant leest, is een interne dienst
    zonder openbaar adres, en het openbare deel ondertekent nooit voor Microsoft.
+   Incarta heeft een eigen applicatie met alleen leesrechten.
 7. **Netwerk.** Databases, sleutelkluizen, opslag en cache zijn alleen bereikbaar via privé-eindpunten. APIState benadert de systemen van
    de Klant vanaf één vast uitgaand IP-adres en weigert privé- en interne adressen. Koppelingen met ticketsystemen gaan alleen naar de
    cloudadressen van TOPdesk (topdesk.net) via HTTPS. De logozoekopdracht maakt alleen verbinding met openbare internetadressen via HTTPS,
    volgt hoogstens drie doorverwijzingen en beperkt tijd en grootte.
    ShareCare maakt alleen verbinding met de eigen koppelvlakken van Microsoft (Microsoft Graph en, voor Power BI en Power Apps,
    hun beheerkoppelvlakken) via HTTPS, volgt geen doorverwijzingen en weigert elk pad dat niet op zijn vaste lijst staat.
+   Incarta maakt alleen verbinding met de eigen koppelvlakken van Microsoft (Microsoft Graph) via HTTPS.
 8. **Audit.** Handelingen in een Organisatie worden vastgelegd in een auditlog waaraan alleen kan worden toegevoegd, waarvan de
    integriteit wordt gecontroleerd tegen ankers in opslag die niet kunnen worden gewijzigd of verwijderd. Toegang tot sleutelkluizen en
    wijzigingen van databaserechten worden gelogd.
