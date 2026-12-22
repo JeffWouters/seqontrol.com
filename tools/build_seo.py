@@ -30,8 +30,8 @@ META = {
         "SeQontrol checks your public websites, the e-mail security of your domains and, soon, the configuration of your systems. For businesses.",
         None),
     "platform.html": (
-        "How SeQontrol works: one platform, four products | SeQontrol",
-        "What WebScan, MailTrust, SecurityPortal and APIState share: your organisation, sign-in with Microsoft Entra ID, roles, an audit log, export and deletion.",
+        "How SeQontrol works: one platform, six products | SeQontrol",
+        "What every SeQontrol product shares: your organisation, sign-in with Microsoft Entra ID, roles, an audit log, export and deletion.",
         "Platform"),
     "for-msps.html": (
         "SeQontrol for partners: manage your customers' organisations",
@@ -39,7 +39,7 @@ META = {
         "Partners"),
     "contact.html": (
         "Contact SeQontrol: ask a question, get a person",
-        "Ask about WebScan, MailTrust or APIState, about becoming a partner, or about the agreement. A person replies by e-mail, in English or Dutch.",
+        "Ask about a SeQontrol product, about becoming a partner, or about the agreement. A person replies by e-mail, in English or Dutch.",
         "Contact"),
     "guides/index.html": (
         "Guides on e-mail security and DMARC | SeQontrol",
@@ -56,7 +56,7 @@ META = {
         "Pricing"),
     "limits.html": (
         "What SeQontrol does not do: every limit, stated up front",
-        "What WebScan, MailTrust and APIState do not do yet, what is not on sale yet, and why a SeQontrol report is not an audit opinion or a certificate.",
+        "What the SeQontrol products do not do yet, what is not on sale yet, and why a SeQontrol report is not an audit opinion or a certificate.",
         "Limits"),
     "about.html": (
         "About SeQontrol: who builds it and why",
@@ -123,8 +123,8 @@ META = {
         "Where SeQontrol keeps your data, how it is encrypted and separated, how APIState protects credentials, backups, and how to report a vulnerability.",
         "Security"),
     "products/index.html": (
-        "Products: WebScan, MailTrust, SecurityPortal, APIState",
-        "Four products: WebScan for your public websites, MailTrust for your e-mail domains, SecurityPortal for Microsoft 365 and Entra, and APIState, coming soon.",
+        "SeQontrol products: what each does and costs",
+        "Six products: WebScan, MailTrust, SecurityPortal and ShareCare are available today. APIState and Incarta are coming soon. Every price in one place.",
         "Products"),
     "products/webscan.html": (
         "WebScan: security checks of your public websites",
@@ -138,6 +138,14 @@ META = {
         "SecurityPortal: Microsoft 365 and Entra security checks",
         "SecurityPortal checks your Microsoft 365 and Entra tenant against 34 checks, read-only. It shows where you stand and what blocks the next level.",
         "SecurityPortal"),
+    "products/sharecare.html": (
+        "ShareCare: where Microsoft 365 is shared, and how risky it is",
+        "ShareCare shows where your Microsoft 365 is shared with people outside your organisation, with everyone in it or with apps, and scores the risk. Read-only.",
+        "ShareCare"),
+    "products/incarta.html": (
+        "Incarta: Conditional Access sign-in scenarios (coming soon)",
+        "Incarta reads your Conditional Access configuration, read-only, keeps it as a snapshot and evaluates sign-in scenarios against it. Coming soon.",
+        "Incarta"),
     "products/apistate.html": (
         "APIState: configuration drift alerts and restore (coming soon)",
         "APIState reads the configuration of your systems, compares it with a baseline you confirmed, alerts on changes and can restore it. Coming soon.",

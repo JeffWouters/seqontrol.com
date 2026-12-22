@@ -31,11 +31,15 @@ PRODUCTS = [
     ("mailtrust.html",         "MailTrust",         "--t-mailtrust",  None),
     ("apistate.html",          "APIState",          "--t-apistate",   "Soon"),
     ("securityportal.html",    "SecurityPortal",    "--t-security",   None),
+    ("sharecare.html",         "ShareCare",         "--t-sharecare",  None),
+    ("incarta.html",           "Incarta",           "--t-incarta",    "Soon"),
 ]
 # Since 2026-12-02 the site carries only the products in the service agreement (clause 1.3). SecurityPortal
-# returned on 2026-12-15 with its own page and price. The pages of the products that left the scope (ShareCare,
-# ConditionalAccessPortal, CompliancePortal, PosturePortal, Dredd) are redirect stubs to products/index.html,
-# so old links do not 404.
+# returned on 2026-12-15 with its own page and price. ShareCare joined the service agreement (clause 3.1) in
+# version 1.3 and has its page back. Incarta is shown as coming soon by owner decision: it is not in the
+# agreement, so it has no price and no trial. The pages of the products that left the scope
+# (ConditionalAccessPortal, CompliancePortal, PosturePortal, Dredd) are redirect stubs to
+# products/index.html, so old links do not 404.
 
 # The footer's Company column carries the three free assessments — one per
 # product a prospect can start with before talking to anyone. It was duplicated
@@ -178,6 +182,14 @@ STATE_NOTE = {
         "and there is no release date yet. Ask and we will tell you where it stands."),
 }
 
+# A "Soon" note says the price is already in the service agreement. That is true of APIState and not of
+# Incarta, which is not in the agreement, so Incarta carries its own wording (keyed by tone class).
+STATE_NOTE_FOR = {
+    "incarta": (
+        "Built, but you cannot buy it yet",
+        "This one is built. You cannot buy it or start a trial of it yet, and it has no price yet."),
+}
+
 STATE_RE = re.compile(r'( *)<div class="state-note[^"]*">.*?</div>', re.S)
 
 
@@ -185,7 +197,7 @@ def state_note(pad: str, label: str | None, tone: str) -> str:
     """The availability banner for one product page, or nothing for a shipped product."""
     if label is None:
         return f'{pad}<div class="state-note"></div>'
-    title, body = STATE_NOTE[label]
+    title, body = STATE_NOTE_FOR.get(tone[4:], STATE_NOTE[label])
     css, badge = CARD_STATUS[label]
     return (f'{pad}<div class="state-note tone-{tone[4:]}">\n'
             f'{pad}  <p class="state-head"><span class="status {css}">{badge}</span> {title}</p>\n'

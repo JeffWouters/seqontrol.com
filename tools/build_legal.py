@@ -269,6 +269,21 @@ PAGES = {
       </div>
 
 <div class="note honest">
+        <h2>Incarta is not on sale yet</h2>
+        <p class="mb0"><a href="products/incarta.html">Incarta</a> is built but not released. You cannot buy
+          it or try it yet, it has no price yet, and this site gives no launch date.</p>
+      </div>
+
+<div class="note honest">
+        <h2>ShareCare changes nothing, and does not prove who has no access</h2>
+        <p>ShareCare is read-only: you change sharing in Microsoft 365 yourself. It lists the sharing it can
+          read. A search for a person that finds nothing does not prove that person has no access, because
+          access through a group is not looked up and sharing between colleagues is not listed.</p>
+        <p class="mb0">A scan that could not read everything says so, and a score from it is not a clean
+          result.</p>
+      </div>
+
+<div class="note honest">
         <h2>WebScan is not a penetration test</h2>
         <p>WebScan checks how your websites are configured, from outside, against published standards. It does
           not try to break in, does not fuzz, and cannot see anything behind a login. A good result says the
@@ -363,11 +378,14 @@ PAGES = {
         happens rather than at the next audit.</p>
 
       <h2>What we built</h2>
-      <p>Four products on one platform. <a href="products/webscan.html">WebScan</a> checks your public
+      <p>Six products on one platform. <a href="products/webscan.html">WebScan</a> checks your public
         websites. <a href="products/mailtrust.html">MailTrust</a> checks the e-mail security of your domains.
         <a href="products/securityportal.html">SecurityPortal</a> checks the identity and configuration of your
-        Microsoft 365 and Entra tenant, read-only. <a href="products/apistate.html">APIState</a>, coming soon,
-        watches the configuration of your systems and can put it back. They share your organisation, your
+        Microsoft 365 and Entra tenant, read-only. <a href="products/sharecare.html">ShareCare</a> shows where your
+        Microsoft 365 is shared with people outside your organisation, with everyone in it or with apps, read-only.
+        Coming soon: <a href="products/apistate.html">APIState</a> watches the configuration of your systems and
+        can put it back, and <a href="products/incarta.html">Incarta</a> reads your Conditional Access
+        configuration and evaluates sign-in scenarios against it. They share your organisation, your
         sign-in and one audit log, and you pay per website, per domain, per user or per connection.</p>
 
       <h2>Who</h2>
