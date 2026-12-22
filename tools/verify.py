@@ -53,8 +53,13 @@ APP_LINK_RE = re.compile(r'href="(https?://app\.seqontrol\.com[^"]*)"')
 
 def check_links(page: str, src: str) -> None:
     signup = _signup_url()
+    # The legal documents name the service by its address ("the use of the service at https://app.seqontrol.com", approved text), which the
+    # markdown turns into a link to the app itself; that one bare address is allowed on the legal pages only.
+    allowed = {signup}
+    if "/legal/" in page.replace("\\", "/"):
+        allowed.add("https://app.seqontrol.com")
     for url in APP_LINK_RE.findall(src):
-        if url != signup:
+        if url not in allowed:
             fail(page, f"app link {url!r} is not build_legal.SIGNUP ({signup!r})")
     for url in re.findall(r'(?:href|src)="([^"]+)"', src):
         if url.startswith(("http://", "https://", "mailto:", "tel:", "//", "#", "data:")):
