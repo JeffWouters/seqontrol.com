@@ -76,7 +76,7 @@ SUPPORT = 'support@seqontrol.com'
 # Where someone signs up. Written down once for the same reason as CONTACT: build_nav.py puts it in
 # every page's header, build_guides.py and this file put it in closing bands, and verify.py fails any
 # hand-written link to the app that does not match it exactly.
-SIGNUP = 'https://app.seqontrol.com/'
+SIGNUP = 'https://app.seqontrol.com/me/onboarding'
 
 def mailto(to: str, cc: str = '', subject: str = '', body: str = '') -> str:
     """An href for a pre-filled mail, encoded so it survives both the URL and the HTML.
