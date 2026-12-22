@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Products: WebScan, MailTrust, SecurityPortal, APIState</title>
-<meta name="description" content="Four products: WebScan for your public websites, MailTrust for your e-mail domains, SecurityPortal for Microsoft 365 and Entra, and APIState, coming soon.">
+<title>SeQontrol products: what each does and costs</title>
+<meta name="description" content="Six products: WebScan, MailTrust, SecurityPortal and ShareCare are available today. APIState and Incarta are coming soon. Every price in one place.">
 <meta name="theme-color" content="#151c4f">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SeQontrol">
 <meta property="og:locale" content="en">
-<meta property="og:title" content="Products: WebScan, MailTrust, SecurityPortal, APIState">
-<meta property="og:description" content="Four products: WebScan for your public websites, MailTrust for your e-mail domains, SecurityPortal for Microsoft 365 and Entra, and APIState, coming soon.">
+<meta property="og:title" content="SeQontrol products: what each does and costs">
+<meta property="og:description" content="Six products: WebScan, MailTrust, SecurityPortal and ShareCare are available today. APIState and Incarta are coming soon. Every price in one place.">
 <meta property="og:url" content="https://seqontrol.com/products/">
 <meta property="og:image" content="https://seqontrol.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -34,7 +34,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="../css/styles.css?v=a34202c45d">
+<link rel="stylesheet" href="../css/styles.css?v=7ab214c368">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -56,6 +56,8 @@
           <li><a href="mailtrust.html"><span class="dot tone-mailtrust"></span>MailTrust</a></li>
           <li><a href="apistate.html"><span class="dot tone-apistate"></span>APIState<span class="soon-tag">Soon</span></a></li>
           <li><a href="securityportal.html"><span class="dot tone-security"></span>SecurityPortal</a></li>
+          <li><a href="sharecare.html"><span class="dot tone-sharecare"></span>ShareCare</a></li>
+          <li><a href="incarta.html"><span class="dot tone-incarta"></span>Incarta<span class="soon-tag">Soon</span></a></li>
         </ul>
       </li>
       <li><a href="../pricing.html">Pricing</a></li>
@@ -74,8 +76,8 @@
       <span class="pill">Products &amp; pricing</span>
       <h1>What each product does, and what it costs</h1>
       <p class="lede">
-        Two products you can use today and one that is close: what each one checks, whether it ever writes to
-        your systems, and what it costs. They share your organisation, your sign-in and one audit log.
+        Four products you can use today and two that are built and not released yet: what each one checks,
+        whether it ever writes to your systems, and what it costs. They share your organisation, your sign-in and one audit log.
       </p>
       <div class="btn-row">
         <a class="btn btn-primary" href="https://app.seqontrol.com/">Sign up</a>
@@ -142,6 +144,20 @@
               </td>
             </tr>
             <tr>
+              <td><a href="sharecare.html">ShareCare</a></td>
+              <td>Where your Microsoft 365 is shared with people outside your organisation, with everyone in it or with apps</td>
+              <td>No. It reads sharing and changes nothing.</td>
+              <td class="price-cell">
+                <!--PRICE:sharecare-->
+                <span class="unit">no price of its own in the service agreement</span>
+                <dl>
+                  <dt>SecurityPortal user, with a ShareCare plan</dt><dd>€1.50</dd>
+                </dl>
+                <span class="note-line">Per month, excluding VAT.</span>
+                <!--/PRICE-->
+              </td>
+            </tr>
+            <tr>
               <td><a href="apistate.html">APIState</a> <span class="status early">Coming soon</span></td>
               <td>The configuration of your systems, against a baseline you confirmed</td>
               <td>Only to restore a baseline you confirmed, on connections with the Restore licence</td>
@@ -154,6 +170,14 @@
                 </dl>
                 <span class="note-line">Excluding VAT. A connection counts as watched or restored, never both.</span>
                 <!--/PRICE-->
+              </td>
+            </tr>
+            <tr>
+              <td><a href="incarta.html">Incarta</a> <span class="status early">Coming soon</span></td>
+              <td>Your Conditional Access policies, named locations and authentication strengths, and what they do to a sign-in scenario</td>
+              <td>No. It reads the configuration and writes nothing.</td>
+              <td class="price-cell">
+                <span class="unit">no price yet</span>
               </td>
             </tr>
           </tbody>
@@ -169,7 +193,7 @@
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">The products</span>
-        <h2>Three available today, one coming soon</h2>
+        <h2>Four available today, two coming soon</h2>
         <p>Each one is sold on its own and counted in its own unit. You can try the available ones for 30 days
           without payment details.</p>
       </div>
@@ -199,6 +223,13 @@
               where you stand and what blocks the next level. It writes nothing to your tenant.</p>
             <a class="arrow-link" href="securityportal.html">SecurityPortal</a>
           </article>
+          <article class="pcard tone-sharecare">
+            <span class="kicker">Sharing in Microsoft 365</span>
+            <h3><a href="sharecare.html">ShareCare</a> <span class="status built">Available</span></h3>
+            <p>Shows where your Microsoft 365 is shared with people outside your organisation, with everyone in it
+              or with apps, scores the risk and records what it finds. It changes nothing in your tenant.</p>
+            <a class="arrow-link" href="sharecare.html">ShareCare</a>
+          </article>
         </div>
         <h3 class="avail-head">Built, and not released yet</h3>
         <div class="grid grid-2">
@@ -209,6 +240,14 @@
               policies, TOPdesk and REST APIs. It compares the configuration with a baseline you confirmed,
               alerts on changes and, with the Restore licence, puts the baseline back.</p>
             <a class="arrow-link" href="apistate.html">APIState</a>
+          </article>
+          <article class="pcard tone-incarta">
+            <span class="kicker">Conditional Access</span>
+            <h3><a href="incarta.html">Incarta</a> <span class="status early">Coming soon</span></h3>
+            <p>Reads your Conditional Access policies, named locations and authentication strengths, read-only,
+              keeps them as a snapshot and evaluates sign-in scenarios against it. When it cannot tell, it says
+              so.</p>
+            <a class="arrow-link" href="incarta.html">Incarta</a>
           </article>
         </div>
       </div>
@@ -273,6 +312,8 @@
           <li><a href="mailtrust.html">MailTrust</a></li>
           <li><a href="apistate.html">APIState</a></li>
           <li><a href="securityportal.html">SecurityPortal</a></li>
+          <li><a href="sharecare.html">ShareCare</a></li>
+          <li><a href="incarta.html">Incarta</a></li>
         </ul>
       </div>
       <div>
