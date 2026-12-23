@@ -1,6 +1,6 @@
 # SeQontrol Service Agreement
 
-Version 1.4, 22 December 2026
+Version 1.5, 23 December 2026
 
 This agreement covers the use of the SeQontrol service at https://app.seqontrol.com. The terms on https://seqontrol.com/terms cover the
 website only. The Data Processing Agreement (DPA) and the sub-processor list are part of this agreement.
@@ -165,6 +165,8 @@ cannot undo that. Every recipient can unsubscribe.
 The Partner makes sure that each address it enters belongs to a person who may receive security information about the Customer, and that its
 note and branding are lawful, contain no special categories of personal data and name people only where the Customer needs that. The Partner
 answers its recipients' questions. The report helps the Customer; clause 3.2 applies.
+
+6.12 **Overview across Customers.** A Partner may see the Organisations it manages together in one overview, for example to compare health status, counts and findings between them and to choose where to act first. The overview shows, for each Customer, only what the Partner may already see in that Customer's Organisation under the role the Customer approved (clause 6.2). It gives the Partner no further access. A Customer that withdraws or limits the Partner's access (clause 6.3) drops out of the overview, or shows less in it, within one minute. Reading an Organisation for the overview is not a session in the Customer's Organisation, and the Service does not send a separate notice for it. Changes a Partner makes in a Customer's systems remain subject to clause 6.4.
 
 ## 7. APIState: Credentials and writing into the Customer's systems
 

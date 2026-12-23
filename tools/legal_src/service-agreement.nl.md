@@ -1,6 +1,6 @@
 # SeQontrol Dienstverleningsovereenkomst
 
-Versie 1.4, 22 december 2026
+Versie 1.5, 23 december 2026
 
 Deze overeenkomst regelt het gebruik van de dienst SeQontrol op https://app.seqontrol.com. De voorwaarden op https://seqontrol.com/terms
 gelden alleen voor de website. De Verwerkersovereenkomst en de lijst van subverwerkers maken deel uit van deze overeenkomst.
@@ -172,6 +172,8 @@ stopzetten; de Partner kan dat niet ongedaan maken. Elke ontvanger kan zich afme
 De Partner zorgt ervoor dat elk adres dat zij invult toebehoort aan iemand die beveiligingsinformatie over de Klant mag ontvangen, en dat haar
 toelichting en huisstijl rechtmatig zijn, geen bijzondere categorieën persoonsgegevens bevatten en alleen personen noemen als de Klant dat
 nodig heeft. De Partner beantwoordt de vragen van haar ontvangers. Het rapport helpt de Klant; artikel 3.2 is van toepassing.
+
+6.12 **Overzicht over Klanten heen.** Een Partner mag de Organisaties die zij beheert samen in één overzicht zien, bijvoorbeeld om de gezondheidsstatus, aantallen en bevindingen te vergelijken en te kiezen waar zij eerst ingrijpt. Het overzicht toont per Klant alleen wat de Partner in de Organisatie van die Klant al mag zien met de rol die de Klant heeft goedgekeurd (artikel 6.2). Het geeft de Partner geen verdere toegang. Een Klant die de toegang van de Partner intrekt of beperkt (artikel 6.3), valt binnen één minuut uit het overzicht of toont er minder in. Een Organisatie lezen voor het overzicht is geen sessie in de Organisatie van de Klant, en de Dienst stuurt daarvoor geen aparte melding. Wijzigingen die een Partner in de systemen van een Klant aanbrengt, blijven onder artikel 6.4 vallen.
 
 ## 7. APIState: Toegangsgegevens en schrijven in de systemen van de Klant
 
