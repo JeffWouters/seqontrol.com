@@ -1,6 +1,6 @@
 # SeQontrol privacy statement
 
-Version 1.4, 22 December 2026
+Version 1.5, 23 December 2026
 
 This statement explains which personal data JeffOps handles for its own purposes around SeQontrol, why, and for how long.
 
@@ -150,6 +150,8 @@ example for a one-person business. Our basis is our legitimate interest in preve
 **Partner reports by e-mail.** When you unsubscribe, we keep a scrambled form of your address, so that we do not mail you again. The record
 of who was mailed a report, with the address, is kept for as long as the organisation the report is about exists. Both remain after an
 erasure request: the first to honour your objection, the second as evidence of what was sent.
+
+**Partner overview.** A Partner that manages your organisation can see your organisation's health status, counts and findings in an overview together with its other customers. It sees only what its approved role already lets it see. We do not store a copy of this overview, and we do not send a notice each time a Partner opens it. You can limit or withdraw the Partner's access at any time. Our basis is the performance of the agreement with you and our legitimate interest in letting a Partner manage its customers efficiently.
 
 ## 9. Partner applications
 

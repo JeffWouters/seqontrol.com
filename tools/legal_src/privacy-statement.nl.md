@@ -1,6 +1,6 @@
 # SeQontrol privacyverklaring
 
-Versie 1.4, 22 december 2026
+Versie 1.5, 23 december 2026
 
 Deze verklaring legt uit welke persoonsgegevens JeffOps rond SeQontrol voor eigen doeleinden verwerkt, waarom en hoe lang.
 
@@ -162,6 +162,8 @@ eenmanszaak. Onze grondslag is ons gerechtvaardigd belang om misbruik te voorkom
 **Partnerrapporten per e-mail.** Als u zich afmeldt, bewaren wij een versleutelde vorm van uw adres, zodat wij u niet opnieuw mailen. De
 vastlegging van wie een rapport heeft ontvangen, met het adres, bewaren wij zolang de organisatie bestaat waarover het rapport gaat. Beide
 blijven na een verzoek tot wissing: het eerste om uw bezwaar na te komen, het tweede als bewijs van wat is verzonden.
+
+**Overzicht voor Partners.** Een Partner die uw organisatie beheert, kan de gezondheidsstatus, aantallen en bevindingen van uw organisatie samen met die van haar andere klanten in één overzicht zien. Zij ziet alleen wat haar goedgekeurde rol haar al laat zien. Wij bewaren geen kopie van dit overzicht en sturen geen melding elke keer dat een Partner het opent. U kunt de toegang van de Partner op elk moment beperken of intrekken. Onze grondslag is de uitvoering van de overeenkomst met u en ons gerechtvaardigd belang om een Partner haar klanten efficiënt te laten beheren.
 
 ## 9. Aanmeldingen als partner
 
